@@ -1277,7 +1277,7 @@ The [0.6 editorial ledger](https://github.com/markgoodbody-bit/TRACE/blob/d22e32
 
 # TRACE v0.5 — Research specification
 
-*Historical reference reproduced from the 27 October 2026 edition. Its dates, status labels, example records and local notation belong to 0.5.0. This reading copy uses web-compatible equation delimiters. The exact original Markdown is attached to the PDF and available in the [released source](https://github.com/markgoodbody-bit/TRACE/blob/v0.5.0/TRACE-v0.5.md).*
+*Historical reference reproduced from the 27 October 2026 edition. Its dates, status labels, example records and local notation belong to 0.5.0. This reading copy uses web-compatible equation delimiters. The two longest JSON examples use the application/json fence label so the full manuscript fits the web preview. Their contents are preserved exactly. The exact original Markdown is attached to the PDF and available in the [released source](https://github.com/markgoodbody-bit/TRACE/blob/v0.5.0/TRACE-v0.5.md).*
 
 **Edition:** 0.5.0 · **Date:** 27 October 2026 · **Status:** RELEASED RESEARCH SPECIFICATION; efficacy UNVALIDATED.
 
@@ -1813,7 +1813,7 @@ This profile increases annotation and reading cost. Use it when the named identi
 
 In this invented encounter, A reports having a design sketch and lacking printer access; B reports lab-printer access and wanting supervised fabrication practice without private-file disclosure. A and B need not have identical goals. W later reports that a model was produced. The following JSON is self-contained **illustrative review data**, not an executable wire packet, authentic witness receipt or factual history.
 
-```json
+```application/json
 {
   "schema": "trace-review/0.5-N3-candidate",
   "case": "joint_tactile_model",
@@ -2145,7 +2145,7 @@ In this invented encounter, A reports having a design sketch and lacking printer
 
 A restoration record reports a snapshot readable at `cs10`; another report says one access route was unavailable **at the single instant** `cs15`. A later intended use occurs at `cs16`. An arriving packet is logged at `cs20`. For this synthetic illustration only, the author assigns all indices to one invented simulator counter `cs`. The source labels are fictional; no real clock conversion or authentication was performed. The indices do not establish durations, execution permissions or actual world outcomes.
 
-```json
+```application/json
 {
   "schema": "trace-review/0.5-candidate-2",
   "case": "restoration_access",
