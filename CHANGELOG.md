@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.5 · 28 November 2026
+
+The [reading edition](editions/0.6.5/TRACE-0.6.5.md) follows a game from its maker to players he may never meet. The next keeper can distinguish two causes, try a change and hand on a result without assigning work to someone resting. The [offline navigator and exact models](editions/0.6.5/TRACE-0.6.5-examples.zip) include a writable handover and a test of whether a fallback survives the wait for evidence. [PDF](editions/0.6.5/TRACE-0.6.5.pdf)
+
 ## 0.6.4 · 28 November 2026
 
 The [reading edition](editions/0.6.4/TRACE-0.6.4.md) preserves exact decimal probabilities in the simulator, distinguishes an empty menu from an available choice, and finds a full allocation requiring the fewest outstanding route confirmations. Its timing and permission questions still belong to the people making the arrangement. [PDF](editions/0.6.4/TRACE-0.6.4.pdf) · [Examples](editions/0.6.4/TRACE-0.6.4-examples.zip)
