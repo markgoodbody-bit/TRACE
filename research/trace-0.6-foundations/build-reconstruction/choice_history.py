@@ -3,6 +3,7 @@ import argparse
 import json
 import sys
 from collections import deque
+from decimal import Decimal
 from graphlib import CycleError, TopologicalSorter
 from itertools import permutations
 
@@ -280,7 +281,9 @@ def compare(usable_now, observed_choice, usable_next):
 
     rankings = [ranking for ranking in permutations(OPTIONS)
                 if choose(ranking, usable_now) == observed_choice]
-    next_choices = list(dict.fromkeys(choose(ranking, usable_next) for ranking in rankings))
+    next_choices = []
+    if usable_next:
+        next_choices = list(dict.fromkeys(choose(ranking, usable_next) for ranking in rankings))
     return {
         "usable_now": [option for option in OPTIONS if option in usable_now],
         "observed_choice": observed_choice,
@@ -300,7 +303,7 @@ def load_json_request(stream):
             result[key] = value
         return result
 
-    return json.load(stream, object_pairs_hook=unique_object)
+    return json.load(stream, object_pairs_hook=unique_object, parse_float=Decimal)
 
 
 def main():

@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.4 · 28 November 2026
+
+The [reading edition](editions/0.6.4/TRACE-0.6.4.md) preserves exact decimal probabilities in the simulator, distinguishes an empty menu from an available choice, and finds a full allocation requiring the fewest outstanding route confirmations. Its timing and permission questions still belong to the people making the arrangement. [PDF](editions/0.6.4/TRACE-0.6.4.pdf) · [Examples](editions/0.6.4/TRACE-0.6.4-examples.zip)
+
 ## 0.6.3 · 28 November 2026
 
 The example calculator now filters unavailable actions before comparing policies, rejects conflicting capacity entries, and carries a decisive timing failure through a missing second limit. The [full reading edition](editions/0.6.3/TRACE-0.6.3.md) displays the mathematical foundations in GitHub as well as in print. [PDF](editions/0.6.3/TRACE-0.6.3.pdf) · [Examples](editions/0.6.3/TRACE-0.6.3-examples.zip)

@@ -9,6 +9,12 @@ from choice_history import BRAKES, OPTIONS, PUNCTURES, compare, compare_availabi
 
 
 class ChoiceHistoryTests(unittest.TestCase):
+    def test_empty_next_menu_has_no_possible_choice(self):
+        for prior in ((BRAKES,), (PUNCTURES,), OPTIONS):
+            for observed in prior:
+                with self.subTest(prior=prior, observed=observed):
+                    self.assertEqual(compare(prior, observed, [])["possible_next_choices"], [])
+
     def test_same_observed_choice_warrants_different_accounts(self):
         open_menu = compare(OPTIONS, PUNCTURES, OPTIONS)
         restricted_menu = compare((PUNCTURES,), PUNCTURES, OPTIONS)

@@ -73,6 +73,7 @@ def inquiry(rows, *, positive_likelihoods, observation_time, booking_minutes, bo
 
     The likelihoods give the chance of a positive answer when direct fails
     and when direct succeeds, respectively, conditional on the existing evidence.
+    Within each direct state this check supplies no further information about fallback.
     """
     worlds = law(rows)
     likelihoods = tuple(Fraction(str(p)) for p in positive_likelihoods)
@@ -166,20 +167,30 @@ def delivery_route(*, acknowledgement_time, delivery_time, backup_available, bac
             raise ValueError("times must be integers or null")
     if type(backup_available) is not bool or type(backup_cancelled_before_delivery) is not bool:
         raise ValueError("backup states must be explicit booleans")
-    def qualifies(time):
-        if time is None:
-            return None
-        if due_time is not None and not delivered_by_due(time, due_time):
-            return False
-        if hardening_time is not None and not before_hardening(time, hardening_time):
-            return False
-        if due_time is None or hardening_time is None:
-            return None
-        return True
 
-    outcomes = [qualifies(delivery_time)]
+    routes = [("Primary delivery", delivery_time)]
     if backup_available and not backup_cancelled_before_delivery:
-        outcomes.append(qualifies(backup_time))
+        routes.append(("Backup delivery", backup_time))
+    missing_limit = due_time is None or hardening_time is None
+    outcomes = []
+    failures = []
+    for name, time in routes:
+        if time is None:
+            outcomes.append(None)
+            continue
+        missed = []
+        if due_time is not None and not delivered_by_due(time, due_time):
+            missed.append(f"later than the inclusive due time {due_time}")
+        if hardening_time is not None and not before_hardening(time, hardening_time):
+            missed.append(f"at or after the strict hardening boundary {hardening_time}")
+        if missed:
+            outcomes.append(False)
+            failures.append(f"{name} at {time} is {' and '.join(missed)}.")
+        elif missing_limit:
+            outcomes.append(None)
+        else:
+            outcomes.append(True)
+
     if True in outcomes:
         status = "SUPPORTED_IN_MODEL"
     elif None in outcomes:
@@ -188,7 +199,9 @@ def delivery_route(*, acknowledgement_time, delivery_time, backup_available, bac
         status = "NOT_SUPPORTED_IN_MODEL"
     result = {"status": status, "acknowledgement": acknowledgement_time,
               "basis": "single stipulated comparable clock; cancellation flag is before backup delivery; not authorisation or observed delivery"}
-    if due_time is None or hardening_time is None:
+    if status == "NOT_SUPPORTED_IN_MODEL":
+        result["reason"] = " ".join(failures)
+    elif missing_limit:
         result["reason"] = "due or hardening time unavailable"
     return result
 
@@ -229,7 +242,8 @@ def main():
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return
     if args.inquiry:
-        scenario = json.loads(Path(__file__).with_name("scenario.example.json").read_text(encoding="utf-8"))
+        with Path(__file__).with_name("scenario.example.json").open(encoding="utf-8") as stream:
+            scenario = load_json_request(stream)
         print(json.dumps(workshop_inquiry(scenario["worlds"]), indent=2))
         return
     if args.input:

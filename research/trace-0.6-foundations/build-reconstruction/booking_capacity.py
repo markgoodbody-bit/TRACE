@@ -62,11 +62,47 @@ def _find_free_slot(start, routes, holders):
     return None, previous
 
 
-def _allocate(routes):
+def _cheapest_free_slot(start, routes, holders, confirmed):
+    """Find an alternating path with the least net increase in pending routes."""
+    distance = {start: 0}
+    previous = {}
+    free = None
+    best_cost = None
+    # Taking an occupied slot refunds its holder's old cost. Bellman–Ford
+    # handles that negative step. A cheaper alternating cycle would already
+    # have improved the minimum-cost allocation of the current holders.
+    for _ in range(len(holders) + 1):
+        improved = False
+        for person in tuple(distance):
+            for slot in routes[person]:
+                cost = distance[person] + (slot not in confirmed[person])
+                holder = holders.get(slot)
+                if holder is None:
+                    if best_cost is None or cost < best_cost:
+                        free, best_cost = slot, cost
+                        previous[slot] = person
+                        # Adding a person cannot lower the prior minimum total.
+                        if cost == 0:
+                            return free, previous
+                else:
+                    cost -= slot not in confirmed[holder]
+                    if holder not in distance or cost < distance[holder]:
+                        distance[holder] = cost
+                        previous[slot] = person
+                        improved = True
+        if not improved:
+            break
+    return free, previous
+
+
+def _allocate(routes, confirmed=None):
     assigned = {}
     holders = {}
     for person in routes:
-        free, previous = _find_free_slot(person, routes, holders)
+        if confirmed is None:
+            free, previous = _find_free_slot(person, routes, holders)
+        else:
+            free, previous = _cheapest_free_slot(person, routes, holders, confirmed)
         if free is None:
             # Every reachable slot is occupied by a reached person. The
             # starting person is the extra one, so this group cannot all fit.
@@ -86,13 +122,14 @@ def _allocate(routes):
 
 
 def check_capacity(slots, offers):
-    """Return a supported allocation, a conditional one, or a certified shortfall."""
+    """Return a confirmed allocation, one requiring the fewest checks, or a shortfall."""
     confirmed, possible = _routes(slots, offers)
     known_result = _allocate(confirmed)
     if "allocation" in known_result:
         return {"status": "confirmed", **known_result}
 
-    possible_result = _allocate(possible) if possible != confirmed else known_result
+    confirmed_slots = {person: set(routes) for person, routes in confirmed.items()}
+    possible_result = _allocate(possible, confirmed_slots) if possible != confirmed else known_result
     if "shortfall" in possible_result:
         return {"status": "insufficient", **possible_result}
 
@@ -103,7 +140,7 @@ def check_capacity(slots, offers):
         "possible_allocation": allocation,
         "routes_to_confirm": [
             {"person": person, "slot": slot}
-            for person, slot in allocation.items() if slot not in confirmed[person]
+            for person, slot in allocation.items() if slot not in confirmed_slots[person]
         ],
     }
 

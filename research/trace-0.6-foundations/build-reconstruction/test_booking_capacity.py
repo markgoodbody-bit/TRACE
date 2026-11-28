@@ -9,6 +9,26 @@ from booking_capacity import check_capacity
 
 
 class BookingCapacityTests(unittest.TestCase):
+    def test_one_enquiry_can_finish_the_allocation(self):
+        offers = [
+            {"person": "A", "confirmed": [], "unconfirmed": ["1", "2"]},
+            {"person": "B", "confirmed": ["1"], "unconfirmed": ["2"]},
+        ]
+        result = check_capacity(["1", "2"], offers)
+        self.assertEqual(result["status"], "unconfirmed")
+        self.assertEqual(result["possible_allocation"], {"A": "2", "B": "1"})
+        self.assertEqual(result["routes_to_confirm"], [{"person": "A", "slot": "2"}])
+
+    def test_either_tied_minimum_names_only_its_required_enquiry(self):
+        offers = [
+            {"person": "A", "confirmed": [], "unconfirmed": ["A", "B"]},
+            {"person": "B", "confirmed": ["A", "B"]},
+        ]
+        result = check_capacity(["A", "B"], offers)
+        allocation = result["possible_allocation"]
+        self.assertEqual(set(allocation.values()), {"A", "B"})
+        self.assertEqual(result["routes_to_confirm"], [{"person": "A", "slot": allocation["A"]}])
+
     def test_two_people_share_one_phone_slot(self):
         slots = ["phone-1", "written-1", "written-2"]
         offers = [
@@ -112,6 +132,12 @@ class BookingCapacityTests(unittest.TestCase):
                     {"person": person, "slot": slot}
                     for person, slot in allocation.items() if slot not in known[person]
                 ])
+                minimum = min(
+                    sum(slot not in known[person] for person, slot in zip(people, fit))
+                    for fit in assignments
+                    if all(slot in possible[person] for person, slot in zip(people, fit))
+                )
+                self.assertEqual(len(actual["routes_to_confirm"]), minimum, edges)
             else:
                 self.assertEqual(actual["status"], "insufficient", edges)
                 self._check_shortfall(actual["shortfall"], possible)
