@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.1 · 28 November 2026
+
+An unfamiliar reader can challenge the question or decline at the entrance. A worked handover carries the exact fields for a scoped refusal. A replay shows what changes when a correction reaches selection, including the result from an ordinary notebook. The [single-file edition](editions/0.6.1/TRACE-0.6.1.md) brings together the full manuscript, mathematical companion, mathematical foundations §§1–8, source guide and complete 0.5 specification, including its original case records. The historical 0.6 ledger describes the earlier edit.
+
 ## 0.6 · final reading text, 28 November 2026
 
 The short spine, full manuscript and mathematical companion follow decisions through evidence, timing, consent and support. The [source guide](research/trace-0.6-foundations/build-reconstruction/EDITION-SOURCES.md) identifies the original technical profiles and cases that readers can consult in full. The final opening follows a learner who chooses private practice and keeps a separate teaching decision open.
