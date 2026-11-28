@@ -2,7 +2,9 @@
 
 TRACE is a voluntary structural language for examining and developing possible futures under uncertainty. It connects participants' aims, evidence, usable routes, timing, burdens, refusal and correction across a changing situation.
 
-**TRACE 0.6.1 · 28 November 2026** · [PDF](editions/0.6.1/TRACE-0.6.1.pdf) · [Single-file manuscript and mathematics](editions/0.6.1/TRACE-0.6.1.md) · [Short spine](editions/0.6.1/spine.md)
+**TRACE 0.6.2 · 28 November 2026** · [PDF](editions/0.6.2/TRACE-0.6.2.pdf) · [Single-file manuscript and mathematics](editions/0.6.2/TRACE-0.6.2.md) · [Short spine](editions/0.6.2/spine.md) · [Runnable examples](editions/0.6.2/TRACE-0.6.2-examples.zip)
+
+**TRACE 0.6.1 · previous reading edition** · [PDF](editions/0.6.1/TRACE-0.6.1.pdf) · [Single-file manuscript and mathematics](editions/0.6.1/TRACE-0.6.1.md) · [Short spine](editions/0.6.1/spine.md)
 
 **TRACE 0.6 · previous reading text** · [Read the short spine](research/trace-0.6-foundations/build-reconstruction/SPINE.md) · [Read the full manuscript](research/trace-0.6-foundations/build-reconstruction/CANDIDATE.md) · [Run the mathematics](research/trace-0.6-foundations/build-reconstruction/README.md)
 

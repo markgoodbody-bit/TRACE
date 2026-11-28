@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.2 · 28 November 2026
+
+The cupboard example now states when a report about one kit can change the forecast for the other. The guide-booking example names who received each message and whose deadline it can still meet. A missed appointment and a usable replacement have separate clocks. The Oak Print handover carries the sender and the sketch version with the refusal. The [manuscript](editions/0.6.2/TRACE-0.6.2.md), [PDF](editions/0.6.2/TRACE-0.6.2.pdf), [short spine](editions/0.6.2/spine.md) and [runnable examples](editions/0.6.2/TRACE-0.6.2-examples.zip) can each be passed on separately. [Team review](https://github.com/markgoodbody-bit/COM/issues/957)
+
 ## 0.6.1 · 28 November 2026
 
 An unfamiliar reader can challenge the question or decline at the entrance. A worked handover carries the exact fields for a scoped refusal. A replay shows what changes when a correction reaches selection, including the result from an ordinary notebook. The [single-file edition](editions/0.6.1/TRACE-0.6.1.md) brings together the full manuscript, mathematical companion, mathematical foundations §§1–8, source guide and complete 0.5 specification, including its original case records. The historical 0.6 ledger describes the earlier edit.
