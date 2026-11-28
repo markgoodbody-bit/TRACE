@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.3 · 28 November 2026
+
+The example calculator now filters unavailable actions before comparing policies, rejects conflicting capacity entries, and carries a decisive timing failure through a missing second limit. The [full reading edition](editions/0.6.3/TRACE-0.6.3.md) displays the mathematical foundations in GitHub as well as in print. [PDF](editions/0.6.3/TRACE-0.6.3.pdf) · [Examples](editions/0.6.3/TRACE-0.6.3-examples.zip)
+
 ## 0.6.2 · 28 November 2026
 
 The cupboard example now states when a report about one kit can change the forecast for the other. The guide-booking example names who received each message and whose deadline it can still meet. A missed appointment and a usable replacement have separate clocks. The Oak Print handover carries the sender and the sketch version with the refusal. The [manuscript](editions/0.6.2/TRACE-0.6.2.md), [PDF](editions/0.6.2/TRACE-0.6.2.pdf), [short spine](editions/0.6.2/spine.md) and [runnable examples](editions/0.6.2/TRACE-0.6.2-examples.zip) can each be passed on separately. [Team review](https://github.com/markgoodbody-bit/COM/issues/957)

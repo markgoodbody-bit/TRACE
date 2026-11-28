@@ -50,7 +50,8 @@ def support(rows, timing, capacity, fallback_units=2):
     if timing not in ("early", "late"):
         raise ValueError("observation timing must be early or late")
     enough_fallback_capacity = fallback_fits(capacity, fallback_units)
-    policies = list(itertools.product(ROUTES, repeat=2 if timing == "early" else 1))
+    routes = ROUTES if enough_fallback_capacity else ("direct",)
+    policies = list(itertools.product(routes, repeat=2 if timing == "early" else 1))
     scored = []
     for policy in policies:
         chance = sum((p for key, p in worlds
@@ -165,21 +166,31 @@ def delivery_route(*, acknowledgement_time, delivery_time, backup_available, bac
             raise ValueError("times must be integers or null")
     if type(backup_available) is not bool or type(backup_cancelled_before_delivery) is not bool:
         raise ValueError("backup states must be explicit booleans")
-    if due_time is None or hardening_time is None:
-        return {"status": "UNKNOWN", "reason": "due or hardening time unavailable"}
-    available_times = [delivery_time]
+    def qualifies(time):
+        if time is None:
+            return None
+        if due_time is not None and not delivered_by_due(time, due_time):
+            return False
+        if hardening_time is not None and not before_hardening(time, hardening_time):
+            return False
+        if due_time is None or hardening_time is None:
+            return None
+        return True
+
+    outcomes = [qualifies(delivery_time)]
     if backup_available and not backup_cancelled_before_delivery:
-        available_times.append(backup_time)
-    known_success = any(t is not None and delivered_by_due(t, due_time) and
-                        before_hardening(t, hardening_time) for t in available_times)
-    if known_success:
+        outcomes.append(qualifies(backup_time))
+    if True in outcomes:
         status = "SUPPORTED_IN_MODEL"
-    elif any(t is None for t in available_times):
+    elif None in outcomes:
         status = "UNKNOWN"
     else:
         status = "NOT_SUPPORTED_IN_MODEL"
-    return {"status": status, "acknowledgement": acknowledgement_time,
-            "basis": "single stipulated comparable clock; cancellation flag is before backup delivery; not authorisation or observed delivery"}
+    result = {"status": status, "acknowledgement": acknowledgement_time,
+              "basis": "single stipulated comparable clock; cancellation flag is before backup delivery; not authorisation or observed delivery"}
+    if due_time is None or hardening_time is None:
+        result["reason"] = "due or hardening time unavailable"
+    return result
 
 
 def simulate_scenario(scenario):
@@ -222,9 +233,13 @@ def main():
         print(json.dumps(workshop_inquiry(scenario["worlds"]), indent=2))
         return
     if args.input:
-        with open(args.input, encoding="utf-8") as stream:
-            scenario = json.load(stream)
-        print(json.dumps(simulate_scenario(scenario), indent=2))
+        try:
+            with open(args.input, encoding="utf-8") as stream:
+                scenario = load_json_request(stream)
+            result = simulate_scenario(scenario)
+        except (ValueError, OSError) as error:
+            parser.error(str(error))
+        print(json.dumps(result, indent=2))
         return
     rows = [{"direct": d, "f1": a, "f2": b,
              "prob": str((Fraction(18,25) if d else Fraction(7,25)) * Fraction(1,4))}

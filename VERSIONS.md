@@ -2,6 +2,7 @@
 
 | Version | Status | Reading surface |
 |---|---|---|
+| 0.6.3 | Reader edition, 28 November 2026 | [PDF](editions/0.6.3/TRACE-0.6.3.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.3/TRACE-0.6.3.md), [short spine](editions/0.6.3/spine.md), [examples](editions/0.6.3/TRACE-0.6.3-examples.zip) |
 | 0.6.2 | Reader edition, 28 November 2026 | [PDF](editions/0.6.2/TRACE-0.6.2.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.2/TRACE-0.6.2.md), [short spine](editions/0.6.2/spine.md), [examples](editions/0.6.2/TRACE-0.6.2-examples.zip) |
 | 0.6.1 | Reader edition, 28 November 2026 | [PDF](editions/0.6.1/TRACE-0.6.1.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.1/TRACE-0.6.1.md), [short spine](editions/0.6.1/spine.md) |
 | 0.6 | Final reading text, 28 November 2026 | [Short spine](research/trace-0.6-foundations/build-reconstruction/SPINE.md), [full manuscript](research/trace-0.6-foundations/build-reconstruction/CANDIDATE.md), [executable cases and assumptions](research/trace-0.6-foundations/build-reconstruction/README.md) |
