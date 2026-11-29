@@ -2,7 +2,7 @@
 
 TRACE is a voluntary structural language for examining and developing possible futures under uncertainty. It connects participants' aims, evidence, usable routes, timing, burdens, refusal and correction across a changing situation.
 
-**TRACE 0.6.6 · 29 November 2026** · [Standalone AI spine (Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE.md) · [PDF](editions/0.6.6/TRACE-0.6.6.pdf) · [Single-file manuscript and mathematics](editions/0.6.6/TRACE-0.6.6.md) · [Spine with chapter links](editions/0.6.6/spine.md) · [Runnable examples](editions/0.6.6/TRACE-0.6.6-examples.zip)
+**TRACE 0.6.6 · 29 November 2026** · [Full AI spine (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE.md) · [PDF](editions/0.6.6/TRACE-0.6.6.pdf) · [Single-file manuscript and mathematics](editions/0.6.6/TRACE-0.6.6.md) · [Spine with chapter links](editions/0.6.6/spine.md) · [Runnable examples](editions/0.6.6/TRACE-0.6.6-examples.zip)
 
 **TRACE 0.6.5 · previous reading edition** · [PDF](editions/0.6.5/TRACE-0.6.5.pdf) · [Single-file manuscript and mathematics](editions/0.6.5/TRACE-0.6.5.md) · [Short spine](editions/0.6.5/spine.md) · [Runnable examples](editions/0.6.5/TRACE-0.6.5-examples.zip)
 
