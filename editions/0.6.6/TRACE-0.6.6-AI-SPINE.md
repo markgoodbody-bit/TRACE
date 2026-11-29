@@ -25,7 +25,7 @@ references = provenance/optional expansion; all 0.6.6 sections present here; ext
 
 **Entry points**
 
-[Navigation](#b01) · [Selective loop](#b05) · [Claims and routes](#s14) · [Correction windows](#s17) · [Formation](#s19) · [Hope](#fn06) · [Refinement](#fn07) · [Compatibility](#b28) · [Independent return](#s33)
+[Navigation](#b01) · [Selective loop](#b05) · [Claims and routes](#s14) · [Correction windows](#s17) · [Formation](#s19) · [Hope](#fn06) · [Refinement](#fn07) · [Worked spine audit](#b35) · [Compatibility](#b28) · [Independent return](#s33)
 
 ## Working text and cases
 
@@ -628,9 +628,11 @@ hold proof=booking-specific operator record + supported later route; stop power 
 `L603–620 / book-can-the-musician-apply-next-season` · [R16](#r16) [FN07](#fn07)
 
 ```text
-current gig confirmed + refusal kept performance out of public list & score. Next season goal=apply unranked, choose exactly one accessible channel, filing6min, finish<12:00
-eligible rule | desk,portal: desk-only=(1,0); portal-only=(0,1); opt-in-required=(0,0). γ(o)=rules consistent with current handover; promise channel c iff γ(o)⊆S_c; ∀rule∃channel ⇏ ∃channel∀rule; eligibility=?
-rule holder → musician receives correct channel11:53 → finish11:59; start11:54→12:00 misses. Ranked-only ⇒ directions alone ineffective; authorised rule change+timely notice may open route; later selection for gig separate
+current gig confirmed + refusal kept performance out of public list & score. Next-season aim=apply unranked; accessible channels={desk,portal}; filing limit≤1; musician chooses desk,portal or neither. Filing takes 6min; finish<12:00
+R={D:desk-only,P:portal-only,K:ranking opt-in required}; (desk,portal) counts for timely unranked filing: D=(1,0), P=(0,1), K=(0,0). S_c={r∈R: timely filing via c counts}; promise(c|o) requires γ(o)⊆S_c. Current handover o₀ ⇒ γ(o₀)={D,P,K}; eligibility=?. Confirm unranked filings accepted ⇒ γ(o₁)={D,P}; each has some channel, no one channel works in both
+authoritative qualifying channel received11:53 + musician chooses it and starts immediately ⇒ can finish11:59; start11:54→12:00 misses. K ⇒ directions alone insufficient; authorised rule change+timely notice may open route. Filing and later selection each need own evidence
+derived spine audit (FN07/FN08; two constructed histories): fix D, usable desk, correct reply received11:53, 6min filing, finish<12:00. h₁=musician chooses desk, files11:59; h₂=musician declines, no filing. α=project to evidence held at 11:53; α(h₁)=α(h₂)=o. Within this pair γ(o)={h₁,h₂}
+S_can={h₁,h₂} (timely qualifying option at 11:53); S_filed={h₁} (qualifying application actually filed by noon). γ(o)⊆S_can; γ(o)⊄S_filed. Return channel+deadline to musician; filed=? until supported by later evidence. Choice to decline stays theirs
 @L613 unranked desk-only→(desk,portal)=(1,0)
 @L614 unranked portal-only→(desk,portal)=(0,1)
 @L615 ranking opt-in required→(desk,portal)=(0,0)
