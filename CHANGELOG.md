@@ -1,5 +1,11 @@
 # Change log
 
+## 0.6.7 · 29 November 2026
+
+In [Leah’s housing case](editions/0.6.7/TRACE-0.6.7.md#book-1-begin-with-a-living-situation), the same closure entry fits two different rooms. The [bicycle workshop](editions/0.6.7/TRACE-0.6.7.md#book-one-navigation-pass) lets the learner’s aim and available time change the offer. The [university case](editions/0.6.7/TRACE-0.6.7.md#book-6-a-compact-view-with-an-escape-hatch) gives one student a way to reopen a loss after a common deadline extension. A link beside the clocks leads to the companion’s two timing rules. Their development drew on three NotebookLM overviews of TRACE 0.6.6 and ME 1.2.5, supplied by Mark.
+
+[Full AI spine r001](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md) · [Chapter-linked spine](editions/0.6.7/spine.md) · [PDF](editions/0.6.7/TRACE-0.6.7.pdf) · [Offline examples](editions/0.6.7/TRACE-0.6.7-examples.zip)
+
 ## 0.6.6 · 29 November 2026
 
 The [North Hall case](editions/0.6.6/TRACE-0.6.6.md#book-a-warning-before-dispatch) follows a confirmed hold through an authorised reversal. When word reaches the steward changes which households they can still help. The [replay](research/trace-0.6-foundations/build-reconstruction/dispatch.py) tracks the original hold, the change of order and the dispatch record separately. [Short spine](editions/0.6.6/spine.md) · [PDF](editions/0.6.6/TRACE-0.6.6.pdf) · [Offline examples](editions/0.6.6/TRACE-0.6.6-examples.zip)
