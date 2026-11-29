@@ -99,7 +99,9 @@ try {
   await connect("Download contains earlier observations, conditional moves and the named case",async()=>{
     const cdp=await page.createCDPSession();
     await cdp.send("Browser.setDownloadBehavior",{behavior:"allow",downloadPath:tmp});
-    const file=path.join(tmp,"TRACE-0.6.5-handover.txt");
+    const edition = (await page.title()).match(/^TRACE Navigator · (\d+\.\d+\.\d+)$/);
+    assert.ok(edition, "The navigator identifies its edition");
+    const file = path.join(tmp, "TRACE-" + edition[1] + "-handover.txt");
     async function getDownload() {
       await click("download");
       for(let attempt=0;attempt<30;attempt++){

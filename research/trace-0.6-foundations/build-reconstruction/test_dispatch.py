@@ -1,7 +1,7 @@
 import unittest
 from dataclasses import replace
 
-from dispatch import DispatchTimeline, evaluate
+from dispatch import DispatchTimeline, evaluate, reversible_notice
 
 
 class DispatchTests(unittest.TestCase):
@@ -74,6 +74,56 @@ class DispatchTests(unittest.TestCase):
         ):
             with self.subTest(events=events), self.assertRaises(ValueError):
                 DispatchTimeline(**events)
+
+
+class ReversibleNoticeTests(unittest.TestCase):
+    def test_same_hold_receipt_in_both_histories(self):
+        held = dict(dispatch_result="HELD", dispatch_readback_at=32)
+        sent = dict(lift_at=27, lift_readback_at=31, dispatch_result="SENT", dispatch_readback_at=32)
+        for minute in (16, 17, 18, 27, 28, 30):
+            self.assertEqual(reversible_notice(minute, **held), reversible_notice(minute, **sent))
+        record = reversible_notice(18, **sent)
+        self.assertEqual((record["hold_effective_at"], record["hold_readback_at"]), (17, 18))
+        self.assertIsNone(record["instruction_at_dispatch"])
+
+    def test_one_minute_warning_route_has_a_strict_boundary(self):
+        early = reversible_notice(28, lift_at=27, lift_readback_at=28)
+        edge = reversible_notice(29, lift_at=27, lift_readback_at=29)
+        late = reversible_notice(31, lift_at=27, lift_readback_at=31)
+        self.assertIn("one-minute channel", early["next_action"])
+        self.assertNotEqual(early["next_action"], edge["next_action"])
+        self.assertIn("still reachable", edge["next_action"])
+        self.assertIn("could still avoid a trip", late["next_action"])
+        self.assertIsNone(late["original_notice_at_dispatch"])
+        self.assertEqual(late["south_hall"], "continue")
+
+    def test_order_and_actual_dispatch_are_independent_evidence(self):
+        for lift, order in ((None, "HOLD"), (27, "SEND_ORIGINAL"), (30, "HOLD"), (31, "HOLD")):
+            for outcome in ("HELD", "SENT"):
+                with self.subTest(lift=lift, outcome=outcome):
+                    args = dict(lift_at=lift, dispatch_result=outcome, dispatch_readback_at=32)
+                    self.assertIsNone(reversible_notice(31, **args)["original_notice_at_dispatch"])
+                    seen = reversible_notice(32, **args)
+                    self.assertEqual(seen["instruction_at_dispatch"], order)
+                    self.assertEqual(seen["original_notice_at_dispatch"], outcome)
+                    self.assertEqual(seen["south_hall"], "continue")
+                    self.assertEqual(seen["hold_readback_at"], 18)
+
+    def test_dispatch_record_can_be_first_evidence_of_reinstatement(self):
+        args = dict(lift_at=27, lift_readback_at=34, dispatch_result="SENT", dispatch_readback_at=32)
+        self.assertIsNone(reversible_notice(31, **args)["lift_effective_at"])
+        seen = reversible_notice(32, **args)
+        self.assertEqual(seen["lift_effective_at"], 27)
+        self.assertIsNone(seen["lift_readback_at"])
+        self.assertEqual(reversible_notice(34, **args)["lift_readback_at"], 34)
+
+    def test_reject_impossible_returns(self):
+        for args in (dict(lift_at=17), dict(lift_at=True), dict(lift_readback_at=28),
+                     dict(lift_at=27, lift_readback_at=26), dict(dispatch_readback_at=31),
+                     dict(dispatch_result="SENT", dispatch_readback_at=29),
+                     dict(dispatch_result="DELIVERED")):
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                reversible_notice(32, **args)
 
 
 if __name__ == "__main__":

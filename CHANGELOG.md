@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.6 · 29 November 2026
+
+The [North Hall case](editions/0.6.6/TRACE-0.6.6.md#book-a-warning-before-dispatch) follows a confirmed hold through an authorised reversal. When word reaches the steward changes which households they can still help. The [replay](research/trace-0.6-foundations/build-reconstruction/dispatch.py) tracks the original hold, the change of order and the dispatch record separately. [Short spine](editions/0.6.6/spine.md) · [PDF](editions/0.6.6/TRACE-0.6.6.pdf) · [Offline examples](editions/0.6.6/TRACE-0.6.6-examples.zip)
+
 ## 0.6.5 · 28 November 2026
 
 The [reading edition](editions/0.6.5/TRACE-0.6.5.md) follows a game from its maker to players he may never meet. The next keeper can distinguish two causes, try a change and hand on a result without assigning work to someone resting. The [offline navigator and exact models](editions/0.6.5/TRACE-0.6.5-examples.zip) include a writable handover and a test of whether a fallback survives the wait for evidence. [PDF](editions/0.6.5/TRACE-0.6.5.pdf)

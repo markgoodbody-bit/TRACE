@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRACE Navigator · 0.6.6</title>
+<style>
+:root{color-scheme:light;--ink:#183832;--muted:#4d605a;--teal:#135e52;--line:#c6d1c8;--wash:#eff3e9;--paper:#fffef8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 "Atkinson Hyperlegible Next","Segoe UI",Arial,sans-serif}
+main{max-width:75rem;margin:auto;padding:1.5rem clamp(1rem,4vw,3.5rem) 3rem}header{border-bottom:1px solid var(--line);padding-bottom:1.35rem}
+.brand{font-weight:700;font-size:.88rem;letter-spacing:.04em;color:var(--teal)}h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:normal;line-height:1.14}
+h1{font-size:clamp(2.1rem,4.6vw,3.8rem);margin:.5rem 0}h2{font-size:1.55rem;margin:0 0 .8rem}
+p{margin:.35rem 0 .8rem}.lead{max-width:56ch;color:var(--muted)}.switch,.buttons{display:flex;flex-wrap:wrap;gap:.5rem}
+button,select,textarea{font:inherit;color:inherit}button{background:var(--paper);border:1px solid #798e83;border-radius:.25rem;padding:.45rem .9rem;cursor:pointer}
+button[aria-pressed=true],.primary{background:var(--teal);color:#fff;border-color:var(--teal)}:focus-visible{outline:3px solid #a45016;outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(1.3rem,4vw,3.2rem);padding-top:1.55rem;align-items:start}
+section.fields{margin-bottom:1.45rem}.field{display:block;margin:.8rem 0}.field span{display:block;font-weight:600;font-size:.94rem;margin-bottom:.18rem}
+.field small,small,.hint{display:block;color:var(--muted);font-size:.88rem}textarea,select{width:100%;background:white;border:1px solid #91a297;border-radius:.25rem;padding:.52rem .65rem;font-size:.97rem}
+textarea{resize:vertical;min-height:3.65rem;line-height:1.4}select{min-height:2.55rem}summary{cursor:pointer;color:var(--teal);font-weight:600}
+aside{background:var(--wash);padding:clamp(1rem,2vw,1.5rem);border-top:3px solid var(--teal);border-radius:.12rem}
+#preview,.past{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;margin:.6rem 0 1rem;line-height:1.52}
+#notice{min-height:1.4em;color:var(--teal)}details{margin:.55rem 0}#past summary{margin-top:.8rem}
+@media(max-width:49rem){.grid{grid-template-columns:minmax(0,1fr)}}
+@media print{main{max-width:none;padding:0}header,.inputs,.buttons,#notice,.hint,.brand{display:none}.grid{display:block}aside{background:white;border:0}.past{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><div class="brand">TRACE Navigator · 0.6.6</div>
+<h1>After the first try</h1>
+<p class="lead">Follow a future someone cares about from one attempt to the next. Write down only what they have agreed can travel.</p>
+<div class="switch" role="group" aria-label="Choose a case"><button id="example" aria-pressed="true">Worked example</button><button id="own" aria-pressed="false">My own case</button></div>
+</header>
+<div class="grid"><div class="inputs">
+<section class="fields"><h2>The situation</h2>
+<label class="field"><span>Whose future, and what would they like?</span><textarea id="aim" rows="2"></textarea></label>
+<label class="field"><span>Where does their choice stand?</span><select id="wish"><option value="open">Their choice is open</option><option value="chosen">They want to pursue this aim</option><option value="rest">They want to rest while the aim stays open</option><option value="ended">They have set this aim aside or changed it</option></select></label>
+<label class="field"><span>What could someone try?</span><textarea id="trial" rows="2"></textarea></label>
+<label class="field"><span>What must the next person keep in view?</span><small>Include costs already borne, a time limit, or a request for privacy or rest.</small><textarea id="limits" rows="2"></textarea></label>
+</section>
+<section class="fields"><h2>What came back?</h2>
+<label class="field"><span>Result of this attempt</span><select id="outcome"><option value="untried">No usable result yet</option><option value="worked">It worked under the trial conditions</option><option value="obstacle">A particular obstacle was identified</option><option value="unclear">Several explanations still fit</option></select></label>
+<label class="field"><span>What was observed, by whom and when?</span><textarea id="evidence" rows="2"></textarea></label>
+<details id="plans"><summary>What would each result change?</summary>
+<label class="field"><span>While the result is open</span><textarea id="untried" rows="2"></textarea></label>
+<label class="field"><span>If it works</span><textarea id="worked" rows="2"></textarea></label>
+<label class="field"><span>If a particular obstacle is identified</span><textarea id="obstacle" rows="2"></textarea></label>
+<label class="field"><span>If the cause is unclear</span><textarea id="unclear" rows="2"></textarea></label>
+</details></section>
+<section class="fields"><h2>Who could carry that step?</h2>
+<label class="field"><span>Person and proposed work</span><textarea id="holder" rows="2"></textarea></label>
+<label class="field"><span>What covers the work, when and on whose terms?</span><small>State the agreement or duty, its source and its limit. A previous turn can have different terms.</small><textarea id="terms" rows="2"></textarea></label>
+<label class="field"><span>Support for this particular next step</span><select id="support"><option value="open">Still open</option><option value="agreed">Agreed or covered by a specific duty</option><option value="closed">Declined, withdrawn or expired</option></select></label>
+</section></div>
+<aside aria-label="Handover"><h2 id="caseTitle">Worked example</h2><div id="preview"></div>
+<label class="field"><span>Which turns may travel?</span><select id="share"><option value="current">Only the current turn</option><option value="history">Earlier turns and the current turn</option></select></label>
+<div class="buttons"><button type="button" class="primary" id="next">Keep this turn and start another</button><button type="button" id="download">Download handover</button></div>
+<p id="notice" role="status"></p><p class="hint">Changing a reported attempt keeps its earlier turn here. The download starts with the current turn only. Closing this page clears your notes.</p>
+<div id="past"></div></aside></div>
+<noscript>This editor requires JavaScript. You can use the same questions on paper.</noscript>
+</main>
+<script>
+"use strict";
+const fields = ["aim","wish","trial","limits","outcome","evidence","untried","worked","obstacle","unclear","holder","support","terms"];
+const routes = ["untried","worked","obstacle","unclear"];
+const element = id => document.getElementById(id);
+function fresh() {
+  return {aim:"",wish:"open",trial:"",limits:"",outcome:"untried",evidence:"",
+    untried:"",worked:"",obstacle:"",unclear:"",holder:"",support:"open",terms:""};
+}
+const sample = Object.assign(fresh(), {
+  aim:"Ivo wants future players he may never meet to play and change his game.",
+  wish:"chosen", trial:"Ivo offered twenty minutes to show one round. Try his rule card and textured copies with a willing player who missed the lesson.",
+  limits:"Rae would like a set playable by touch and asked for no contact until next month. Ivo is moving. Nobody has taken on continuing custody.",
+  outcome:"unclear", evidence:"Thursday, the trial organiser received the player's note: ‘I couldn't finish the first round.’",
+  untried:"Keep the copy and the card together if a keeper agrees. Leave the trial open for a willing player.",
+  worked:"Keep this copy and invite another willing player to try changing one rule. Ask whether anyone wants to keep the kit.",
+  obstacle:"If the player identified two textures they mixed up, change one of those textures. If they identified an unclear setup rule, revise that line. Offer a fresh uncoached trial.",
+  unclear:"Offer a short test with the pieces alone, then the written setup. Let the player or another willing tester choose whether to take part.",
+  holder:"The organiser can ask a volunteer to prepare the two short checks; any player's time is theirs to offer."
+});
+const work = {example:{draft:sample,history:[]}, own:{draft:fresh(),history:[]}};
+let mode = "example";
+const wishes = {open:"The person's choice is open.",chosen:"They want to pursue this aim.",rest:"They want to rest. Keep the future open on terms they have already authorised.",ended:"They have set this aim aside or changed it."};
+const results = {untried:"No usable result yet.",worked:"Worked under the trial conditions.",obstacle:"A particular obstacle was identified.",unclear:"Several explanations still fit."};
+function summary(d, includeAlternatives=false) {
+  const isObserved = d.outcome !== "untried" && Boolean(d.trial.trim() && d.evidence.trim());
+  const route = isObserved ? d.outcome : "untried";
+  const proposal = d[route].trim();
+  const text = [
+    "Aim · " + (d.aim.trim() || "No aim recorded.") + " " + wishes[d.wish],
+    "Attempt · " + (d.trial.trim() || "No attempt described."),
+    "Return · " + results[route] + (d.evidence.trim() ? " " + d.evidence.trim() : ""),
+    "Carry forward · " + (d.limits.trim() || "Costs, limits and contact terms remain to be established.")
+  ];
+  if (!isObserved && d.outcome !== "untried") text.push("Evidence needed · Describe the attempt and give the shareable observation and its source before relying on this result.");
+  const cover = d.support === "closed" ? "Declined, withdrawn or expired." :
+    d.support === "agreed" && d.holder.trim() && d.terms.trim() ? "A holder and terms are recorded for this step." : "Still open.";
+  text.push("Support for this step · " + cover);
+  if (d.holder.trim()) text.push("Possible holder · " + d.holder.trim());
+  if (d.terms.trim()) text.push("Terms reported · " + d.terms.trim());
+  if (d.wish === "ended") {
+    text.push("Next · Close this route for the earlier aim. Leave any new aim for its holder to name. Carry outstanding duties separately.");
+  } else if (d.support === "closed") {
+    text.push("Next · This holder's route is closed on the recorded terms. Respect their answer. Another route needs its own holder and agreement.");
+  } else if (d.wish === "open" || !d.aim.trim()) {
+    text.push("Next · The aim or the person's choice is still open. Keep proposals conditional and respect the recorded contact terms.");
+  } else if (!proposal) {
+    text.push("Next · Name what this result would change and who could take that decision.");
+  } else {
+    text.push("Proposed move · " + proposal);
+    if (d.support === "agreed" && d.holder.trim() && d.terms.trim()) {
+      text.push(d.wish === "rest"
+        ? "Next · The person can rest. A separate willing or responsible holder can carry only the work covered by the recorded terms. Leave any demand on the resting person open."
+        : "Next · The named holder can take up the proposal within the recorded terms. Check what actually happens.");
+    } else {
+      text.push("Next · The proposal still needs a named holder and support covering this step. Keep it open on the recorded contact terms.");
+    }
+  }
+  if (includeAlternatives) {
+    const conditional = routes.filter(key => d[key].trim()).map(key => results[key]+" "+d[key].trim());
+    if (conditional.length) text.push("Contingencies recorded this turn · Each later move needs its own holder and terms.\n"+conditional.join("\n"));
+  }
+  return text.join("\n\n");
+}
+function report() {
+  const w = work[mode];
+  const heading = mode === "example" ? "Invented game example" : "My own case";
+  const everything = element("share").value === "history";
+  const turns = everything ? [...w.history, summary(w.draft,true)] : [summary(w.draft,true)];
+  const offset = everything ? 0 : w.history.length;
+  return "TRACE Navigator 0.6.6 · " + heading + "\n\n" + turns.map((v,i) => "Turn " + (i+1+offset) + "\n\n" + v).join("\n\n————————\n\n");
+}
+function render() {
+  const w=work[mode];
+  element("preview").textContent=summary(w.draft);
+  element("caseTitle").textContent=(mode==="example" ? "Invented game" : "Your handover")+" · Turn "+(w.history.length+1);
+  const past=element("past");
+  past.replaceChildren();
+  w.history.forEach((turn,i) => {
+    const details=document.createElement("details"), label=document.createElement("summary"), body=document.createElement("div");
+    label.textContent="Earlier turn "+(i+1);
+    body.className="past";body.textContent=turn;details.append(label,body);past.append(details);
+  });
+}
+function show() {
+  for (const id of fields) element(id).value=work[mode].draft[id];
+  for (const id of ["example","own"]) element(id).setAttribute("aria-pressed",String(id===mode));
+  render();
+}
+for (const id of fields) {
+  const input=element(id);
+  input.addEventListener(input.tagName==="SELECT"?"change":"input",() => {
+    const d=work[mode].draft;
+    if (input.value===d[id]) return;
+    const oldReturn = Boolean(d.trial.trim() && d.evidence.trim()) && d.outcome !== "untried";
+    const differentTrial = (id === "trial" || id === "aim") && oldReturn;
+    const revisedResult = id === "outcome" && oldReturn;
+    const differentHolder = id === "holder" && d.support === "closed";
+    element("notice").textContent="";
+    if (differentTrial || revisedResult || differentHolder) {
+      work[mode].history.push(summary(d,true));
+      element("share").value="current";
+      element("notice").textContent="The earlier turn is kept separately.";
+    }
+    d[id]=input.value;
+    if (differentTrial) {
+      d.outcome="untried";d.evidence="";
+      element("outcome").value=d.outcome;element("evidence").value="";
+    }
+    if (differentHolder) {
+      d.support="open";d.terms="";
+      element("support").value="open";element("terms").value="";
+    }
+    if (id==="outcome") { d.evidence=""; element("evidence").value=""; }
+    const scopeChanged=["aim","wish","trial","limits","outcome","evidence","holder","terms"].includes(id) || id===d.outcome || (id==="untried" && !(d.trial.trim() && d.evidence.trim()));
+    if (d.support==="agreed" && scopeChanged) {
+      d.support="open";element("support").value="open";
+      if(id!=="terms"){d.terms="";element("terms").value="";}
+      element("notice").textContent="The proposed work or its basis changed. Confirm the terms for this step.";
+    }
+    render();
+  });
+}
+for (const id of ["example","own"]) element(id).addEventListener("click",() => {
+  mode=id;element("share").value="current";element("notice").textContent="";element("plans").open=mode==="own";show();
+});
+element("next").addEventListener("click",() => {
+  const w=work[mode],d=w.draft;
+  if(!d.aim.trim() && !d.trial.trim() && !d.evidence.trim()) {
+    element("notice").textContent="Write the aim, attempt or observation before keeping a turn.";return;
+  }
+  w.history.push(summary(d,true));
+  element("share").value="current";
+  w.draft={...d,outcome:"untried",evidence:"",support:d.support==="closed"?"closed":"open",terms:d.support==="closed"?d.terms:""};
+  show();element("notice").textContent="Earlier turn kept. Enter the next observation and its current terms.";
+});
+element("download").addEventListener("click",() => {
+  const url=URL.createObjectURL(new Blob([report()+"\n"],{type:"text/plain;charset=utf-8"}));
+  const link=document.createElement("a");link.href=url;link.download="TRACE-0.6.6-handover.txt";
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  element("notice").textContent="Handover prepared as a text file.";
+});
+show();
+</script></body></html>
