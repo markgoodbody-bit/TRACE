@@ -2,7 +2,7 @@
 
 | Version | Status | Reading surface |
 |---|---|---|
-| 0.6.6 | Reader edition, 29 November 2026 | [Full AI spine (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE.md), [PDF](editions/0.6.6/TRACE-0.6.6.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.6/TRACE-0.6.6.md), [spine with chapter links](editions/0.6.6/spine.md), [examples](editions/0.6.6/TRACE-0.6.6-examples.zip) |
+| 0.6.6 | Reader edition, 29 November 2026 | [Full AI spine r004 (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md), [PDF](editions/0.6.6/TRACE-0.6.6.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.6/TRACE-0.6.6.md), [spine with chapter links](editions/0.6.6/spine.md), [examples](editions/0.6.6/TRACE-0.6.6-examples.zip) |
 | 0.6.5 | Reader edition, 28 November 2026 | [PDF](editions/0.6.5/TRACE-0.6.5.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.5/TRACE-0.6.5.md), [short spine](editions/0.6.5/spine.md), [examples](editions/0.6.5/TRACE-0.6.5-examples.zip) |
 | 0.6.4 | Reader edition, 28 November 2026 | [PDF](editions/0.6.4/TRACE-0.6.4.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.4/TRACE-0.6.4.md), [short spine](editions/0.6.4/spine.md), [examples](editions/0.6.4/TRACE-0.6.4-examples.zip) |
 | 0.6.3 | Reader edition, 28 November 2026 | [PDF](editions/0.6.3/TRACE-0.6.3.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.3/TRACE-0.6.3.md), [short spine](editions/0.6.3/spine.md), [examples](editions/0.6.3/TRACE-0.6.3-examples.zip) |
@@ -12,6 +12,21 @@
 | 0.5.0 | Current released research specification; efficacy UNVALIDATED | [Complete specification](TRACE-v0.5.md), [release record](RELEASE_v0.5.0.md), [release](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.5.0) |
 | 0.4.0 | Historical released compact specification | [Compact spine](TRACE-SPINE.md), [immutable source](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE-SPINE.md), [release](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.4.0) |
 | 0.3.0 | Historical released full technical donor | [Full reference](TRACE.md), [immutable source](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md), [release](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.3.0) |
+
+## AI spine revisions
+
+Use `TRACE-<source-edition>-AI-SPINE-r<NNN>.md`. The edition identifies the source manuscript. The revision counts published spine files for that edition, starting at `r001`. Each change to the published bytes takes the next number, including a header-only edit. Redistributing identical bytes keeps their number. The current revision identifies itself in its title and `artifact_id` field.
+
+In a review or handover, cite the full filename and a commit-pinned link or its SHA-256. The table assigns revision names retrospectively to the first three copies and preserves their original bytes. The legacy unnumbered repository path is frozen at r003.
+
+| File | Change | SHA-256 of the downloadable file |
+|---|---|---|
+| [TRACE-0.6.6-AI-SPINE-r001.md](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r001.md) | First-decision outline. [Original publication](https://github.com/markgoodbody-bit/TRACE/blob/5b443b0448007cc922053d356423e7ade3cdfb79/editions/0.6.6/TRACE-0.6.6-AI-SPINE.md) | `0809e0ff9f51b9f941163f486e0dad2f31f4e97aed1cc62fbf84c95735b5aba4` |
+| [TRACE-0.6.6-AI-SPINE-r002.md](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r002.md) | Full structural spine before the B35 correction. [Original publication](https://github.com/markgoodbody-bit/TRACE/blob/6ceef0120bfc417cace978f67b679015950cc420/editions/0.6.6/TRACE-0.6.6-AI-SPINE.md) | `902d88d991efa3d7ec0525b262c8ff9049f350ff0fda788a7033ef6a194b85c0` |
+| [TRACE-0.6.6-AI-SPINE-r003.md](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r003.md) | B35 restores the musician’s choice to decline and includes its two-history audit. [Original publication](https://github.com/markgoodbody-bit/TRACE/blob/20d4a8e69e8006eaf1d230fd651cc3c0956d5d13/editions/0.6.6/TRACE-0.6.6-AI-SPINE.md) | `c068324e41784cbfe7189403684d6ab75fc924f339e1bb1736b47f75ea568904` |
+| [TRACE-0.6.6-AI-SPINE-r004.md](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md) | Adds the revision to the title and identity fields. Reasoning text matches r003 | `fcdfbf74387c37230e80d0eed0c02f6c13bb8e6d7b47b20e5a2ba02f1f1094f7` |
+
+Run `python3 checks/verify_ai_spines.py --history` in a full repository checkout to verify the register against the files and their first commits.
 
 See [HISTORY.md](HISTORY.md) for the archival file guide. Historical paths remain at their original locations to preserve incoming links. The immutable source links fix their historical bytes even if a future repository layout changes. A v0.5 research specification can coexist with these contracts without silently claiming implementation of all donor machinery.
 
