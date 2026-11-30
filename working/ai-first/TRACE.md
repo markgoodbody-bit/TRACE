@@ -24,6 +24,8 @@ If compatible details change the next move, use ζ⁺ to open the actor or relat
 
 ↩ Return an observed effect to someone who can act on it. Keep a proposed change, a chosen act and its observed effect distinguishable. A correction or an unanticipated possibility can change the next choice.
 
+Check for a [usable way to answer back](#answer-back) while the selector can still change the act. Carry an affected party’s stake with its evidence and source, including when they cannot give their own account. Record timely receipt, consideration and agreement separately. Attribute assent only where there is evidence of it.
+
 [A new practice route](#practice) · [Act on a claim](#act) · [Open a compressed claim](#zoom) · [Human audit](#audit)
 
 <a id="practice"></a>
@@ -55,6 +57,23 @@ Keep each goal with its holder. For a decision-bearing claim carry its source, s
 
 Compare a proposed plan with a named alternative using the same actor, goal, evidence and horizon. Keep an opportunity to choose, choosing it and observed attainment as distinct claims. The same attempt can create a capability for one participant and leave another with extra work.
 
+<a id="answer-back"></a>
+
+### Can the account reach the selector?
+
+Ninety-nine families endorse destroying the contents of a closing archive. A child stands to lose the only recording of their late father’s voice. In this example the choice locks at 17:00. The authorised selector can still consider an account and spare the recording at 16:59.
+
+Hold the endorsements and the child’s stake fixed. Trace the account through `Π` for the actor who can decide.
+
+| What happens to the account | What it establishes |
+| --- | --- |
+| The selector receives it at 16:59, considers it and disagrees. | Record timely receipt and disagreement. Carry the reason and any available review route. |
+| The selector receives it at 16:59, considers it and agrees. | Record timely receipt and agreement. Check what the selector actually chooses and what happens to the recording. |
+| The archive logs it at 16:59. The onward route is unverified. | Receipt by the selector is UNKNOWN. Check that route while time remains. |
+| The selector first receives it at 17:00. | It misses the decision window. Carry the account into any later review. |
+
+If the child cannot give their own account, the archivist’s inventory can supply evidence about the recording. Name the evidence source and the basis for anyone speaking on the child’s behalf. In this variant the child’s own assent is UNKNOWN. The ninety-nine endorsements belong to the families who gave them.
+
 <a id="zoom"></a>
 
 ## Open a compressed claim
@@ -76,6 +95,7 @@ The worked case stipulates the clock, same-block commitments, keeper’s reserva
 | Compression and guarantee | The fibre and the implementation condition in [Foundations §7](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-7-recursive-refinement-make-compression-answerable). The root’s nonempty check makes inconsistent premises visible in this reading. |
 | Inward and outward zoom | Entity and relation maps in [earlier TRACE, L2519–2556](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2519-L2556). Separate graph and limit merges in [L2695–2739](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2695-L2739). |
 | Scoped return and use at both scales | The [university outage](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#book-6-a-compact-view-with-an-escape-hatch) keeps the class extension alongside a particular student’s missed lab slot. [B01](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b01) · [B16](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b16). |
+| Answer-back and representation | Who can contest and which answer can change the act in [B01](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b01) and [FN03](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#fn03). Representation and a usable route to a responsible receiver in [ME 1.2.6 L273](https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.md#L273) and [L357](https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.md#L357). [CC’s source and assent check](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291732517). |
 
 A finite replay enumerated three reservation states and two tutor-agreement states. All six give the same summary. Only the combination of a reservation for Ari and the scoped agreement supports the private offer. Retrieving a record without a change in the booking leaves the actual reservation as it was. Placing a permitted reservation and securing a willing tutor changes what can be offered. The replay also checks that an earlier reservation for someone else stands, that Ari can decline, and that an accepted booking leaves the performance claim open until the observation.
 
