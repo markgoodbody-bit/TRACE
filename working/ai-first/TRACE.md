@@ -82,7 +82,17 @@ If the child cannot give their own account, the archivist’s inventory can supp
 
 ## Open a compressed claim
 
-Use `ζ⁺` on an entity or a relation whose detail could change what is warranted or who can act. The compact account may match several detailed states. Ask for the smallest useful distinction through an available, permitted aperture. An empty compatible set calls for checking the premises. A mixed set leaves the guarantee open. For a policy that branches on an observation, show who receives it in time to take the branch.
+Use `ζ⁺` on an entity or a relation whose detail could change what is warranted or who can act. The compact account may match several detailed states. Ask for the smallest useful distinction through an available, permitted aperture. For a policy that branches on an observation, show who receives it in time to take the branch.
+
+In the claim `S`, name the act and the time it concerns. Use the evidence available to the person making this decision. In each compatible state `u`, `1_S(u)` is 1 if the claim holds and 0 otherwise.
+
+```text
+{1_S(u) | u ∈ γ_E(s)}     {1} supported    {0} ruled out    {0,1} UNKNOWN    ∅ revisit premises or model
+```
+
+Two witnesses can give conflicting reports in the same world. If either could be mistaken, the underlying fact may stay open. Treating incompatible reports as equally binding facts about the same event can leave no compatible world.
+
+A traveller must cross the same bridge to reach either of two venues. If one host withdraws, the other venue's availability needs its own grounds. If the bridge closes for the whole travel window, both journeys are ruled out in that window. An offer on the traveller's side can still give them a choice if it reaches them with time to decide and act. Arrival needs its own observation.
 
 When coming back with `ζ⁻`, retain the identity and scope of the participants, claims and limits used by the parent decision. Merge the found relations into the parent graph and merge the qualifying limits with their provenance. A count can remain useful for a different question. It should not replace the evidence of an individual result, an authority grant or an earlier burden. Use `↩` to send a scoped result to the next person able to use it. Keep the unsupported part open when further zoom is unavailable.
 
