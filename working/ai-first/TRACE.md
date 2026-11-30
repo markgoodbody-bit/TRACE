@@ -12,7 +12,7 @@ w′ = Φ(w, joint acts, ε)      transition with other influences ε
 xⱼ′ = Πⱼ(w′)                 j’s scoped observation of the result
 
 F = feasible moves            N = acceptable moves under the stated commitments
-A = F ∩ N                     carry authority, agreement, resources and the last useful time
+A = F ∩ N                     carry authority, agreement, resources and the cutoff rule (< or ≤)
 
 α(u) = s                      compress detailed state u to summary s
 γ(s) = {u | α(u) = s}         all compatible details, varying omitted premises jointly
@@ -61,7 +61,7 @@ Compare a proposed plan with a named alternative using the same actor, goal, evi
 
 ### Can the account reach the selector?
 
-Ninety-nine families endorse destroying the contents of a closing archive. A child stands to lose the only recording of their late father’s voice. In this example the choice locks at 17:00. The authorised selector can still consider an account and spare the recording at 16:59.
+Ninety-nine families endorse destroying the contents of a closing archive. A child stands to lose the only recording of their late father’s voice. In this example the account must reach the selector strictly before 17:00, when the choice locks. The authorised selector can still consider an account and spare the recording at 16:59.
 
 Hold the endorsements and the child’s stake fixed. Trace the account through `Π` for the actor who can decide.
 
@@ -92,6 +92,7 @@ The worked case stipulates the clock, same-block commitments, keeper’s reserva
 | --- | --- |
 | Observation, warranted update, selection, transition and next observation | Worked equations and glyphs in [TRACE 0.6.7 L95–116](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#L95-L116) and [AI spine r001 B05](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b05). |
 | Permission, allocation and independent commitments | Joint feasibility and the feasible/permitted intersection in [Foundations §4](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-4-responsibility-connects-commitment-capacity-and-response). Joint contributions to formation in [Foundations §6](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-6-hope-includes-creating-maintaining-and-recovering-support). |
+| Strict and inclusive cutoffs | Compare the required receipt or effect with its own clock limit. [AI spine r001 B15](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b15). |
 | Compression and guarantee | The fibre and the implementation condition in [Foundations §7](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-7-recursive-refinement-make-compression-answerable). The root’s nonempty check makes inconsistent premises visible in this reading. |
 | Inward and outward zoom | Entity and relation maps in [earlier TRACE, L2519–2556](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2519-L2556). Separate graph and limit merges in [L2695–2739](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2695-L2739). |
 | Scoped return and use at both scales | The [university outage](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#book-6-a-compact-view-with-an-escape-hatch) keeps the class extension alongside a particular student’s missed lab slot. [B01](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b01) · [B16](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b16). |
