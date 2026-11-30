@@ -17,6 +17,10 @@ jobs:
           fetch-depth: 0
       - name: Verify published AI spine revisions
         run: python3 checks/verify_ai_spines.py --history
+      - name: Check six 0.6.7 AI spine cases against the manuscript
+        run: |
+          python3 checks/review_spine_067.py
+          python3 -B -m unittest discover -s checks -p 'test_review_spine_067.py'
       - name: Verify released v0.4.0 compact identity and retained v0.3.0 donor
         run: |
           printf '%s  %s\n' 'add22409dcc25d09b26559c7d824ddae047262ac5918a509c2a4234bdc27ce6d' TRACE-SPINE.md | sha256sum -c -

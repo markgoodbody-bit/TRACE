@@ -30,6 +30,12 @@ In a review or handover, cite the full filename and a commit-pinned link or its 
 
 Run `python3 checks/verify_ai_spines.py --history` in a full repository checkout to verify the register against the files and their first commits.
 
+### Checking a draft against TRACE 0.6.7
+
+From the repository root run `python3 checks/review_spine_067.py path/to/draft.md`. With no argument the command reads every numbered 0.6.7 spine. It checks the manuscript digest and compares six selected claims with their cited source sections. These cover what the housing portal establishes (B03), the checked-attempt probabilities in two reply-window cases (B08), equality at a deadline (B15), the complete Python replay including its assertions (B23), pending permission to share (B24), and the two signed comparisons for renewing support (B42). [Checker](checks/review_spine_067.py) · [Regression cases](checks/test_review_spine_067.py) · [Source manuscript](editions/0.6.7/TRACE-0.6.7.md)
+
+A disagreement, missing claim or unrecognised expression returns a nonzero exit and the passage to review. Equivalent fractions and harmless Python comments can pass. The report also lists the passages edited since r001, including those outside the six cases. Exit 0 records agreement on the selected checks. Inspect the edits themselves with `git diff --no-index -- editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md path/to/draft.md`. A result on the six cases leaves other wording and readers’ decisions open.
+
 See [HISTORY.md](HISTORY.md) for the archival file guide. Historical paths remain at their original locations to preserve incoming links. The immutable source links fix their historical bytes even if a future repository layout changes. A v0.5 research specification can coexist with these contracts without silently claiming implementation of all donor machinery.
 
 The earlier [integrated reading candidate](research/TRACE05_Integrated_Reading_Candidate.md) is historical development, superseded as the reading entrance by TRACE-v0.5.md. Its private implementation references remain historical references, not prerequisites or publicly shipped dependencies.
