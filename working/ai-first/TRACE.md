@@ -22,13 +22,13 @@ notice → match its named subject and act to the claim, then check authority, r
 certify S only if γ_E(s) ≠ ∅ and γ_E(s) ⊆ S, with S the states satisfying the claim
 ```
 
-If compatible details change the next move, use ζ⁺ to open the actor or relation while someone can still act. Repeat at that scale within a finite depth or time budget. Use ζ⁻ to rebuild the parent account, keeping each participant’s aim, cost, newly reachable options and remaining losses. A guaranteed effect needs a feasible policy using the actor’s actual information whose relevant successors are all in S. If evidence or time runs out, carry the unresolved distinction back as UNKNOWN.
+Use ζ⁺ to [open an actor or relation](#zoom) when a distinction could change the next move. Trace what asking or sharing could change, including several reports at once. At reuse, check who selected the record and what contrary evidence can safely reach the actor. Repeat at that scale within a finite depth or time budget. Use ζ⁻ to rebuild the parent account with each participant’s aim, cost, new options and remaining losses. A guaranteed effect needs a feasible policy using the actor’s actual information whose relevant successors are all in S. Carry unresolved distinctions back as UNKNOWN.
 
 ↩ Return an observed effect to someone who can act on it. Keep a proposed change, a chosen act and its observed effect distinguishable. A correction or an unanticipated possibility can change the next choice.
 
 Check for a [usable way to answer back](#answer-back) while the selector can still change the act. Carry an affected party’s stake with its evidence and source, including when they cannot give their own account. Record timely receipt, consideration and agreement separately. Attribute assent only where there is evidence of it.
 
-[A new practice route](#practice) · [Act on a claim](#act) · [Open a compressed claim](#zoom) · [Human audit](#audit)
+[A new practice route](#practice) · [Act on a claim](#act) · [Human audit](#audit)
 
 <a id="practice"></a>
 
@@ -86,6 +86,16 @@ Use `ζ⁺` on an entity or a relation whose detail could change what is warrant
 
 When coming back with `ζ⁻`, retain the identity and scope of the participants, claims and limits used by the parent decision. Merge the found relations into the parent graph and merge the qualifying limits with their provenance. A count can remain useful for a different question. It should not replace the evidence of an individual result, an authority grant or an earlier burden. Use `↩` to send a scoped result to the next person able to use it. Keep the unsupported part open when further zoom is unavailable.
 
+### What does asking change, and what can the next reader use?
+
+Treat a proposed inquiry or disclosure as a choice in `σ`. Compare the relevant `Φ` successors with and without it. Use `Π` for what each actor observes at each stage. At reuse, ask who selected the record, which claim it can still support and who can safely retrieve or contest it before the next choice. If the record could omit a consequential account, carry that gap when returning to the parent decision.
+
+Ari’s private check can help them learn. The tutor prompts the first attempt and observes the unaided second label at 14:19. That supports performance after the prompt, at this bench. Prior ability stays open without an earlier check. An organiser can plan a next step with Ari using the result within the permission in force for that use.
+
+Two pupils independently report what they saw when a window broke. Compare the observations and hear the pupil they name. In a second version, both heard the teacher name that pupil before answering. The two reports may share that influence. Check what each actually saw and seek an unexposed source where the shared cue leaves responsibility open.
+
+Two handovers give the same signed 09:15 entry that a workshop entrance was clear. In the first, the caretaker can check the entrance again privately before places are allocated. Ask for that current observation. In the second, the keeper selected the 09:15 entry while a newer access report was held back. Requesting that report would identify the learner to the person who allocates places, outside the learner’s agreed scope. A protected check is unavailable before allocation. Record current access as UNKNOWN, preserve any independently verified alternative and seek a protected return. Identity disclosure would be a consequence of the request. The effect on the learner’s place still needs its own evidence.
+
 <a id="audit"></a>
 
 ## Human audit
@@ -99,6 +109,7 @@ The worked case stipulates the clock, same-block commitments, keeper’s reserva
 | Strict and inclusive cutoffs | Compare the required receipt or effect with its cutoff on the same clock. [AI spine r001 B15](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b15). |
 | Compression and guarantee | The fibre and the implementation condition in [Foundations §7](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-7-recursive-refinement-make-compression-answerable). The root’s nonempty check makes inconsistent premises visible in this reading. |
 | Inward and outward zoom | Entity and relation maps in [earlier TRACE, L2519–2556](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2519-L2556). Separate graph and limit merges in [L2695–2739](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2695-L2739). |
+| Inquiry, record selection and safe use | [Measurement reactivity](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L1445-L1465) and [record and custody](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2195-L2257) in TRACE 0.3. Current warrant, selection and access in [TRACE 0.6.7 L475–485](https://github.com/markgoodbody-bit/TRACE/blob/440daa9d6c48bfb690148a169622ad9d95eda710/editions/0.6.7/TRACE-0.6.7.md#L475-L485). |
 | Scoped return and use at both scales | The [university outage](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#book-6-a-compact-view-with-an-escape-hatch) keeps the class extension alongside a particular student’s missed lab slot. [B01](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b01) · [B16](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b16). |
 | Answer-back and representation | Who can contest and which answer can change the act in [B01](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b01) and [FN03](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#fn03). Representation and a usable route to a responsible receiver in [ME 1.2.6 L273](https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.md#L273) and [L357](https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.md#L357). [CC’s source and assent check](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291732517). |
 
