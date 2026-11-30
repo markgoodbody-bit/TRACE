@@ -61,6 +61,14 @@ In a variation on the [North Hall dispatch exercise](https://github.com/markgood
 
 Compare a proposed plan with a named alternative using the same actor, goal, evidence and horizon. Keep an opportunity to choose, choosing it and observed attainment as distinct claims. The same attempt can create a capability for one participant and leave another with extra work.
 
+### What can Dee still choose?
+
+At 09:54 the desk needs a caption test for receiver R4 to confirm today's appointment for Dee. The test passed on R9. The only recheck that could finish before the strict 10:00 send cutoff would disclose Dee's account outside their agreement. Tomorrow's private captioned appointment is already confirmed. The desk can use the agreed private channel now.
+
+> I couldn't verify captions for today. Your private captioned slot for tomorrow is confirmed. Does tomorrow work for you?
+
+10:00 governs the desk's send for today. A booking and a sent message leave Dee's timely receipt open. Dee can find tomorrow suitable and still decline. If tomorrow comes too late for their purpose, today's need remains. A yes expresses intent to use the existing appointment. Actual use needs a later observation. Both a working and a failed R4 fit the test on R9.
+
 <a id="answer-back"></a>
 
 ### Can the account reach the selector?
