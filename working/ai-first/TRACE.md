@@ -13,7 +13,7 @@ F = feasible moves            N = acceptable moves under the stated commitments
 A = F ∩ N                     carry authority, agreement, resources and the last useful time
 
 α(x) = s                      compress detailed state x to summary s
-γ(s) = {x | α(x) = s}         all compatible details
+γ(s) = {x | α(x) = s}         all compatible details, including joint changes to omitted premises
 certify protection S from s ⇒ γ(s) ⊆ S
 ```
 
