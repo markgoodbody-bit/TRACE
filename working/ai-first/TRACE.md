@@ -12,7 +12,9 @@ w′ = Φ(w, joint acts, ε)      transition with other influences ε
 xⱼ′ = Πⱼ(w′)                 j’s scoped observation of the result
 
 F = feasible moves            N = acceptable moves under the stated commitments
-A = F ∩ N                     carry authority, agreement, resources and the cutoff rule (< or ≤)
+A = F ∩ N                     carry authority, agreement and resources
+deadline = (required event, clock, cutoff h, rule e < h or e ≤ h), e = event time
+notice → match its named subject and act to the claim, then check authority, receiver and e against h
 
 α(u) = s                      compress detailed state u to summary s
 γ(s) = {u | α(u) = s}         all compatible details, varying omitted premises jointly
@@ -53,6 +55,8 @@ At 14:05 Ari chooses the session and permits a private record of the check. They
 
 Keep each goal with its holder. For a decision-bearing claim carry its source, status, subject and scope, when it applies, when it reached the actor, and any applicable contrary account. A copy shares its origin. `H_i` can retain a new report while `B_i` awaits a warranted revision.
 
+In a variation on the [North Hall dispatch exercise](https://github.com/markgoodbody-bit/TRACE/blob/440daa9d6c48bfb690148a169622ad9d95eda710/editions/0.6.7/TRACE-0.6.7.md#book-a-warning-before-dispatch), the steward may authorise a hold on either notice. The dispatch desk puts a hold in effect at 10:27 on the common clock. `10:27 < 10:30` meets the strict timing rule. If the hold names South Hall, it applies to the South Hall dispatch. The North Hall hold status stays UNKNOWN without evidence for that dispatch. For either hall, use the actual dispatch record to establish what the desk sent.
+
 `𝒜_i(t)` names the actions in view. For a plan to be usable, check physical implementability `𝓕` and normative acceptability `𝓝` under the relevant agreement and authority. The feasible and permitted plans lie in `𝓕 ∩ 𝓝`. Each required contribution needs its own holder. Trace shared resources and clocks before combining the contributions. Record what each person may accept, refuse or keep private. A stop, delay or expiry can have effects even where no selector is known.
 
 Compare a proposed plan with a named alternative using the same actor, goal, evidence and horizon. Keep an opportunity to choose, choosing it and observed attainment as distinct claims. The same attempt can create a capability for one participant and leave another with extra work.
@@ -61,7 +65,7 @@ Compare a proposed plan with a named alternative using the same actor, goal, evi
 
 ### Can the account reach the selector?
 
-Ninety-nine families endorse destroying the contents of a closing archive. A child stands to lose the only recording of their late father’s voice. In this example the account must reach the selector strictly before 17:00, when the choice locks. The authorised selector can still consider an account and spare the recording at 16:59.
+Ninety-nine families endorse destroying the contents of a closing archive. A child stands to lose the only recording of their late father’s voice. On the archive’s clock the account must reach the selector strictly before 17:00, when the choice locks. The authorised selector can still consider an account and spare the recording at 16:59.
 
 Hold the endorsements and the child’s stake fixed. Trace the account through `Π` for the actor who can decide.
 
@@ -92,7 +96,7 @@ The worked case stipulates the clock, same-block commitments, keeper’s reserva
 | --- | --- |
 | Observation, warranted update, selection, transition and next observation | Worked equations and glyphs in [TRACE 0.6.7 L95–116](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#L95-L116) and [AI spine r001 B05](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b05). |
 | Permission, allocation and independent commitments | Joint feasibility and the feasible/permitted intersection in [Foundations §4](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-4-responsibility-connects-commitment-capacity-and-response). Joint contributions to formation in [Foundations §6](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-6-hope-includes-creating-maintaining-and-recovering-support). |
-| Strict and inclusive cutoffs | Compare the required receipt or effect with its own clock limit. [AI spine r001 B15](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b15). |
+| Strict and inclusive cutoffs | Compare the required receipt or effect with its cutoff on the same clock. [AI spine r001 B15](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b15). |
 | Compression and guarantee | The fibre and the implementation condition in [Foundations §7](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-7-recursive-refinement-make-compression-answerable). The root’s nonempty check makes inconsistent premises visible in this reading. |
 | Inward and outward zoom | Entity and relation maps in [earlier TRACE, L2519–2556](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2519-L2556). Separate graph and limit merges in [L2695–2739](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2695-L2739). |
 | Scoped return and use at both scales | The [university outage](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#book-6-a-compact-view-with-an-escape-hatch) keeps the class extension alongside a particular student’s missed lab slot. [B01](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b01) · [B16](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b16). |
