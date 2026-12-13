@@ -47,7 +47,7 @@ For this model, the desk can offer private embossing when the keeper has reserve
 
 At 14:02 the authorised keeper reserves the unclaimed bench for Ari. At 14:03 the tutor agrees to ten minutes of help on paid duty. The desk receives both current records at 14:04. These two commitments create a supported option for Ari while the institution’s counts stay the same. The tutor commits ten minutes of paid duty and the bench is tied up for the same block.
 
-At 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the library’s next organiser the covered slot, the tutor’s observation, the committed time and the agreed record scope. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
+At 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the next organiser the slot and committed tutor time where they are authorised to receive those details. Pass on Ari’s result only if Ari’s permission covers that organiser and this use. Ari can keep the result private and still ask for another session. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
 
 <a id="act"></a>
 
