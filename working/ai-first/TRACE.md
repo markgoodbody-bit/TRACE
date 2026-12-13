@@ -2,31 +2,33 @@
 
 How can we make a better future? Try these relations where another move is still possible. Use, test, adapt, challenge or decline them.
 
+**What can the person still do when this reaches them?** Keep the person and their verb together. Getting a copy and making one yourself can both matter. For a correction, name who can still change which decision.
+
+Work forward from when they could receive the offer, take time to choose and get their answer to whoever must act. Include setup and the act itself. Check each needed contribution on the terms its holder has agreed. If one answer could open the route, ask that holder through a permitted channel. A draft stays unsent until someone sends it.
+
+When the route is usable, tell the person what they can do, by when and at whose cost. Leave them free to choose. If it closes, say what was lost and keep any other real chance open. Carry what actually happened to the next person who can use it, within the permission given.
+
 ```text
-w = situation                 i = participant          t = time
-xᵢ = Πᵢ(w)                    Πᵢ = i’s observation route
-Bᵢ ← Uᵢ(Bᵢ, Hᵢ, xᵢ)          update i’s working account from history Hᵢ and warranted evidence
-qᵢ = Qᵢ(Bᵢ, 𝒜ᵢ, ℒᵢ)         propose a candidate from i’s visible actions and applicable limits
-aᵢ = σᵢ(qᵢ, policy/authority) i’s evidenced selection or contribution, including delay or refusal
-w′ = Φ(w, joint acts, ε)      transition with other influences ε
-xⱼ′ = Πⱼ(w′)                 j’s scoped observation of the result
+w = situation    t = time    i = participant    Hᵢ = history
+xᵢ = Πᵢ(w)                     i’s bounded observation
+Bᵢ ← Uᵢ(Bᵢ,Hᵢ,xᵢ)              update i’s account on warranted evidence
+qᵢ = Qᵢ(Bᵢ,𝒜ᵢ,ℒᵢ)             propose from visible moves and limits
+aᵢ = σᵢ(qᵢ,policy/authority)   actual selection, including delay or refusal
+w′ = Φ(w,joint acts,ε)         transition with other influences
+xⱼ′ = Πⱼ(w′)                  what j can observe afterward
 
-F = feasible moves            N = acceptable moves under the stated commitments
-A = F ∩ N                     carry authority, agreement and resources
-deadline = (required event, clock, cutoff h, rule e < h or e ≤ h), e = event time
-notice → match its named subject and act to the claim, then check authority, receiver and e against h
+A = F ∩ N    feasible and acceptable under the stated commitments
+deadline = (required event, clock, cutoff h, rule e<h or e≤h), e = event time
+notice → match subject, act, authority and receiver before testing the time
 
-α(u) = s                      compress detailed state u to summary s
-γ(s) = {u | α(u) = s}         all compatible details, varying omitted premises jointly
-γ_E(s) = {u ∈ γ(s) | u fits E} restrict the detail by available evidence E
-certify S only if γ_E(s) ≠ ∅ and γ_E(s) ⊆ S, with S the states satisfying the claim
+α(u)=s compresses detail u to summary s
+γ_E(s)={u | α(u)=s and u fits evidence E}    vary omitted premises jointly
+certify claim S only if γ_E(s) ≠ ∅ and γ_E(s) ⊆ S
 ```
 
-Use ζ⁺ to [open an actor or relation](#zoom) when a distinction could change the next move. Trace what asking or sharing could change, including several reports at once. At reuse, check who selected the record and what contrary evidence can safely reach the actor. Repeat at that scale within a finite depth or time budget. Use ζ⁻ to rebuild the parent account with each participant’s aim, cost, new options and remaining losses. A guaranteed effect needs a feasible policy using the actor’s actual information whose relevant successors are all in S. Carry unresolved distinctions back as UNKNOWN.
+Use ζ⁺ to [open a distinction](#zoom) that could change the act. Check what asking changes, who selected a record and whose contrary account can travel safely. Within the time available, ζ⁻ returns each person’s aim, cost, new options and losses. Carry unresolved distinctions as UNKNOWN. A guarantee needs a feasible policy on the actor’s information whose relevant successors all satisfy the claim.
 
-↩ Return an observed effect to someone who can act on it. Keep a proposed change, a chosen act and its observed effect distinguishable. A correction or an unanticipated possibility can change the next choice.
-
-Check for a [usable way to answer back](#answer-back) while the selector can still change the act. Carry an affected party’s stake with its evidence and source, including when they cannot give their own account. Record timely receipt, consideration and agreement separately. Attribute assent only where there is evidence of it.
+↩ Return the observed effect to someone who can act. Trace [how a stake can reach the selector](#answer-back), including for someone who cannot speak for themselves. Receipt, consideration and agreement each need evidence.
 
 [A new practice route](#practice) · [Act on a claim](#act) · [Human audit](#audit)
 
@@ -47,7 +49,9 @@ For this model, the desk can offer private embossing when the keeper has reserve
 
 At 14:02 the authorised keeper reserves the unclaimed bench for Ari. At 14:03 the tutor agrees to ten minutes of help on paid duty. The desk receives both current records at 14:04. These two commitments create a supported option for Ari while the institution’s counts stay the same. The tutor commits ten minutes of paid duty and the bench is tied up for the same block.
 
-At 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the next organiser the slot and committed tutor time where they are authorised to receive those details. Pass on Ari’s result only if Ari’s permission covers that organiser and this use. Ari can keep the result private and still ask for another session. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
+If the desk can reach Ari at 14:05, it can say, “You can set the spacing yourself on the private bench from 14:10 to 14:20. The tutor has agreed to help on paid time. Let the desk know before 14:10 if you’d like the slot. You can use paper or pass.” If Ari first gets that offer at 14:10, the acceptance window has closed. Tell Ari what happened, keep paper available and ask whether they would like the desk to look for another bench session. A later slot needs a fresh commitment.
+
+On the timely branch, at 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the next organiser the slot and committed tutor time where they are authorised to receive those details. Pass on Ari’s result only if Ari’s permission covers that organiser and this use. Ari can keep the result private and still ask for another session. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
 
 <a id="act"></a>
 
@@ -57,7 +61,7 @@ Keep each goal with its holder. For a decision-bearing claim carry its source, s
 
 In a variation on the [North Hall dispatch exercise](https://github.com/markgoodbody-bit/TRACE/blob/440daa9d6c48bfb690148a169622ad9d95eda710/editions/0.6.7/TRACE-0.6.7.md#book-a-warning-before-dispatch), the steward may authorise a hold on either notice. The dispatch desk puts a hold in effect at 10:27 on the common clock. `10:27 < 10:30` meets the strict timing rule. If the hold names South Hall, it applies to the South Hall dispatch. The North Hall hold status stays UNKNOWN without evidence for that dispatch. For either hall, use the actual dispatch record to establish what the desk sent.
 
-`𝒜_i(t)` names the actions in view. For a plan to be usable, check physical implementability `𝓕` and normative acceptability `𝓝` under the relevant agreement and authority. The feasible and permitted plans lie in `𝓕 ∩ 𝓝`. Each required contribution needs its own holder. Trace shared resources and clocks before combining the contributions. Record what each person may accept, refuse or keep private. A stop, delay or expiry can have effects even where no selector is known.
+`𝒜_i(t)` names the actions in view. For a plan to be usable, check physical implementability `𝓕` and normative acceptability `𝓝` under the relevant agreement and authority. The feasible and permitted plans lie in `𝓕 ∩ 𝓝`. Each required contribution needs its own holder. Trace shared resources and clocks before combining the contributions. Work back from the last usable effect to the latest choice, then run forward from the actual reply. A fastest possible finish can rule a route out. Making a promise needs a schedule that holds on the evidence you have. Record what each person may accept, refuse or keep private. A stop, delay or expiry can have effects even where no selector is known.
 
 Compare a proposed plan with a named alternative using the same actor, goal, evidence and horizon. Keep an opportunity to choose, choosing it and observed attainment as distinct claims. The same attempt can create a capability for one participant and leave another with extra work.
 
