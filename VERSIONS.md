@@ -1,5 +1,11 @@
 # Versions and source map
 
+## Working texts
+
+The [single-file AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) follows its own working revisions. For the dated reading edition, use [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) and its [numbered AI spine r001](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md). The [complete reading-edition table and spine checksums](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/VERSIONS.md) identify the earlier files. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows subsequent manuscript work. [Online call-routing example](examples/call-routing/README.md)
+
+## Published specifications
+
 | Version | Status | Reading surface |
 |---|---|---|
 | 0.5.0 | Current released research specification; efficacy UNVALIDATED | [Complete specification](TRACE-v0.5.md), [release record](RELEASE_v0.5.0.md), [release](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.5.0) |

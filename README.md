@@ -1,6 +1,21 @@
-# TRACE v0.5.0 — current released research specification
+# TRACE
 
-TRACE is a voluntary structural language for examining and developing possible futures under uncertainty. It connects participants' aims, evidence, usable routes, timing, burdens, refusal and correction across a changing situation.
+TRACE is a voluntary structural language for examining and developing possible futures under uncertainty. It connects participants’ aims, evidence, usable routes, timing, burdens, refusal and correction across a changing situation.
+
+## Read TRACE
+
+| What you need | Where to start |
+| --- | --- |
+| One working Markdown file for an AI reader | [Open the AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) · [Plain Markdown](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) · [Draft PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103) |
+| The current reading edition, **TRACE 0.6.8** | [Full manuscript and mathematics](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF, 96 pages](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Offline examples](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-examples.zip) |
+| The numbered AI spine for that reading edition | [0.6.8 AI spine r001](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md) · [Spine revision register](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/VERSIONS.md#ai-spine-revisions) |
+| A worked example | [Which route carried the call?](examples/call-routing/README.md) · [Runnable Python](examples/call-routing/call_group_paths.py) · [Companion ME case](https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/casebook/09-which-route-carried-the-call.md) |
+
+The [version and source map](VERSIONS.md) gives the earlier editions. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows the manuscript as it changes.
+
+<a id="trace-v050--current-released-research-specification"></a>
+
+## Published specification
 
 **Current release: [Read the complete TRACE v0.5.0 specification](TRACE-v0.5.md).**
 
@@ -8,20 +23,19 @@ TRACE is a voluntary structural language for examining and developing possible f
 
 One file contains the introduction, notation, continuous navigator narrative, three synthetic cases, limitations, glossary and source crosswalk. [Release and shareable snapshot](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.5.0).
 
-Start with a bounded question: what could change, for whom, through which route, and on what evidence? Use ordinary prose or a specialist method when it does the job with less effort.
-
 ## A small example
 
 An appeal may formally exist, but the decision being appealed could take effect before the appeal can be heard. The route exists in the rules while remaining too slow, expensive or inaccessible to protect what is at stake.
 
 TRACE distinguishes between a route existing and being usable; correction being possible and arriving in time; a record being repaired and the original loss being restored. The description does not settle the dispute. It identifies claims, dependencies, deadlines, burdens and remaining paths to examine.
 
-## Explore the current specification
+<a id="explore-the-current-specification"></a>
 
-- [Continuous navigator narrative](TRACE-v0.5.md#2a-one-encounter-through-time--candidate-navigation-profile): alternatives, cooperation, refusal, learning and unfinished work.
-- [Three synthetic cases](TRACE-v0.5.md#3-synthetic-encounter-a-a-capability-created-together): shared fabrication, restoration access, memory and revision.
-- [Evidence and implementation limits](TRACE-v0.5.md#6-evidence-and-implementation-status): what is specified, tested or not implemented.
-- [Mechanical Ethics casebook](https://github.com/markgoodbody-bit/mechanical-ethics/tree/8f1fd5b2b986f8d9fed5fa7c58586c99460fff92/casebook): historical studies, not a TRACE efficacy benchmark.
+## Inside the tagged 0.5 specification
+
+- [Continuous navigator narrative](TRACE-v0.5.md#2a-one-encounter-through-time--candidate-navigation-profile) follows alternatives, cooperation, refusal, learning and unfinished work.
+- [Three synthetic cases](TRACE-v0.5.md#3-synthetic-encounter-a-a-capability-created-together) cover shared fabrication, restoration access, memory and revision.
+- [Evidence and implementation status](TRACE-v0.5.md#6-evidence-and-implementation-status) records what was specified and tested.
 
 ## Limits and rights
 
@@ -31,19 +45,20 @@ This is a research specification, not a shipped full-language decoder, demonstra
 
 Parsing does not authenticate evidence, confer permission or perform an action. The unchanged [AI training permission](AI_TRAINING_PERMISSION.md) covers only the owner-controlled released v0.3 material it names; it does not automatically cover v0.4 or v0.5. No additional training or general reuse rights are granted here.
 
-## Ongoing editorial work
+<a id="ongoing-editorial-work"></a>
 
-The [working manuscript](TRACE-WORKING.md) carries reviewed post-v0.5.0 prose changes: clearer stair-failure summaries and optional inquiry during a similar activity. It is a working draft, not a new release or evidence of improved outcomes. The current released specification above remains the stable citation target.
+## A decision in TRACE 0.6
+
+In the [0.6 workshop](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/research/trace-0.6-foundations/build-reconstruction/CANDIDATE.md#when-a-learners-aim-changes), an earlier choice could remove an opportunity the learner wants today. The organiser can ask again while the booking can still change. The [earlier working manuscript](TRACE-WORKING.md) carries the stair correction and optional inquiry that fed this work.
 
 ## Repository guide
 
 | Path | Purpose |
-|---|---|
-| [TRACE-v0.5.md](TRACE-v0.5.md) | **Current complete specification — start here** |
-| [VERSIONS.md](VERSIONS.md), [CHANGELOG.md](CHANGELOG.md) | Version identities and changes |
-| [HISTORY.md](HISTORY.md) | Historical specifications, release records and development documents |
-| [checks/](checks/) | Source-integrity checks; not efficacy tests |
-
-**The root files `TRACE.md` (v0.3) and `TRACE-SPINE.md` (v0.4) are historical references, not alternate current specifications.** They remain at their original paths to preserve citations and exact source identities. Older release records and `research/` also remain historical; use [HISTORY.md](HISTORY.md) to navigate them.
+| --- | --- |
+| [VERSIONS.md](VERSIONS.md) · [CHANGELOG.md](CHANGELOG.md) | Working editions, published versions and their history |
+| [HISTORY.md](HISTORY.md) | Earlier specifications and release records, including the root files `TRACE.md` (v0.3) and `TRACE-SPINE.md` (v0.4) |
+| [Worked call-routing example](examples/call-routing/README.md) | Compare an endpoint receipt with evidence of the path that carried it |
+| [Source checks](checks/) | Integrity of the released texts and reference data |
+| [Mechanical Ethics casebook](https://github.com/markgoodbody-bit/mechanical-ethics/tree/main/casebook) | Human-facing historical studies and constructed examples |
 
 Specific counterexamples, simpler comparators and no-material-benefit findings are welcome through the [standing criticism issue](https://github.com/markgoodbody-bit/TRACE/issues/52). No one is required to agree, disclose private reasoning or adopt TRACE. This project is distinct from [agentrust-io/trace-spec](https://github.com/agentrust-io/trace-spec).
