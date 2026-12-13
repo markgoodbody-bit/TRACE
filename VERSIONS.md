@@ -2,6 +2,7 @@
 
 | Version | Status | Reading surface |
 |---|---|---|
+| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r001 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
 | 0.6.7 | Reader edition, 29 November 2026 | [Full AI spine r001 (structural Markdown)](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md), [PDF](editions/0.6.7/TRACE-0.6.7.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.7/TRACE-0.6.7.md), [spine with chapter links](editions/0.6.7/spine.md), [examples](editions/0.6.7/TRACE-0.6.7-examples.zip) |
 | 0.6.6 | Reader edition, 29 November 2026 | [Full AI spine r004 (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md), [PDF](editions/0.6.6/TRACE-0.6.6.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.6/TRACE-0.6.6.md), [spine with chapter links](editions/0.6.6/spine.md), [examples](editions/0.6.6/TRACE-0.6.6-examples.zip) |
 | 0.6.5 | Reader edition, 28 November 2026 | [PDF](editions/0.6.5/TRACE-0.6.5.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.5/TRACE-0.6.5.md), [short spine](editions/0.6.5/spine.md), [examples](editions/0.6.5/TRACE-0.6.5-examples.zip) |
@@ -27,6 +28,7 @@ In a review or handover, cite the full filename and a commit-pinned link or its 
 | [TRACE-0.6.6-AI-SPINE-r003.md](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r003.md) | B35 restores the musician’s choice to decline and includes its two-history audit. [Original publication](https://github.com/markgoodbody-bit/TRACE/blob/20d4a8e69e8006eaf1d230fd651cc3c0956d5d13/editions/0.6.6/TRACE-0.6.6-AI-SPINE.md) | `c068324e41784cbfe7189403684d6ab75fc924f339e1bb1736b47f75ea568904` |
 | [TRACE-0.6.6-AI-SPINE-r004.md](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md) | Adds the revision to the title and identity fields. Reasoning text matches r003 | `fcdfbf74387c37230e80d0eed0c02f6c13bb8e6d7b47b20e5a2ba02f1f1094f7` |
 | [TRACE-0.6.7-AI-SPINE-r001.md](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md) | First full structural spine for TRACE 0.6.7. Adds the repair-record, class-remedy and learner-choice distinctions. [Pinned manuscript](https://github.com/markgoodbody-bit/TRACE/blob/d30ff49298b9b5e3b3c59060ab38f382402c9147/editions/0.6.7/TRACE-0.6.7.md) | `f9183d65e0765c96b730cc2780c5f6bd7605ea33617ce409e98b7db10021f0ca` |
+| [TRACE-0.6.8-AI-SPINE-r001.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md) | First full structural spine for TRACE 0.6.8. M07 separates pooled pending routes, a timely timetable and a second usable place. [Pinned manuscript](https://github.com/markgoodbody-bit/TRACE/blob/057411c4895ab59c592f6732bed442bb4070e2ba/editions/0.6.8/TRACE-0.6.8.md) | `70799303823375aeda418bc97f55ec2ee7278511992ab61625ca6fa6cbc2ee92` |
 
 Run `python3 checks/verify_ai_spines.py --history` in a full repository checkout to verify the register against the files and their first commits.
 
