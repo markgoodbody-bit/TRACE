@@ -1,5 +1,11 @@
 # Versions and source map
 
+## Working texts
+
+The [single-file AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) follows its own working revisions. For the dated reading edition, use [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) and its [numbered AI spine r001](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md). The [complete reading-edition table and spine checksums](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/VERSIONS.md) identify the earlier files. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows subsequent manuscript work. [Online call-routing example](examples/call-routing/README.md)
+
+## Editions in this checkout
+
 | Version | Status | Reading surface |
 |---|---|---|
 | 0.6.7 | Reader edition, 29 November 2026 | [Full AI spine r001 (structural Markdown)](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md), [PDF](editions/0.6.7/TRACE-0.6.7.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.7/TRACE-0.6.7.md), [spine with chapter links](editions/0.6.7/spine.md), [examples](editions/0.6.7/TRACE-0.6.7-examples.zip) |

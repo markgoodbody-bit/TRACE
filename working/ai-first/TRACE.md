@@ -94,6 +94,8 @@ Match reports by subject, claim, scope and event time before comparing their ans
 
 A traveller must cross the same bridge to reach either of two venues. If one host withdraws, the other venue's availability needs its own grounds. If the bridge closes for the whole travel window, both journeys are ruled out in that window. An offer on the traveller's side can still give them a choice if it reaches them with time to decide and act. Arrival needs its own observation.
 
+One labelled test call can select H3’s after-rings leg and reach its destination on a fallback. The two records share a call identifier. To credit H3, follow the selected leg through any verified transfers to the timely arrival. If the link is missing, record the arrival, keep H3’s part open and preserve the fallback. [Two histories and a replay](https://github.com/markgoodbody-bit/TRACE/blob/main/examples/call-routing/README.md)
+
 When coming back with `ζ⁻`, retain the identity and scope of the participants, claims and limits used by the parent decision. Merge the found relations into the parent graph and merge the qualifying limits with their provenance. A count can remain useful for a different question. It should not replace the evidence of an individual result, an authority grant or an earlier burden. Use `↩` to send a scoped result to the next person able to use it. Keep the unsupported part open when further zoom is unavailable.
 
 ### What does asking change, and what can the next reader use?
