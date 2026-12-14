@@ -8,6 +8,8 @@ Work forward from when they could receive the offer, take time to choose and get
 
 When the route is usable, tell the person what they can do, by when and at whose cost. Leave them free to choose. If it closes, say what was lost and keep any other real chance open. Carry what actually happened to the next person who can use it, within the permission given.
 
+What future would they like a chance to try? Someone may want one turn to discover what they want. Follow the offer into that turn, and let what they discover change what gets offered next.
+
 ```text
 w = situation    t = time    i = participant    Hᵢ = history
 xᵢ = Πᵢ(w)                     i’s bounded observation
@@ -52,6 +54,8 @@ At 14:02 the authorised keeper reserves the unclaimed bench for Ari. At 14:03 th
 If the desk can reach Ari at 14:05, it can say, “You can set the spacing yourself on the private bench from 14:10 to 14:20. The tutor has agreed to help on paid time. Let the desk know before 14:10 if you’d like the slot. You can use paper or pass.” If Ari first gets that offer at 14:10, the acceptance window has closed. Tell Ari what happened, keep paper available and ask whether they would like the desk to look for another bench session. A later slot needs a fresh commitment.
 
 On the timely branch, at 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the next organiser the slot and committed tutor time where they are authorised to receive those details. Pass on Ari’s result only if Ari’s permission covers that organiser and this use. Ari can keep the result private and still ask for another session. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
+
+Suppose the repeat-booking list is empty. On the timely branch Ari might say, “I answered my question about spacing. Could I design the drawer map?” On the late branch Ari might still be waiting for a first turn. The desk can check the booking and what happened at the bench. Ari can keep their conclusion private. If they ask about the map, find out who can give them time to try the design. [Hope and the evidence a booking can carry](https://github.com/markgoodbody-bit/TRACE/blob/0bfac91b668af297470f8df2a0886e95181b9500/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r005.md#hope-at-the-workshop)
 
 <a id="act"></a>
 
