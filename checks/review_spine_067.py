@@ -57,6 +57,13 @@ def deadlines(text, source):
     expected = tuple(operator.strip().replace(r"\le", "≤") for operator in source_rules)
     expect("strict and inclusive rules", (strict, inclusive.replace("<=", "≤")), expected)
 
+    lesson = one(r"\bstudent enters before lesson start\s*\(\s*([<≤=>≥]+)\s*\)",
+                 text, "student entry rule in the ME example")
+    receipt = one(r"\btutor receives replacement request by cutoff\s*\(\s*([<≤=>≥]+)\s*\)",
+                  text, "tutor receipt rule in the ME example")
+    expect("student entry at lesson start", lesson, expected[0])
+    expect("tutor receipt at replacement cutoff", receipt.replace("<=", "≤"), expected[1])
+
 
 def replay(code, source):
     original = one(r"^~~~python[ \t]*\n([\s\S]*?)^~~~[ \t]*$", source, "source replay")
