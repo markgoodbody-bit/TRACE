@@ -6,6 +6,7 @@ TRACE is a voluntary structural language for examining and developing possible f
 
 | What you need | Where to start |
 | --- | --- |
+| A decision to make now | [Start with the 0.6.8 short spine](editions/0.6.8/spine.md#start-with-the-next-decision) · [Find a specific decision in r006](VERSIONS.md#start-with-the-decision) |
 | One working Markdown file for an AI reader | [Open the AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) · [Plain Markdown](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) · [Draft PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103) |
 | The current reading edition, **TRACE 0.6.8** | [Full manuscript and mathematics](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF, 96 pages](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Offline examples](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-examples.zip) |
 | The numbered AI spine for that reading edition | [Working 0.6.8 AI spine r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) · [Hope at the workshop](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#hope-at-the-workshop) · [Spine revision register](VERSIONS.md#ai-spine-revisions) |

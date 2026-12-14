@@ -1,5 +1,18 @@
 # Versions and source map
 
+## Start with the decision
+
+For a live task, open the [0.6.8 short spine](editions/0.6.8/spine.md#start-with-the-next-decision). Start with the decision someone faces and the evidence that could change it. The short spine links to chapters in the dated edition.
+
+For the later working material in [numbered spine r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md), go straight to the part you need.
+
+| Decision | Where to look |
+| --- | --- |
+| Can we promise this in time? | [Check the clock and the handover between people](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#b15) |
+| What will happen if we act or wait? | [Compare the effects and the choices people keep](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#keeping-the-choice) |
+| Can the person use our offer from the message alone? | [Read the offer without the desk notes](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#choice-readback) |
+| Did the correction reach the person? | [Trace the correction through to its effect](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#s17) |
+
 ## Working texts
 
 The [single-file AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) follows its own working revisions. For the dated reading edition, use [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) and its [working AI spine r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md). The [complete reading-edition table and spine checksums](#ai-spine-revisions) identify the earlier files. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows subsequent manuscript work. [Online call-routing example](examples/call-routing/README.md)
@@ -12,7 +25,7 @@ The dated manuscript, original PDF and source coordinates remain available below
 
 | Version | Status | Reading surface |
 |---|---|---|
-| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r006 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
+| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r006 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [short spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
 | 0.6.7 | Reader edition, 29 November 2026 | [Full AI spine r001 (structural Markdown)](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md), [PDF](editions/0.6.7/TRACE-0.6.7.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.7/TRACE-0.6.7.md), [spine with chapter links](editions/0.6.7/spine.md), [examples](editions/0.6.7/TRACE-0.6.7-examples.zip) |
 | 0.6.6 | Reader edition, 29 November 2026 | [Full AI spine r004 (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md), [PDF](editions/0.6.6/TRACE-0.6.6.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.6/TRACE-0.6.6.md), [spine with chapter links](editions/0.6.6/spine.md), [examples](editions/0.6.6/TRACE-0.6.6-examples.zip) |
 | 0.6.5 | Reader edition, 28 November 2026 | [PDF](editions/0.6.5/TRACE-0.6.5.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.5/TRACE-0.6.5.md), [short spine](editions/0.6.5/spine.md), [examples](editions/0.6.5/TRACE-0.6.5-examples.zip) |
