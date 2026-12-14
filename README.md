@@ -11,6 +11,8 @@ TRACE is a voluntary structural language for examining and developing possible f
 | The numbered AI spine for that reading edition | [0.6.8 AI spine r003](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/10818bc7a9dbf2bcf5832745633fecc7a83b6e8a/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r003.md) · [Spine revision register](https://github.com/markgoodbody-bit/TRACE/blob/10818bc7a9dbf2bcf5832745633fecc7a83b6e8a/VERSIONS.md#ai-spine-revisions) |
 | A worked example | [Which route carried the call?](examples/call-routing/README.md) · [Runnable Python](examples/call-routing/call_group_paths.py) · [Companion ME case](https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/casebook/09-which-route-carried-the-call.md) |
 
+What did the reader, learner or engineer actually get to do? A useful return can be a correction, a simpler method or something that became possible. One example in your own words is enough. [Share an observation from using TRACE](https://github.com/markgoodbody-bit/TRACE/issues/52)
+
 The [version and source map](VERSIONS.md) gives the earlier editions. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows the manuscript as it changes.
 
 <a id="trace-v050--current-released-research-specification"></a>
