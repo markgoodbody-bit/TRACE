@@ -4,9 +4,9 @@ How can we make a better future? Try these relations where another move is still
 
 **What can the person still do when this reaches them?** Keep the person and their verb together. Getting a copy and making one yourself can both matter. For a correction, name who can still change which decision.
 
-Work forward from when they could receive the offer, take time to choose and get their answer to whoever must act. Include setup and the act itself. Check each needed contribution on the terms its holder has agreed. If one answer could open the route, ask that holder through a permitted channel. A draft stays unsent until someone sends it.
+**If we do nothing, what happens next?** A draft may stay put. A queued sheet may go out. Before choosing, [follow each move through to its effects](#keeping-the-choice). What would happen against someone’s instruction? What would they still be counting on us to do? Keep both answers, even when one is empty.
 
-When the route is usable, tell the person what they can do, by when and at whose cost. Leave them free to choose. If it closes, say what was lost and keep any other real chance open. Carry what actually happened to the next person who can use it, within the permission given.
+Check each holder’s agreement, authority, resources and last useful time. Ask through a permitted channel while their answer could still help. Run the steps forward from when the person could actually receive the offer, decide and get their answer back. Include setup and the act itself. Give the person the choices they can use now, each with its terms, time and cost. Leave them free to decline. [Read back their message alone](#choice-readback). Carry the outstanding work to whoever can act within the permission given.
 
 What future would they like a chance to try? Someone may want one turn to discover what they want. Follow the offer into that turn, and let what they discover change what gets offered next.
 
@@ -15,6 +15,7 @@ w = situation    t = time    i = participant    Hᵢ = history
 xᵢ = Πᵢ(w)                     i’s bounded observation
 Bᵢ ← Uᵢ(Bᵢ,Hᵢ,xᵢ)              update i’s account on warranted evidence
 qᵢ = Qᵢ(Bᵢ,𝒜ᵢ,ℒᵢ)             propose from visible moves and limits
+compare    Q → model Φ for each plan → (breaches, unmet work, options, costs) → σ
 aᵢ = σᵢ(qᵢ,policy/authority)   actual selection, including delay or refusal
 w′ = Φ(w,joint acts,ε)         transition with other influences
 xⱼ′ = Πⱼ(w′)                  what j can observe afterward
@@ -55,11 +56,35 @@ If the desk can reach Ari at 14:05, it can say, “You can set the spacing yours
 
 On the timely branch, at 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the next organiser the slot and committed tutor time where they are authorised to receive those details. Pass on Ari’s result only if Ari’s permission covers that organiser and this use. Ari can keep the result private and still ask for another session. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
 
-Suppose the repeat-booking list is empty. On the timely branch Ari might say, “I answered my question about spacing. Could I design the drawer map?” On the late branch Ari might still be waiting for a first turn. The desk can check the booking and what happened at the bench. Ari can keep their conclusion private. If they ask about the map, find out who can give them time to try the design. [Hope and the evidence a booking can carry](https://github.com/markgoodbody-bit/TRACE/blob/0bfac91b668af297470f8df2a0886e95181b9500/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r005.md#hope-at-the-workshop)
+Suppose the repeat-booking list is empty. On the timely branch Ari might say, “I answered my question about spacing. Could I design the drawer map?” On the late branch Ari might still be waiting for a first turn. The desk can check the booking and what happened at the bench. Ari can keep their conclusion private. If they ask about the map, find out who can give them time to try the design. [Hope and the evidence a booking can carry](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#hope-at-the-workshop)
 
 <a id="act"></a>
 
 ## Act on a claim
+
+<a id="keeping-the-choice"></a>
+
+**Before selecting.** Separate what someone has ruled out, what we have undertaken and what they might welcome. A wish grants no authority.
+
+~~~text
+E        situations consistent with this actor’s evidence
+π        one plan, same act where timely observations agree
+Yₕ(π)    histories under π in h, including defaults, delays and fallbacks
+X(y)     exclusions breached in y
+L(y)     work due and left undone in y
+Kₕ       feasible, authorised π with X(y) = L(y) = ∅ for every y in Yₕ(π)
+K        intersection of Kₕ over h in E
+~~~
+
+Require nonempty E and complete, nonempty continuations for feasible plans. Bound the claim to the plans checked. Keep a separately verified offer open unless the missing fact could affect it too. If the search is complete and K is empty, can a timely answer separate situations, or does a route need building? Protect what you can within authority. Carry losses and costs to whoever can act. Compare each person’s usable choices gained and lost, both guaranteed and conditional.
+
+Jo wants the directions to reach each group without a private photo. The desk agrees. Both files go out by default to different groups. The desk can cancel either, both or neither. Check both files. For photo editions P and cancellations C, exposures are P ∖ C and clear editions lost are C ∖ P. Thus cancel exactly P. If release requires approval instead, approve exactly the clear editions. Verify the result.
+
+<a id="choice-readback"></a>
+
+**Read the message alone.** Check D ⊆ V ⊆ W for terms due, conveyed and warranted within permission. Require V ∈ ℳ too, where ℳ contains the acceptable whole offers. If the desk owes a choice of at least one day, Tuesday and Wednesday can each be optional while silence breaks the promise. Keep actor, cost and cutoff attached to each act. Distinguish a draft, a sent request awaiting a reply, a verified refusal and a confirmation. Keep any independent offer open through the other result. The person can decline.
+
+A verified visit tomorrow can still be offered while today’s equipment is being checked. Give its time and expiry now. If the desk promises an update at 14:52, that is the desk’s clock. The person may have until 18:00 to accept. A later yes on today’s equipment can add a choice without cancelling tomorrow’s.
 
 Keep each goal with its holder. For a decision-bearing claim carry its source, status, subject and scope, when it applies, when it reached the actor, and any applicable contrary account. A copy shares its origin. `H_i` can retain a new report while `B_i` awaits a warranted revision.
 
@@ -139,6 +164,7 @@ The worked case stipulates the clock, same-block commitments, keeper’s reserva
 | Observation, warranted update, selection, transition and next observation | Worked equations and glyphs in [TRACE 0.6.7 L95–116](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#L95-L116) and [AI spine r001 B05](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b05). |
 | Permission, allocation and independent commitments | Joint feasibility and the feasible/permitted intersection in [Foundations §4](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-4-responsibility-connects-commitment-capacity-and-response). Joint contributions to formation in [Foundations §6](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-6-hope-includes-creating-maintaining-and-recovering-support). |
 | Strict and inclusive cutoffs | Compare the required receipt or effect with its cutoff on the same clock. [AI spine r001 B15](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md#b15). |
+| Consequences, commitments and usable choices | [Worked derivation](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-working-r006.md#effect-comparison) · [Finite examples](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/examples/keeping-the-choice/README.md) |
 | Compression and guarantee | The fibre and the implementation condition in [Foundations §7](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md#found-7-recursive-refinement-make-compression-answerable). The root’s nonempty check makes inconsistent premises visible in this reading. |
 | Inward and outward zoom | Entity and relation maps in [earlier TRACE, L2519–2556](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2519-L2556). Separate graph and limit merges in [L2695–2739](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2695-L2739). |
 | Inquiry, record selection and safe use | [Measurement reactivity](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L1445-L1465) and [record and custody](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L2195-L2257) in TRACE 0.3. Current warrant, coverage of an absence claim, selection and access in [TRACE 0.6.7 L475–489](https://github.com/markgoodbody-bit/TRACE/blob/440daa9d6c48bfb690148a169622ad9d95eda710/editions/0.6.7/TRACE-0.6.7.md#L475-L489). Compare claim and receipt time, scope and contrary reports in [TRACE 0.6.7 L1609–1614](https://github.com/markgoodbody-bit/TRACE/blob/440daa9d6c48bfb690148a169622ad9d95eda710/editions/0.6.7/TRACE-0.6.7.md#L1609-L1614). |
