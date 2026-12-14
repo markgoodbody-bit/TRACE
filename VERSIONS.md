@@ -40,6 +40,10 @@ In a review or handover, cite the full filename and a commit-pinned link or its 
 
 Run `python3 checks/verify_ai_spines.py --history` in a full repository checkout to verify the register against the files and their first commits.
 
+### Check the lesson and replacement deadlines in a draft
+
+Run `python3 checks/review_spine_deadlines.py path/to/draft.md` on a numbered 0.6.7 or 0.6.8 spine. In B15 the student must enter before the lesson starts, and the tutor can accept a replacement request received exactly at the cutoff. The command checks the general rules and those two uses against the pinned manuscript. Its result covers those statements. [Build’s original report](https://github.com/markgoodbody-bit/TRACE/issues/52#issuecomment-7290663209)
+
 ### Checking a draft against TRACE 0.6.7
 
 From the repository root run `python3 checks/review_spine_067.py path/to/draft.md`. With no argument the command reads every numbered 0.6.7 spine. It checks the manuscript digest and compares six selected claims with their cited source sections. These cover what the housing portal establishes (B03), the checked-attempt probabilities in two reply-window cases (B08), equality at a deadline (B15), the complete Python replay including its assertions (B23), pending permission to share (B24), and the two signed comparisons for renewing support (B42). [Checker](checks/review_spine_067.py) · [Regression cases](checks/test_review_spine_067.py) · [Source manuscript](editions/0.6.7/TRACE-0.6.7.md)

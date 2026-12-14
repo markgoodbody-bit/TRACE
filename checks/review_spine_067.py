@@ -57,6 +57,13 @@ def deadlines(text, source):
     expected = tuple(operator.strip().replace(r"\le", "≤") for operator in source_rules)
     expect("strict and inclusive rules", (strict, inclusive.replace("<=", "≤")), expected)
 
+    lesson = one(r"\bstudent enters before lesson start\s*\(\s*([<≤=>≥]+)\s*\)",
+                 text, "student entry rule in the ME example")
+    receipt = one(r"\btutor receives replacement request by cutoff\s*\(\s*([<≤=>≥]+)\s*\)",
+                  text, "tutor receipt rule in the ME example")
+    expect("student entry at lesson start", lesson, expected[0])
+    expect("tutor receipt at replacement cutoff", receipt.replace("<=", "≤"), expected[1])
+
 
 def replay(code, source):
     original = one(r"^~~~python[ \t]*\n([\s\S]*?)^~~~[ \t]*$", source, "source replay")
@@ -139,10 +146,14 @@ def review(spine, source):
     pin = one(r"^\[Canonical working text\]\([^)]+\) · SHA-256 `([a-f0-9]{64})`$",
               "\n".join(header), "canonical source pin")
     expect("canonical source pin", pin, SOURCE_SHA256)
+    return review_cases(spine, source, CASES)
+
+
+def review_cases(spine, source, cases):
     sections, passages = read_sections(spine)
     lines = source.splitlines()
     findings = []
-    for section, (start, end, check) in CASES.items():
+    for section, (start, end, check) in cases.items():
         try:
             copies = sections.get(section, [])
             expect("number of section headings", len(copies), 1)

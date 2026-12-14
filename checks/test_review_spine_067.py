@@ -40,6 +40,15 @@ class SpineCases(unittest.TestCase):
             with self.subTest(section=section):
                 self.assertEqual(self.findings(self.change(self.spine, *pair)), [section])
 
+    def test_worked_deadlines_match_the_stated_rules(self):
+        samples = [
+            ("student enters before lesson start (<)", "student enters before lesson start (≤)"),
+            ("tutor receives replacement request by cutoff (≤)", "tutor receives replacement request by cutoff (<)"),
+        ]
+        for before, after in samples:
+            with self.subTest(before=before):
+                self.assertEqual(self.findings(self.change(self.spine, before, after)), ["B15"])
+
     def test_combined_changes_fail_at_command_line(self):
         candidate = self.spine
         for pair in CHANGES.values():
@@ -57,6 +66,7 @@ class SpineCases(unittest.TestCase):
     def test_equivalent_spellings_and_comment_preserve_the_cases(self):
         candidate = self.change(self.spine, CHANGES["B08"][0], "timely⊆long40 ⇒ P(checked)=0.5")
         candidate = self.change(candidate, CHANGES["B15"][0], "e<h strict, e<=h inclusive")
+        candidate = self.change(candidate, "replacement request by cutoff (≤)", "replacement request by cutoff (<=)")
         candidate = self.change(candidate, CHANGES["B23"][0], "### B08 · Python comment\n" + CHANGES["B23"][0])
         self.assertEqual(self.findings(candidate), [])
 
@@ -75,6 +85,21 @@ class SpineCases(unittest.TestCase):
         for section, before, after in cases:
             with self.subTest(before=before):
                 self.assertEqual(self.findings(self.change(self.spine, before, after)), [section])
+
+    def test_current_edition_command_reports_the_changed_worked_rule(self):
+        current = checker.EDITION.parent / "0.6.8" / "TRACE-0.6.8-AI-SPINE-r003.md"
+        command = Path(checker.__file__).with_name("review_spine_deadlines.py")
+        before = "tutor receives replacement request by cutoff (≤)"
+        altered = self.change(current.read_text(encoding="utf-8"), before, before.replace("≤", "<"))
+        with tempfile.TemporaryDirectory() as folder:
+            draft = Path(folder) / "candidate.md"
+            draft.write_text(altered, encoding="utf-8")
+            result = subprocess.run([sys.executable, command, current, draft], text=True,
+                                    capture_output=True, check=False)
+        self.assertEqual(result.returncode, 1)
+        self.assertIn(current.name, result.stdout)
+        self.assertIn(draft.name + ": review required: B15", result.stderr)
+        self.assertIn("tutor receipt at replacement cutoff", result.stderr)
 
     def test_edit_outside_the_six_cases_is_named_at_command_line(self):
         before = "@L464 desk 16:14→shop [16:17,16:19]→ALL"
