@@ -24,7 +24,15 @@ One public use can be checked separately. On 16 November the Department of Healt
 
 Waymo’s field safety committee approved an expedited software change on **30 October 2025**. Waymo reported completing deployment to all affected vehicles on **17 November**. On **20 November**, Austin Independent School District requested a temporary pause during school transport hours. Its assistant police chief subsequently said Waymo had declined. The district had evidence and a voice. The operator held the decision about the requested pause. [Waymo recall filing](https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf) · [District request](https://static.nhtsa.gov/odi/inv/2025/INOT-PE25013-30888P1.pdf) · [District official’s account of the reply](https://www.fox7austin.com/news/waymos-self-driving-vehicles-pass-austin-isd-school-buses-least-20-times-district-says)
 
-On **12 January 2026**, **56 days** after reported fleet completion, video showed a Waymo vehicle passing a stopped school bus as students boarded. No crash occurred. This single encounter rules out a guarantee that every subsequent encounter was safe. Its software cause remained open in the preliminary investigation. [National Transportation Safety Board field report](https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx)
+On **12 January 2026**, **56 days** after reported fleet completion, video showed a Waymo vehicle initially stopping as students boarded. The vehicle asked a remote assistant whether a school bus had active signals. The assistant answered no. The vehicle then passed the bus while its stop arms were still extended. No crash occurred. This encounter rules out a guarantee that every subsequent encounter was safe. The NTSB’s preliminary report left the probable cause open. [National Transportation Safety Board field report](https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx)
+
+This sequence also identifies a dependency. Among encounters requiring a stop, let $Q$ mean the vehicle asks for help about the signal, $W$ that it receives an incorrect answer, and $M$ that it subsequently passes the bus while the stop is required. The probability of this particular sequence is
+
+$$
+P(Q\cap W\cap M)=P(Q)\,P(W\mid Q)\,P(M\mid Q,W).
+$$
+
+A fleet estimate would need the human error rate **on referrals about these stops** and vehicle behaviour following those answers. An assistant’s accuracy across unrelated calls supplies neither quantity. The recorded encounter establishes one occurrence. Its frequency remains open.
 
 On **6 November 2026**, the US road safety regulator opened an inquiry into the remedy. A majority of the incidents identified in its earlier inquiry occurred after 17 November 2025. Waymo said on 9 November 2026 that it had received no citations since March. Citations, reported incidents and all eligible bus encounters are three different counts. [Regulator’s recall query](https://static.nhtsa.gov/odi/inv/2026/INOA-RQ26006-19477.pdf) · [Waymo’s statement reported by Reuters](https://www.reuters.com/legal/litigation/us-opens-probe-into-2895-waymo-vehicles-over-school-bus-safety-violations-2026-11-09/)
 
