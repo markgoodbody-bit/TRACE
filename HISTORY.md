@@ -1,6 +1,6 @@
 # TRACE history and preserved sources
 
-**For current reading, use [TRACE v0.5.0](TRACE-v0.5.md).** This index explains historical files retained at the repository root. Their original paths and bytes preserve existing citations, release checks and version-specific rights. GitHub Markdown links are navigation, not redirects.
+For the published specification, read [TRACE v0.5.0](TRACE-v0.5.md). The [reader guide](README.md#read-trace) points to the current working manuscript and AI edition. This index explains historical files retained at the repository root. Their original paths and bytes preserve existing citations, release checks and version-specific rights. GitHub Markdown links are navigation, not redirects.
 
 ## Released sources
 
