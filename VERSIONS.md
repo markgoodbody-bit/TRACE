@@ -4,20 +4,23 @@
 
 For a live task, open the [0.6.8 short spine](editions/0.6.8/spine.md#start-with-the-next-decision). Start with the decision someone faces and the evidence that could change it. The short spine links to chapters in the dated edition.
 
-For the later working material in [numbered spine r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md), go straight to the part you need.
+For the later working material in [numbered spine r007](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md), go straight to the part you need.
 
 | Decision | Where to look |
 | --- | --- |
-| Can we promise this in time? | [Check the clock and the handover between people](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#b15) |
-| What will happen if we act or wait? | [Compare the effects and the choices people keep](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#keeping-the-choice) |
-| Can the person use our offer from the message alone? | [Read the offer without the desk notes](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#choice-readback) |
-| Did the correction reach the person? | [Trace the correction through to its effect](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#s17) |
+| Can we promise this in time? | [Check the clock and the handover between people](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#b15) |
+| What will happen if we act or wait? | [Compare the effects and the choices people keep](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#keeping-the-choice) |
+| Can the person use our offer from the message alone? | [Read the offer without the desk notes](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#choice-readback) |
+| Did the correction reach the person? | [Trace the correction through to its effect](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#s17) |
+| Could our own rule have prevented uptake? | [Check the offer, the return and the next selection](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#forecast-and-choice) |
 
 ## Working texts
 
-The [single-file AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) follows its own working revisions. For the dated reading edition, use [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) and its [working AI spine r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md). The [complete reading-edition table and spine checksums](#ai-spine-revisions) identify the earlier files. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows subsequent manuscript work. [Online call-routing example](examples/call-routing/README.md)
+The [single-file AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) follows its own working revisions. For the dated reading edition, use [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) and its [working AI spine r007](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md). The [complete reading-edition table and spine checksums](#ai-spine-revisions) identify the earlier files. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows subsequent manuscript work. [Online call-routing example](examples/call-routing/README.md)
 
-[Working manuscript with the r006 extension](editions/0.6.8/TRACE-0.6.8-working-r006.md) · [Runnable choice examples](examples/keeping-the-choice/README.md)
+[Working manuscript with the r007 extension](editions/0.6.8/TRACE-0.6.8-working-r007.md) · [Memory and choice](editions/0.6.8/TRACE-0.6.8-working-r007.md#memory-and-choice) · [Forecast replay](examples/forecast-and-choice/README.md) · [Runnable choice examples](examples/keeping-the-choice/README.md)
+
+Earlier working copies are still available in full. [Numbered r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) · [Working manuscript r006](editions/0.6.8/TRACE-0.6.8-working-r006.md) · [Earlier AI-first text](https://github.com/markgoodbody-bit/TRACE/blob/61eb4630eaaf7b1d960052af0b122ea425dc6139/working/ai-first/TRACE.md) · [How the carry-forward check works](examples/forecast-and-choice/README.md#what-r007-carries-forward)
 
 The dated manuscript, original PDF and source coordinates remain available below.
 
@@ -25,7 +28,7 @@ The dated manuscript, original PDF and source coordinates remain available below
 
 | Version | Status | Reading surface |
 |---|---|---|
-| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r006 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [short spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
+| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r007 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [short spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
 | 0.6.7 | Reader edition, 29 November 2026 | [Full AI spine r001 (structural Markdown)](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md), [PDF](editions/0.6.7/TRACE-0.6.7.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.7/TRACE-0.6.7.md), [spine with chapter links](editions/0.6.7/spine.md), [examples](editions/0.6.7/TRACE-0.6.7-examples.zip) |
 | 0.6.6 | Reader edition, 29 November 2026 | [Full AI spine r004 (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md), [PDF](editions/0.6.6/TRACE-0.6.6.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.6/TRACE-0.6.6.md), [spine with chapter links](editions/0.6.6/spine.md), [examples](editions/0.6.6/TRACE-0.6.6-examples.zip) |
 | 0.6.5 | Reader edition, 28 November 2026 | [PDF](editions/0.6.5/TRACE-0.6.5.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.5/TRACE-0.6.5.md), [short spine](editions/0.6.5/spine.md), [examples](editions/0.6.5/TRACE-0.6.5-examples.zip) |
@@ -57,6 +60,7 @@ In a review or handover, cite the full filename and a commit-pinned link or its 
 | [TRACE-0.6.8-AI-SPINE-r004.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r004.md) | Bounds the routes a hold covers, works a decision with hidden authority and counts what a private register can establish. [Replay the finite cases](examples/hold_coverage.py) | `15816fe8a013e0a47093fb6d3504e7c9c41eb644d867637e45a60c1797f5d79e` |
 | [TRACE-0.6.8-AI-SPINE-r005.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r005.md) | Follows a supported chance to try through a learner’s turn and their own judgement about what they want next. [Hope at the workshop](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r005.md#hope-at-the-workshop) | `461063655f423fa6f64172baf5c144cafa3fe94e84d07c58a532b8baa2221ebd` |
 | [TRACE-0.6.8-AI-SPINE-r006.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) | Checks what a plan would allow, what it would leave undone and what the person could still choose. | `d9a6375971fc2c4c43cc9091360ea807a2348641cf6cdd2faa1f592322cb7f23` |
+| [TRACE-0.6.8-AI-SPINE-r007.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md) | Separates a forecast from the opportunity the rule allowed. Follows the correction to the next offer. | `5640aa96f16346866f9ec32370ace431b8e36660e6ab91ac56668dd16df9ebf1` |
 
 Run `python3 checks/verify_ai_spines.py --history` in a full repository checkout to verify the register against the files and their first commits.
 
