@@ -10,6 +10,8 @@ Check each holder’s agreement, authority, resources and last useful time. Ask 
 
 What future would they like a chance to try? Someone may want one turn to discover what they want. Follow the offer into that turn, and let what they discover change what gets offered next.
 
+**Could our rule make its prediction come true?** Before narrowing the next offer, [check what the person could actually choose](#forecast-and-choice). Non-use alone cannot establish refusal. Honour the person’s actual reply. Correct any unsupported inference where it affects the next decision.
+
 ```text
 w = situation    t = time    i = participant    Hᵢ = history
 xᵢ = Πᵢ(w)                     i’s bounded observation
@@ -57,6 +59,21 @@ If the desk can reach Ari at 14:05, it can say, “You can set the spacing yours
 On the timely branch, at 14:05 Ari chooses the session and permits a private record of the check. They decline public use of their name or work. The tutor prompts the first attempt. At 14:19 the tutor sees Ari set the spacing on a second label without a prompt at that bench. Give Ari that scoped result and ask what they want to try next. Give the next organiser the slot and committed tutor time where they are authorised to receive those details. Pass on Ari’s result only if Ari’s permission covers that organiser and this use. Ari can keep the result private and still ask for another session. A further booking needs the keeper and willing support. Evidence of performance at another bench is open.
 
 Suppose the repeat-booking list is empty. On the timely branch Ari might say, “I answered my question about spacing. Could I design the drawer map?” On the late branch Ari might still be waiting for a first turn. The desk can check the booking and what happened at the bench. Ari can keep their conclusion private. If they ask about the map, find out who can give them time to try the design. [Hope and the evidence a booking can carry](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#hope-at-the-workshop)
+
+<a id="forecast-and-choice"></a>
+
+### Who could have proved the forecast wrong?
+
+Suppose the desk invites only previous bookers. After the late offer, Ari’s missing booking keeps them off the next list. The forecast of no booking keeps coming true.
+
+~~~text
+one route, complete register, no proxy or automatic booking
+e = enabled, u = usable in time, b = booked      (assume binary, b ≤ u ≤ e)
+1 − b = (1 − e) + (e − u) + (u − b)
+next e = b  ⇒  one missed booking can keep every later e at zero
+~~~
+
+One hit can come from a closed route, an offer Ari could not use or a usable offer left untaken. None alone proves refusal. Check for another route or missing evidence. Keep the missed turn. Correct any unsupported “declined” where it controls the list and check what the next sender uses. If Ari asks for times, give the usable terms. If they already authorised a specific booking, act within those terms and verify it. If they asked to stop invitations, stop them. Follow a new aim such as the map on its own terms. An internal correction gives no permission to contact them. Verify what became usable while they could still choose.
 
 <a id="act"></a>
 
