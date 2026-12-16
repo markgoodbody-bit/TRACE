@@ -22,6 +22,8 @@ The [single-file AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/
 
 Earlier working copies are still available in full. [Numbered r006](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) · [Working manuscript r006](editions/0.6.8/TRACE-0.6.8-working-r006.md) · [Earlier AI-first text](https://github.com/markgoodbody-bit/TRACE/blob/61eb4630eaaf7b1d960052af0b122ea425dc6139/working/ai-first/TRACE.md) · [How the carry-forward check works](examples/forecast-and-choice/README.md#what-r007-carries-forward)
 
+For an exact comparison, the [r006 download](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) and [r006 register](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/VERSIONS.md) stay pinned. The [short working text accompanying r007](https://github.com/markgoodbody-bit/TRACE/blob/77564889db3534433b91e86c8eaf1213bc4c8ef8/working/ai-first/TRACE.md#forecast-and-choice) follows Ari through the next invitation.
+
 The dated manuscript, original PDF and source coordinates remain available below.
 
 ## Editions in this checkout
