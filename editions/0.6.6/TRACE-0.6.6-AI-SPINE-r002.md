@@ -1,0 +1,2943 @@
+# TRACE 0.6.6 · full AI spine
+
+[Canonical working text](https://github.com/markgoodbody-bit/TRACE/blob/9affe2b7876651b63eec4ee048a0b17a1e1fb1c1/editions/0.6.6/TRACE-0.6.6.md) · SHA-256 `c86110f342461018e44781736737d603c151167603c4a1eb9abeea8349b29697`
+
+```text
+purpose = HOW CAN WE MAKE A BETTER FUTURE?
+originator = Mark Goodbody
+edition = 0.6.6 / working | embedded = 0.5.0 / released research specification
+profile = full structural reading | unit = one source section | coordinates = inclusive source lines
+B00..B46 working text · M00..M12 mathematical companion · FN00..FN08 foundations
+G00..G03 source guide · S00..S37 embedded specification · Rnn source references
+F01..F15 = inherited compatibility clauses (B28/S16); FNnn = foundations sections
+read claim at use: source,actor,scope,evidence,time,warrant; full types in S14
+namespaces: B_i in B05/S12 = working account, in FN02 = burden; Q_i in B05 = candidate function, in FN02 = protection probability; Q(h,a) in FN06 = action value
+Val(T,F,?,~) = source-relative affirmative,negative,unresolved,unsupplied
+Ev(O,R,I,D,U) = bounded observation,report,inference,dispute,unknown evidence category
+∧ and | ∨ or | ¬ negation | ⇒ conditional consequence | ⇏ inference unwarranted
+→ sequence, mapping or model edge as scoped | ↩ return | ≠ distinct | ≻ preferred over
+; separates clauses | braces = collection | tuple order = local labels | < strict | ≤ inclusive
+stip = authored premise | pp = percentage points | Δ = difference on stated basis
+Lnn = source line | @Lnn = table row, keyed by its source line | math/payload = original | rules/cases = translated
+local symbol definitions govern; references to donor §/Fnn use the edition explicitly named
+references = provenance/optional expansion; all 0.6.6 sections present here; external donor contracts stay versioned
+```
+
+**Entry points**
+
+[Navigation](#b01) · [Selective loop](#b05) · [Claims and routes](#s14) · [Correction windows](#s17) · [Formation](#s19) · [Hope](#fn06) · [Refinement](#fn07) · [Compatibility](#b28) · [Independent return](#s33)
+
+## Working text and cases
+
+<a id="b00"></a>
+
+### B00 · purpose
+
+`L1–12 / book-trace-066` · [R01](#r01) [R02](#r02) [B01](#b01) [M00](#m00) [FN00](#fn00) [S00](#s00) [S14](#s14) [S27](#s27) [B23](#b23)
+
+```text
+origin=Mark Goodbody | purpose=HOW CAN WE MAKE A BETTER FUTURE? | audience=unfamiliar intelligence ∪ human
+view∈{chooser, affected, observer}; use∈{adopt, adapt vocabulary, contest, extend, decline}; reply=(observed, assumed, checks actually run)
+receiver may pose an unanticipated question, challenge the frame or propose something worth making; voluntary feedback→TRACE issue 52
+human companion=ME 1.2.5; technical entry=S14 claim, S27 clock, B23 correction; ordinary entry=B01
+```
+
+<a id="b01"></a>
+
+### B01 · navigation
+
+`L13–31 / book-start-with-the-next-decision` · [B42](#b42) [B12](#b12) [B41](#b41)
+
+```text
+pass=job(now,holder,distinct aims,horizon) → discriminating observation(source,status,scope,latest useful answer) → executable option(holder,agreement,authority,time,resources,cost) → ↩(effect,new capability or aim,residue,reopening condition,next actor)
+allow inquiry to revise job; if using ME ⇒ declare guiding commitments(harm visible,correction reachable,useful capability at visible cost); return names what result would change next act,who can act and what observation would show effect
+unknown(cutoff | lead) ⇒ name next check & missing bound; fallback=(holder,beneficiary,until,cost); prevention.clock ≠ recovery.clock; request.proposed ≠ sent ≠ answered
+handover[0]=(decision,affected actors,aim_i,live alternative)
+handover[1]=(warranted change,source,as_of,material unknown)
+handover[2]=(next act,holder,consent/authority,support,last useful time)
+handover[3]=↩(who can answer/contest,which answer changes act,residual duty/burden)
+workshop: O_organiser(A alone mended practice-wheel puncture); home kit present; both home brakes=?; last loan returned
+next = dated release + willing collection/return + quiet room opener; A & C choose before alternatives expire; ask A separately {own brakes + qualified check, teach punctures, publish name}; ask C directly
+A chooses private practice & declines public teaching list ⇒ suppress name, retain practice; future teaching ⇒ room+kit+fresh choice; continuing reliance ⇒ named provider,term
+```
+
+<a id="b02"></a>
+
+### B02 · one slot
+
+`L32–50 / book-one-navigation-pass` · [B09](#b09) [B07](#b07) [B05](#b05) [B43](#b43)
+
+```text
+A.aim=unaided brake attempt + qualified check by departure; register=attendance only
+stip: one authorised slot, room+kit ready, helper agreed for this bike today, windows {20,40} min equiprobable, A takes fitting offer but retains refusal/exit
+plan | attendance | checked attempt: demo20=(1,0); practice40=(1/2,1/2); practice−demo=(−1/2,+1/2); possible windows alone ⇒ p=?
+before departure ↩ A(actual attempt,helper's actual check,contest); future helper+venue fee renew; home capability=?; reversible slot ⇒ ask A while demo held; lock strict, departure inclusive; ordinary/specialist encoding sufficient ⇒ stop refinement; reopen on Δevidence/support/purpose
+@L42 attendance[demo,practice,Δ]=(1,1/2,−1/2)
+@L43 unaided_attempt_and_check[demo,practice,Δ]=(0,1/2,+1/2)
+```
+
+<a id="b03"></a>
+
+### B03 · aperture
+
+`L51–66 / book-1-begin-with-a-living-situation` · [B04](#b04) [S14](#s14)
+
+```text
+middle-out=bounded difference→inward conditions + outward dependencies + alternate participants; frame=(baseline,subject,horizon,aperture,boundary,omissions); vary boundary/participants; standing=external
+world ≠ signal ≠ reported claim ≠ derived map ≠ retained record; claim=(source,value,evidence,warrant/access,scope,about_time,receipt_time,contrary,action); affirmative+unknown support possible; negative assertion ≠ silence
+witness custody/disclosure; sent ≠ received ≠ understood ≠ used; local hash/source ID ⇏ authenticity or independence; point observation ⇏ interval
+Π_i,aim_i,clock_i may differ; selection∈{single,distributed,no evidenced selector}; inquiry can alter w; stored contrary ⇏ revised B ⇏ improved outcome
+missing∈{not asked,inaccessible,disputed,withheld}, can overlap; withhold(holder,scope,source); silence ⇏ refusal; default/actor/policy can select delay; unknown itself selects nothing
+```
+
+<a id="b04"></a>
+
+### B04 · Sam/version
+
+`L67–80 / book-which-table-did-sams-helper-check` · [R03](#r03)
+
+```text
+standing authorisation(Sam,table use); checker away; preserve check(who,version,originals) independently of decision(Sam,version,use)
+"checked" only ⇒ identify version+checker; check(current) complete ⇒ Sam may choose, survives checker leaving; check(previous)+choose(current) ⇒ keep choice, current check open, practise/manual available
+Poly × UK: Mark case; Vadym Chernets team encoded generation+authority vs check-required; initial check dependency invalidated completed check on departure; revised dependency after Mark's handover question; 5 handover rows, 1 Poly Duo run, invented case
+@L75 note("checked",version=?,checker=?)→ask(version,checker)
+@L76 verified_check(current,who,originals)→Sam decides; checker departure preserves completed check
+@L77 check(last_week) ∧ Sam_selects(current)→retain Sam's choice; current check pending; practice/manual alternative
+```
+
+<a id="b05"></a>
+
+### B05 · selective loop
+
+`L81–111 / book-one-offer-two-outcomes`
+
+```text
+i∈{organiser o, A, helper h}; register→presence; A→aim & attempt; helper→check; none alone warrants continuing capability
+Π=(targets,exclusions,custody,time); x=bounded signal; M=map; H=retained history incl older attendance + dated aim; B=attributed working account; U=warranted update; Q=question/candidate; σ=selection contribution; a=act/delay/refusal; Φ=transition; ε=other influences; ↩=usable return
+A_i=actions in view; L_i=applicable limits/value inputs; propose probe ⇒ scope+authority+helper consent; offer/accept/check have different selectors; expiry need have none; booking,attempt,check separate observations; B revision ⇒ attributed account only
+@L91 w_t→Π_i^t→x_i(t); targets/exclusions/custody per input; A reply/register/helper each scoped
+@L92 M_i=represented constraints/routes; H_i=prior register+dated aim; B_i=attributed operative account from words/acts
+@L93 U_i=warranted update; Q_i=question/option; stored report may await review; inquiry authority + helper agreement
+@L94 σ_i→a_i including delay/refusal; organiser selects offer, A selects participation, helper selects undertaking
+@L95 Φ→later Π_j→↩A; confirmed reservation, attempted work, qualified helper's check individually evidenced
+```
+
+L91 · $w_t$ · $\Pi_i^t$ · $x_i(t)$ · $t$ · $i$
+
+L92 · $M_i$ · $H_i$ · $B_i$ · $H_i$ · $B_i$
+
+L93 · $U_i$ · $Q_i$
+
+L94 · $\sigma_i$ · $a_i$
+
+L95 · $\Phi$ · $\Pi_j^{t+1}$
+
+L97 · $o$ · $h$
+
+L99 ↓
+
+$$
+\begin{aligned}
+x_i(t)&=\Pi_i^t(w_t), &
+B_i(t)&=U_i(B_i(t^-),H_i(t),x_i(t)),\\
+q_i(t)&=Q_i(B_i(t),\mathcal A_i(t),\mathcal L_i(t)), &
+a_i(t)&=\sigma_i(q_i(t),\text{applicable policy or authority}),\\
+w_{t+1}&=\Phi(w_t,a_o(t),a_A(t),a_h(t),\varepsilon_t), &
+x_j(t+1)&=\Pi_j^{t+1}(w_{t+1}).
+\end{aligned}
+$$
+
+L110 · $\mathcal A_i$ · $\mathcal L_i$ · $\varepsilon_t$ · $B_i$
+
+<a id="b06"></a>
+
+### B06 · offer comparison
+
+`L112–129 / book-compare-the-offers` · [B02](#b02) [R04](#r04) [FN02](#fn02)
+
+```text
+ρ=demo20; π=practice40; p=P(window40|E); same pre-offer evidence m,T_A; organiser learns actual window after offering; completion at departure allowed
+outcome order=(attends,unaided attempt+qualified check). Jρ=(1,0); Jπ=(p,p); D=(p−1,p); p=1/2 ⇒ B02
+early info ⇒ reconsider; helper withdraws ⇒ failed premise; retain usable way home as separate protection; home arrangements/independent performance=?
+continuation 40 min: A chooses+attempts; helper checks; organiser copying helper = same origin; A reports takeover ⇒ compare exact step, retain disagreement; ↩ A(remaining aim,exit,scope,next choice)
+```
+
+L116 · $\rho$ · $\pi$ · $m$ · $p$ · $E$ · $T_A=t_0+\text{A’s available minutes}$
+
+L118 ↓
+
+$$
+J_m(s;G,T_A)=\Pr_m^s(G\text{ achieved by }T_A\mid E),
+\qquad
+D_m(\pi:\rho;G,T_A)=J_m(\pi;G,T_A)-J_m(\rho;G,T_A).
+$$
+
+L124 · $(1,0)$ · $\rho$ · $(p,p)$ · $\pi$ · $(p-1,p)$ · $p=1/2$
+
+<a id="b07"></a>
+
+### B07 · reversible offer
+
+`L130–137 / book-let-as-reply-change-the-booking` · [R05](#r05)
+
+```text
+stip: venue & helper hold same slot switchable, demo fallback; A asks demo at 20, practice at 40, may decline; same support/assumptions in both plans
+clock: switch duration=1 min, effect<10; reply8→9 valid, reply9→10 too late; timely long requests ⇒ (attendance,checked)=(1,p); missed switch+taken demo ⇒ (1,0); silence ⇒ offer live, choice open; record holder & reservation cost
+```
+
+L136 · $(1,p)$ · $(1,0)$
+
+<a id="b08"></a>
+
+### B08 · reply/window dependence
+
+`L138–152 / book-which-replies-arrive-in-time-for-practice` · [R06](#r06) [FN02](#fn02)
+
+```text
+stip: long=40min, short=20min; P(long)=p=1/2, P(timely)=q=1/2, asking preserves window, replies always, fallback demo taken. checked(hold)=x=P(long ∩ timely); attendance(hold)=1
+all timely on long ⇒ x=1/2; all on short ⇒ x=0; fixed practice ⇒ attendance=checked=p; independence only ⇒ x=1/4; joint bounds=max(0,p+q−1)≤x≤min(p,q); equal marginals leave x unidentified
+ask whether timely switch reachable on long days; uncertainty ⇒ explain both offers while A can choose
+@L146 timely⊆long40 ⇒ P(checked)=1/2
+@L147 timely⊆short20 ⇒ P(checked)=0
+```
+
+L149 · $p$ · $q$ · $x$ · $\max(0,p+q-1)$ · $\min(p,q)$ · $1/4$
+
+<a id="b09"></a>
+
+### B09 · paid/unpaid
+
+`L153–165 / book-carry-the-helpers-agreement-and-the-cost`
+
+```text
+fixed B_o, feasibility, prospects; actual practice consumes 20 extra helper minutes in both histories
+venue pays agreed fee ⇒ helper bears time, venue bears fee; renew budget authority + available helper's agreement
+donation ⇒ helper bears 20 unpaid minutes; next session needs fresh offer/substitute. Unused reservation cost=?; A's purpose and choice reopen; belief field ≠ burden field
+@L161 fee=venue → helper:+20min, venue:fee; renew both funding authority & helper
+@L162 unpaid=gift → helper:+20min unpaid; new date needs fresh offer/substitute
+```
+
+L157 · $B_o$
+
+L164 · $B_o$
+
+<a id="b10"></a>
+
+### B10 · participant/formation
+
+`L166–185 / book-2-people-relationships-and-possibilities` · [B31](#b31) [B11](#b11) [B40](#b40)
+
+```text
+participant=(aim,author,context,history,constraints,options actually usable,criterion,voice/representation,contest); preserve original commitment + dated new aim; inferred aim attributed to observer
+supporter also has own aims/costs/capabilities; noticed route ≠ material access ≠ participation ≠ sustained support; benefit ⇏ consent/duty
+offer→counterproposal/substitute/refusal→scoped contributions→attempt→result_i(conditions,warrant,horizon); upkeep=(holder,trigger,burden,cost,renew,end) or UNASSIGNED
+after withdrawal, test common dependencies in substitutes; shared object/guide/spare part → distinct aims/permissions; access to files ⇏ reuse; one-off grant ⇏ equipment transfer, next session, maintenance
+learning∈{account,ability,relationship,purpose}, no required stage order; forms of support and present experience can matter as ends; separate evidence for understanding, assisted/independent performance, desire; communication conditions can hide contributions; standing unaffected; ask before changing channel. Curiosity/care/play/rest intrinsically possible
+```
+
+<a id="b11"></a>
+
+### B11 · quiet dates
+
+`L186–198 / book-does-c-need-one-quiet-saturday-or-both` · [M08](#m08)
+
+```text
+goal_C ∈ {≥1 quiet Saturday,both dates}; choice before venue outcome; venues usable when open+other supports ready; C decides each date
+guaranteed first only ⇒ (P_any,P_both,E_count)=(1,0,1); block {both 1/2, neither 1/2} ⇒ (1/2,1/2,1); ask C while both bookable; no continuous-access inference
+@L194 first venue guarantees date1 only → P(any)=1, P(both)=0, E[count]=1
+@L195 other venue grants both/neither equiprobably → P(any)=1/2, P(both)=1/2, E[count]=1
+```
+
+<a id="b12"></a>
+
+### B12 · game/return
+
+`L199–217 / book-what-did-the-next-player-try` · [M10](#m10) [R07](#r07)
+
+```text
+Ivo moving,20 min, aim=future players adapt game; Rae=tactile play, rest/no contact until next month; hall=scraps+board+willing players; display preserves objects, playability open
+Kim offers one afternoon; play one round → rules on card + textured pieces → willing uncoached player. "couldn’t finish" ⇒ cause∈{textures,setup,other}; player may withhold; check only if someone can act in remaining time
+mixed pieces ⇒ willing maker changes texture only → fresh uncoached discrimination+round; pieces distinct/no first player ⇒ keeper revises setup only → fresh uncoached start
+ambiguous ⇒ staged discrimination/setup trial; completed+house rule ⇒ ask permission to pass variant, keep original playable, later groups choose
+end of offer ⇒ identify authorised custodian/place or UNASSIGNED, pending fresh trial, preserve Ivo's original/aim; Rae's experience and future preferences=?; timed comparison M10
+@L209 pieces confused → maker revises one texture → willing uncoached player distinguishes pieces & tries round
+@L210 pieces distinguishable, starting player unclear → keeper revises one setup line → fresh uncoached start
+@L211 failure note alone → check textures then setup; preserve uncertainty & future edit/trial terms
+@L212 player finishes with house rule → ask whether variant may travel; distinguish original/variant; later players choose
+```
+
+Literals · `navigator.html`
+
+<a id="b13"></a>
+
+### B13 · undertakings/power
+
+`L218–227 / book-3-offers-duties-and-power`
+
+```text
+offer ≠ prior agreement ≠ continuing promise ≠ external duty ≠ performance; c=(kind,holder,ground,scope,recipient,trigger,due,support,renewal,withdrawal,usable exit)
+before reliance verify essential support/time; change ⇒ notify while alternatives usable, route reliance losses; pressure weakens inference of free agreement; shortage ⇏ discharged duty/blame
+proceed with unknowns ⇒ retain decision holder,selected act,basis,reasons,alternatives,foreclosed paths,burdens,review; live dispute persists. Competing acceptable plans ⇒ accountable holder + affected interests + contest
+volunteer exits ⇒ seek independently grounded duty(holder,beneficiary,source,scope); omission ⇏ absence or transfer to volunteer
+```
+
+<a id="b14"></a>
+
+### B14 · causation/control
+
+`L228–253 / book-4-change-interaction-and-evidence-of-influence` · [B37](#b37) [B36](#b36) [R08](#r08) [R09](#r09) [R10](#r10)
+
+```text
+bounded engineered case ⇒ name necessary links, conditional tests, proposed vs confirmed; co-evolving system ⇒ constraints/dispositions,rival explanations,revisable trials; graph edits/association ⇏ causal decomposition or additive weights
+requires is model-relative necessity; sufficiency/coverage separate; Q proposes, probe needs authority,scope,cost,time,consent; observation ⇏ participant choice
+opposed reports ⇒ match subject/scope/time, classify revision {K,E,W} & {proposed,accepted under contract,rejected,unresolved}; retain access,corroboration,competing evidence. Witness count ⇏ independence; dispute still permits separately warranted bounded action
+search=(selector,target set,basis,omissions,alternatives); intervention=(authorised actor,scope,reversibility,indicator,observation limits,stop/return); feasibility→permission→choice→actuation→effect require separate warrants
+unknown: identify clock author/controller, pause/reveal power, beneficiary, cost bearer. Toy carrier early vs late reveal only ⇒ recipient optimum 7/8 vs 3/4, Δ=1/8; evidenced benefit+burden can qualify contamination; timing control alone ⇏ motive
+check value=(claim,incremental source,branch-specific moves,understand/choose/act time,checker,displaced work)
+Snowden estuarine steps 1–7: constraint/source,owner/contest,enable/limit_i,effort/time ± uncertainty,horizon,impact,observable; monitored portfolios; TRACE participant/authority/contest link proposed; trial burden/added efficacy open
+Juarrero ch6: formation ≠ persistence; quiet slot + help → trial; maintaining room/opener/equipment → routine → later planning; revision/exit/cost survive
+Gordon: environmental change→who notices/adjusts/pays; continuing group may cost extra, pausing may preserve future; individual learning ≠ group provision ≠ capacity to reorganise; biological analogy ⇏ normative ranking
+```
+
+<a id="b15"></a>
+
+### B15 · clocks/cross-boundary
+
+`L254–271 / book-5-clocks-correction-and-construction` · [B45](#b45) [B34](#b34) [B35](#b35) [M06](#m06)
+
+```text
+per target: prevention(original) & recovery(j) separate effects, clocks and rules; posted channel ≠ staffed capacity; trace cross-organisation coordinator,authorities,delivery,target,navigation/evidence burden
+missed 10:00; replacement 12:20 may restore need by 16:00; original loss persists; e<h strict, e≤h inclusive; work backwards across intermediate locks; one shared worker needs allocation
+warning→scope holder→effective hold→verification; possible lift→who tells warner before boundary? compare governing order vs actual dispatch; each promised reply needs its own usable route
+urgency ≠ hardening ≠ irreversibility; clock comparability or supported conversion; toy clock ≠ real alignment; failure then receipt ⇏ persistence,restoration,permission
+compare same scope,goal,protection,units,baseline,horizon,assumptions; pledge ≠ delivery; partial joint contribution can cost bearer; immutable event may have changing impairment; later gain ⇏ repair
+```
+
+L262 · $h$ · $e$ · $e<h$ · $e\le h$
+
+<a id="b16"></a>
+
+### B16 · recursive compression
+
+`L272–281 / book-6-a-compact-view-with-an-escape-hatch` · [B41](#b41) [B17](#b17) [B21](#b21) [B24](#b24)
+
+```text
+declare claim+use; vary premise value/source/actor/scope/time. Change in warrant,permitted act or distribution ⇒ retain distinction or expand/UNRESOLVED. Record explored variations + unknown omissions
+limit=(identity,source,target,scope,dependent claims,status,repair route); substitution may bypass limit on one route; preserve original limit. Report suggests revision; check identity+warrant before resolution
+stop=(budget/depth/time/decision), sufficiency evaluated separately; ↩(result,material limits,costs,UNASSIGNED,who can contest/decline/respond). Completion needs target,scope,horizon,actor-specific criterion+source
+```
+
+<a id="b17"></a>
+
+### B17 · tactile map/story
+
+`L282–299 / book-what-can-each-map-maker-do-next` · [B20](#b20) [S21](#s21) [S05](#s05) [R11](#r11) [M04](#m04)
+
+```text
+A wants layout before starting work d28; B declines print service, counteroffers joint supervised trial; d5 scoped grant+both agreements; d6 colleague W reports print, independence=?; A reports readable plastic junctions, warped stairs unreadable, whole floor unfinished
+B reports supervised practice,+3h, wants teach calibration; B refuses retain simplified sketch, reports deletion; residual copies=?; private files outside terms; next access/maintenance unassigned
+A notebook ~3 months old: printer unavailable then. d7 notices makerspace reopened ~1 month earlier ⇒ temporally compatible; ask keeper about suitable printer/job/slot before d28, trial touch with A
+A plan={plastic junctions,card stairs untested,spoken description from colleague not asked}; card independent of B, building use untested, A chooses visit/contacts. B may seek neutral piece/supervisor; functioning login ⇏ next grant/agreement
+```
+
+<a id="b18"></a>
+
+### B18 · formation counterfactual
+
+`L300–313 / book-what-did-the-shared-session-make-possible` · [B20](#b20) [S19](#s19) [S29](#s29)
+
+```text
+target=printed junction for A's tactile trial before d28; hold part,sharing terms,deadline fixed; one granted lab trial + A shares simplified sketch + B supervised work; A reports readability; B practice
+baseline viable dated supplier offer same terms/still open ⇒ second route; baseline evidenced supplier+makerspace incapable in time ⇒ first supported route within compared options; supplier listed availability unknown ⇒ lab warranted, novelty=?; seek dated capacity/terms if material
+next: A may request sample, restrict sketch; B may obtain neutral test piece, slot, supervisor independently; later grant/equipment/consent fresh
+@L308 same usable supplier offer still open→lab adds second route, no first-access claim
+@L309 dated prior routes unable to meet target in time→first supported route in this comparison; wider novelty=?
+@L310 supplier listed, terms or availability=?→lab supported; new-to-world=?; ask supplier if decisive
+```
+
+<a id="b19"></a>
+
+### B19 · Case A vs story
+
+`L314–321 / book-what-can-the-separate-case-a-record-support` · [S21](#s21) [S29](#s29)
+
+```text
+separate S29 fixture: A/B report agreement; W reports print; granting holder,precise scope,sketch permission=?; ask lab(grant),A(sharing,usefulness),B(practice,usable exit); protect personal files
+story=d5 grant + both agreements, d6 trial, A reports readable junctions; whole-floor by d28 unfinished. Case A's own useful-to-A criterion remains open; findings may not migrate
+```
+
+<a id="b20"></a>
+
+### B20 · teaching
+
+`L322–336 / book-b-tries-teaching-the-adjustment` · [S19](#s19) [S22](#s22)
+
+```text
+B's +3h: worth/burden/both per B; fresh authorised one-session, willing newcomer, plain test piece, B knows/supervises, same equipment/support/successful prints
+B adjusts+explains ⇒ B tried explaining,newcomer watched,next supervised first turn; newcomer adjusts unprompted+B available ⇒ B practised supervision/check,newcomer performed under these conditions
+finished part witnesses print; B can witness act/support; newcomer can correct + choose; future independent performance=?; next date=grant+equipment+materials+willing supervisor+separate choices. B refuses ⇒ retain earlier gains, alternate supervisor may be asked, A card route remains
+@L330 B adjusts and explains→B explained,newcomer observed; offer newcomer first turn
+@L331 newcomer adjusts without prompt with B available→supervised performance; unassisted repeat=?
+```
+
+<a id="b21"></a>
+
+### B21 · route/formation/memory
+
+`L337–352 / book-can-a-book-another-print` · [S14](#s14)
+
+```text
+d7 makerspace notice ≠ B's lab; d28 work start. ReadRoute(d6 lab trial)=ATTRIBUTED_PRESENT; B print-service=ATTRIBUTED_BLOCKED by refusal; new makerspace booking=UNRESOLVED; applicable contradictory records same printer+slot+time ⇒ DISPUTED, retain both/ask keeper; copied notices=one origin
+InspectFormation=offer/agreement/attempt + A junctions readable/stairs warped + B supervised practice/+3h + card untested + colleague unasked + access/upkeep open; choices A/card, B/teach
+InspectMemory=dated exclusion retained, notice supports "enquire", earlier tactile result & unfinished aim retained; keeper verifies slot, A touch. REV_E add notice; REV_K revise operative view; REV_W actual dated reservation on keeper evidence; attendance separate; unknown kind=UNKNOWN
+revision disposition: PROPOSED | ACCEPTED_UNDER_NAMED_CONTRACT(A reports finding notice d7 | handover accepts attributable reports) | REJECTED(reuse expired grant) | UNRESOLVED(fresh reservation). Reopening ≠ old note necessarily wrong
+@L345 ReadRoute→d6:ATTRIBUTED_PRESENT; service:ATTRIBUTED_BLOCKED; future booking:UNRESOLVED; material conflicting records:DISPUTED
+@L346 InspectFormation→A/B separate aims,reports,burdens,choices; unknowns(card trial,colleague,grant,maintenance)
+@L347 InspectMemory→preserve old closure as dated; new head="enquire"; retain tactile evidence; keeper verifies booking,A verifies readability
+```
+
+Literals · `ReadRoute(route, relevant_claims)` · `InspectFormation(participants, required_bindings, history)` · `InspectMemory(history, working_head, source_challenge)`
+
+<a id="b22"></a>
+
+### B22 · option while reopening unknown
+
+`L353–368 / book-what-can-a-do-while-the-reopening-is-unconfirmed` · [S31](#s31)
+
+```text
+d27 target=junction trial before d28; old closure + later reopening report compatible with {reopened,always open,still closed}; preserve tactile evidence & proposed map revision
+confirmed supplier, booking<16:00 desk; check-in15:30, usable return+choice+booking≤20min; A authorises inquiry w/o sending sketch; keeper can check own printer,terms,slot for A
+applicable yes in time ⇒ present both terms to A; no for current job ⇒ preserve scoped unavailability, past closure unproven; no reply15:30 ⇒ supplier still held, A may use/leave
+yes15:35 & still choosing & both routes≤20min ⇒ possible confirmation15:55; supplier request unresolved ⇒ verify actuation before promising replacement; supplier booked15:34 ⇒ preserve, ask release terms,cost,time before change. Late report → next decision; actual booking needs A+holder
+```
+
+<a id="b23"></a>
+
+### B23 · correction policies
+
+`L369–399 / book-what-happens-after-a-correction-is-logged` · [S31](#s31)
+
+```text
+fixture S31: M1 closed (author stipulates mistaken), M2 useful recipe, E3 reports open, source label unverified; REV1 open. Later report compatible with world change
+three candidate-list outputs (file_only,use_admitted,ordinary_latest_admitted): no admitted revision=(F,F,F); separately stipulated admitted E3=(F,T,T); exact Python below. M2 retained ⇏ used; ranking/check ⇏ authorised check
+downstream advantage requires actual selection, world consequence, observing aperture; no subsequent choice evidenced; ordinary notebook matches revised policy here
+```
+
+L377 ↓
+
+~~~python
+def replay(admit_e3):
+    history = [("M1", "route_open", False),
+               ("M2", "recipe", True),
+               ("E3", "route_open", True)]
+    original = {"route_open": False, "recipe": True}
+    log_only = original.copy()
+    revised = original.copy()
+    admitted = {"M1", "M2"}
+    if admit_e3:
+        revised["route_open"] = history[-1][2]
+        admitted.add("E3")
+    notebook = {key: value for entry, key, value in history
+                if entry in admitted}
+    assert all(view["recipe"] for view in (log_only, revised, notebook))
+    return tuple(view["route_open"] for view in (log_only, revised, notebook))
+
+assert replay(False) == (False, False, False)
+assert replay(True) == (False, True, True)
+~~~
+
+<a id="b24"></a>
+
+### B24 · share version
+
+`L400–416 / book-can-the-organiser-send-as-sketch` · [S14](#s14)
+
+```text
+d27 Oak Print holds same suitable slot for one junction, shop receipt<16:20; source=planning access junction.svg v2 from A to organiser; planning access ⇏ permission for onward transfer
+k_share=(A,organiser,send,v2,Oak Print,one trial). verified applicable A reply ⇒ T/R, check still in force & timely, seek intake receipt then A touch; answer pending ⇒ ?/U; field blank ⇒ ~; explicit decline ⇒ F/R; competing ⇒ compare identity,scope/effective time,ask A
+authenticated relay can transmit admissible A reply; forwarded-only ⇒ claimant=A,relay_source=forwarder,evidence_access=forward only,original custody private, forwarder witnesses sending; copies share origin; ask short scoped confirmation without private original
+3min route on single clock: 16:16→16:19 fits; 16:17→16:20 inclusive promise fits, strict intake misses. Preserve consent independent of fired cutoff; held slot until expiry; fresh date requires shop confirmation + covered permission; A card/B neutral remain conditional; B private files/earlier grant stay bounded
+@L408 verified A authorisation(version,recipient,trial) ∧ current ∧ before cutoff→send; check intake and A's touch
+@L409 no answer→inform A,hold while feasible; expiry→card or later booking; new booking needs covered permission
+```
+
+<a id="b25"></a>
+
+### B25 · refusal handover
+
+`L417–435 / book-pass-one-claim-to-another-reader` · [S14](#s14)
+
+```text
+desk clock: A refuses at16:10, reports to organiser16:12; second reader accesses organiser account only; exact attributed claim below
+F/R on named version/recipient/use ⇒ honour refusal; ? unanswered; ~ field omitted; contrary claim IDs survive; other version/sender=?; receipt of report ⇏ send file/disclose private message
+```
+
+L423 ↓
+
+~~~text
+Claim(k_oak_reply, may_send_junction_sketch, value=F, evidence=R,
+      source=A,
+      about={sender=organiser, file="junction.svg", version=2,
+             recipient=Oak_Print, use=junction_trial, at=desk_16_10},
+      reported_at=desk_16_12, observer=organiser,
+      contrary=[], authenticity=attributed_by_organiser,
+      evidence_access=organiser_report_only,
+      disclosure_permission=not_supplied)
+~~~
+
+<a id="b26"></a>
+
+### B26 · receipt contract
+
+`L436–443 / book-did-oak-print-receive-this-version` · [S30](#s30)
+
+```text
+Oak Print.received(v,job) := attributable intact matching intake-register acceptance; matched current v2+trial ⇒ receipt warranted, avoid duplicate transfer
+wrong v/job or unauthenticated forwarded "received" ⇒ unresolved, ask intake; receipt ⇏ drawing accurate, printed, readable by A or sharing permitted
+```
+
+<a id="b27"></a>
+
+### B27 · cross-clock intake
+
+`L444–462 / book-when-the-desk-and-shop-clocks-differ` · [S27](#s27)
+
+```text
+compare named desk/shop settings via common signal, same minute rate throughout 3min transfer, offset(shop−desk)∈[0,2]min over dated validity interval; exact 16:15=16:15:00. t_shop=t_desk+3+offset; accept<16:20 shop
+desk→shop interval→fit: 16:14→[16:17,16:19] ALL; 16:15→[16:18,16:20] SOME; 16:16→[16:19,16:21] SOME; 16:17→[16:20,16:22] NONE
+reset/replacement/validity expiry ⇒ renew comparison or timing=?; possible extended intake requires shop confirmation, remaining lead, A's aim and applicable booking permission; card alternative
+@L454 desk 16:14→shop [16:17,16:19]→ALL
+@L455 desk 16:15→shop [16:18,16:20]→SOME
+@L456 desk 16:16→shop [16:19,16:21]→SOME
+@L457 desk 16:17→shop [16:20,16:22]→NONE
+```
+
+<a id="b28"></a>
+
+### B28 · compatibility floor
+
+`L463–486 / book-compatibility-floor-explicit-review-meanings` · [B04](#b04) [R12](#r12) [G02](#g02) [S16](#s16) [R13](#r13)
+
+```text
+activate on materiality; unresolved materiality stays open. 15 inherited read obligations; see S16 for donor section mapping, S36 for crosswalk. Review 17 Nov, implementation separate
+F01 selection=(selector,reason,targets,omissions,alternatives,custody); unsearched ⇏ absent
+F02 currentness=(dependencies,evidence,authority,burden,route; changed capability,relationship,clock,participants); age alone insufficient; completed current-version check survives checker exit
+F03 warrant-at-use=(source,scope,applicability,counterevidence), any surface/cache/config/model; copy ⇏ corroboration
+F04 witness=(access,custody,control,disclosure,derivation,incentives,independence,timeliness); specified≠executed≠detected; loss of witness/heartbeat/reply may end verification interval; cause=?
+F05 scale/boundary selected; aggregate recovery ⇏ individual repair, complexity ⇏ standing
+F06 authority=(source,holder,action,scope,limits,applicability); delay/null/refusal/failure/effect distinct; genuine exit; policy change ⇏ rollback
+F07 window=(target,compatible clocks,boundary,executable route,alternatives); strong OPEN requires supported sufficient timely route; unknown alternatives can matter to feasibility/necessity/scope; CLOSED scoped, requires necessary path unavailable in time & no represented bypass; else WINDOW_STATUS_UNKNOWN; conservative bounds & shared scheduling
+F08 burden=(type,bearer,residue,conversion basis); later benefit/revised record ⇏ prior loss repaired
+F09 future correspondence=(scope,horizon,baseline,value/measure,discoverability,usable before expiry); reused label ⇏ same continuation; more options ⇏ better
+F10 UNKNOWN ≠ OMITTED_FROM_RECORD ≠ evidenced ABSENT relative to expectation; recurrence ⇏ mechanism; single repair ⇏ mechanism changed
+F11 apply selection/omission test to TRACE's own account, cases, tests; self-certification unsupported
+F12 voluntary receiver; map/complexity ⇏ experience,rights,status; no demand for secrets,hidden reasoning,self-modification,unauthorised action
+F13 internal mechanism hypothesis requires independent empirical bridge; external description alone insufficient
+F14 stop/handoff to competent owner on clock,capacity,evidence,depth,authority; carry unresolved, costs of more inquiry; unknown ⇏ prescribed act/delay
+F15 advantage claim=(predeclared use class,ordinary/expert comparator,outcome/transfer criterion,activation burden+ceiling,adjudication,blinding where feasible,maintenance); failure scopes use claim
+```
+
+<a id="b29"></a>
+
+### B29 · workshop: paired layers
+
+`L487–520 / book-7-paired-worked-probe` · [R14](#r14)
+
+```text
+base 18:00: A wants independent both-brake repair; B offers one evening & teaching practice; C needs quieter setting; room/tools proposed, driver interested; trip/access=?; one-session offers, no permission for reuse
+logistics: separate checks room holder,driver,participants; each may decline; common timetable only if supported; consider backup expiry & seats/room capacity. Driver controls reply, organiser may control date; missing≠refusal/blame
+co-evolution: invitation may be felt as pressure; affected learning,confidence,expectations vary; cheap optional trial/private contest, B may practise separately; absent participants & extra labour; no fabricated causal shares/social clocks/probabilities
+small room old-unavailable → keeper authenticates changed booking for named date/slot, authority+no material unresolved conflict per rule ⇒ accept planning revision & corrected invitation; old note dated, permitted guide retained; failed authentication/conflict ⇒ proposed only/alternative; actual entry separate
+pre-trial: mutually usable check-in; state actual confirmations/willing disclosures/costs/open work; affected people can contest or decline. Late driver answer may correct record after backup lost; room+journey⇏trust/consent/learning/renewal. Filing keeper correction without using it leaves invitation stale
+outcome: room opens; C participates+shares technique, reports quiet usable; A front with B cues,rear unattempted,independence & safety=?; B reports teaching practice,+1h,new group idea. Explanation ≠ performance; less help in variation ≠ general transfer; small room bypass vs large-room acoustics persist
+return: A chooses different repair, earlier both-brakes unfinished; B declines next evening/rest; C offers later conditional practice with room+tools; next session/upkeep=unagreed; external duty=?; check A's wish, room,tools,support,per-person disclosure
+Robeyns: own capability, individual route dependent on others, capacity collectively secured distinct; no group-standing inference. Invalid aggregation: everyone succeeded / B teaches again
+```
+
+<a id="b30"></a>
+
+### B30 · follow-up
+
+`L521–530 / book-follow-up-choices`
+
+```text
+fixed quiet room18:00–19:00; A wants new repair; C one-session help contingent kit. keeper confirms authorised kit ⇒ dated offer → individual accept/decline/leave; pending ⇒ ask keeper/find permitted substitute before reliance
+B rest now; alternate day spare wheel+cleared guide ⇒ independent teaching practice; no A story or second commitment. Regular service needs checks on return/damage,repair costs,renewal,return/closure,retained guide permission; until assigned=one session; duties separately sourced
+```
+
+<a id="b31"></a>
+
+### B31 · menu at selection
+
+`L531–549 / book-a-choice-after-the-options-change` · [S23](#s23) [R15](#r15) [M03](#m03)
+
+```text
+same recorded puncture choice: usable brakes+puncture & stated renewed puncture aim ⇒ honour choice/reasons; helper unavailable, organiser withdrew brake slot ⇒ honour puncture, record withdrawal & ask if future brake option welcome. Earlier both-brakes aim/outcome retained
+handoff=(original aim/commitments,who changed menu+when,usable menu,present choice,own reasons or ?). Route loss ⇏ caused changed aim. Counts w/o menus can perpetuate exclusion
+future offer=qualified willing helper+time+kit+bearer; B's past offer bounded; choice {puncture,brake,decline both}; fixed-order calculation conditional on assumptions; new offer can change learning/aim
+disputed earlier brake availability alongside truing choice ⇒ compare both histories; other evidence may already exclude brakes; actual current availability+A's wish govern
+@L539 both repairs usable, A chooses puncture→respect present aim/choice; keep earlier brake aim distinct
+@L540 brakes withdrawn before choice→honour puncture; record withdrawal; ask about later brake offer
+```
+
+<a id="b32"></a>
+
+### B32 · changed aim/private boundary
+
+`L550–568 / book-when-a-learners-aim-changes` · [M05](#m05) [B17](#b17) [S23](#s23) [M06](#m06)
+
+```text
+observed usable choices: repair ≻ teach; later teach ≻ illustrated guide. A reports aim changed since first, timing/reason private. today={teach,guide,decline}; one strict order either side, boundary unknown, two orders may coincide
+change before second ⇒ {teach,decline}; change after second ⇒ {guide,teach,decline}; union ⇒ keep guide materials on offer, ask A now; another learner's interest ⇏ A duty; preserve earlier tool return, old permission/file boundaries; aim revision ≠ permission revision
+guide: coordinator→desk +4min→booking +2→kit +10; booking<17:20, kit≤17:30. coord17:13→book17:19; coord17:14→17:20 fails; desk17:14→book17:16→kit17:26; desk reply<17:18. Late ⇒ alternative date/materials+choice; recompute on timing change
+@L560 boundary before booking2→current comparison teach≻guide; possible={teach,decline}
+@L561 boundary after booking2→no current comparison; possible={teach,guide,decline}
+```
+
+<a id="b33"></a>
+
+### B33 · gig vs ranking
+
+`L569–584 / book-keep-the-gig-and-ask-separately-about-ranking`
+
+```text
+11:30 accept paid gig; same fee/slot/audience/support under either ranking choice; reserve now. Separate autoentry queued11:50; rank authority(scope/performance)=?; operator alone can stop. Tell musician gig reserved, ask separately, offer hold, no reason needed
+decline11:34 → desk received11:35 → forward booking ID11:36; operator needs3min effect<11:50. receives11:43→cancel11:46; receives11:52 after commit11:50⇒ entry despite refusal. Desk warrants receipt, operator warrants listing; record rule/controller/authority separately
+variant: public name suppressed yet score counts next season; disclose distinct use, ask rule holder for change/inspection/contest; current cutoff distinct from future booking decision
+```
+
+<a id="b34"></a>
+
+### B34 · reversible listing
+
+`L585–602 / book-hold-the-listing-while-the-musician-decides`
+
+```text
+11:30 request scoped hold; authority to halt automatic entry before11:50 + keep fresh slot until12:05; actual stop+later slot confirmed11:38. Gig/fee continue. Registration duration3min, effect<12:05 ⇒ operator receive<12:02
+input | original auto | confirmed hold: decline11:52=already committed | unlisted/declined; approve11:52=already committed | list11:55 authorised; silence=entry commits | close unlisted, answer unknown
+hold proof=booking-specific operator record + supported later route; stop power alone ⇏ later capacity; identify reservation burden, others waiting, aim needing earlier11:50; next-season score separate
+@L597 decline11:52→unheld:original committed; held:unlisted,decline known
+@L598 approve11:52→unheld:original committed earlier; held:list by11:55 on fresh approval
+@L599 silence→unheld:automatic commitment; held:close unlisted,answer=?
+```
+
+<a id="b35"></a>
+
+### B35 · future eligibility
+
+`L603–620 / book-can-the-musician-apply-next-season` · [R16](#r16) [FN07](#fn07)
+
+```text
+current gig confirmed + refusal kept performance out of public list & score. Next season goal=apply unranked, choose exactly one accessible channel, filing6min, finish<12:00
+eligible rule | desk,portal: desk-only=(1,0); portal-only=(0,1); opt-in-required=(0,0). γ(o)=rules consistent with current handover; promise channel c iff γ(o)⊆S_c; ∀rule∃channel ⇏ ∃channel∀rule; eligibility=?
+rule holder → musician receives correct channel11:53 → finish11:59; start11:54→12:00 misses. Ranked-only ⇒ directions alone ineffective; authorised rule change+timely notice may open route; later selection for gig separate
+@L613 unranked desk-only→(desk,portal)=(1,0)
+@L614 unranked portal-only→(desk,portal)=(0,1)
+@L615 ranking opt-in required→(desk,portal)=(0,0)
+```
+
+L617 · $o$ · $\gamma(o)$ · $S_c$ · $c$ · $o$ · $\gamma(o)\subseteq S_c$
+
+<a id="b36"></a>
+
+### B36 · value of checking
+
+`L621–635 / book-which-check-can-change-the-booking` · [R17](#r17)
+
+```text
+A,C choose puncture/quiet room; one kit booking, effect<16:10, interpretation+act=2min. P(cupboard)=1/2; P(loan|cupboard)=P(loan|¬cupboard)=3/4; loan=kit+collector. stip checks leave world unchanged; conditional on cupboard state partial check adds no loan information; baseline book loan
+copied listing ⇒ no update; partial16:04, symmetric accuracy2/3 ⇒ cupboard posterior {2/3,1/3}, loan still3/4 ⇒ same act; full16:07→16:09 ⇒ yes cupboard/no loan, expected success7/8; full16:08→16:10 misses strict lock ⇒ act now on existing evidence, return useful later
+shared building dependency ⇒ recompute both; test may divert room opener; scope checker/authority/cost. Cupboard-only authority ⇒ information gain, loan unavailable to chooser; ask authorised colleague. Ancestry unknown ⇒ assess
+@L629 copied listing→same evidence; book loan
+@L630 partial16:04→posteriors 2/3 or 1/3; loan stays3/4; book loan after either
+@L631 full16:07→effect16:09; choose cupboard iff usable else loan; 3/4→7/8
+@L632 full16:08→effect16:10; strict lock missed; book now,return to later decision
+```
+
+<a id="b37"></a>
+
+### B37 · identifiable booking access
+
+`L636–652 / book-who-had-a-way-to-book`
+
+```text
+opted-in cohort {A,B,C}; complete register accepted {A,B}; use in time established for these two. Same records fit C usable & no booking (3/3) or C unusable (2/3). Receipt,usability,interest independent; nonlisted excluded
+authorised keeper may compare sources; C may report to keeper privately, permit limited sharing or abstain; reasons/interest private
+new plan: 3 places, one reserved per recipient through cutoff+processing; confirmed usable channel, named staffed authorised clerk before closing; C alone replies ⇒ can confirm; earlier access remains ?
+@L644 C had usable route, didn't book→usable=3/3; accepted set={A,B}
+@L645 C lacked route→usable=2/3; accepted set={A,B}; same observed register
+```
+
+<a id="b38"></a>
+
+### B38 · custody/correction
+
+`L653–670 / book-what-could-c-do-with-that-notice` · [S26](#s26)
+
+```text
+new workshop, common clock. Notice service14:03 delivered agreed address; desk14:22 asserts C could book via link14:00–14:20 citing delivery only; C privately tells keeper14:25 received but unusable, permits share with clerk
+clerk receives permitted report ⇒ delivery warranted; same period usability DISPUTED, keep both+why; later repaired link supports only new offer. Clock settings unmatched ⇒ retain attributed conflict, temporal overlap=?
+clerk only sees desk+receipt, equally compatible with {C withheld,agreed report not delivered,never consulted} ⇒ amend to delivered14:03, usability14:00–14:20 unconfirmed; no inferred private statement
+held place13:50 through16:00 reply cutoff + processing; offer reply by usable agreed channel while testing link. Separate C's report from any distinct request to correct specific record; duty clerk may amend, preserve sharing scope
+@L661 service14:03→delivered to agreed address; supports arrival
+@L662 desk14:22→claims C could use link14:00–14:20; basis=delivery
+@L663 private report to keeper14:25→C confirms receipt, denies usable link; scoped disclosure to clerk permitted
+```
+
+<a id="b39"></a>
+
+### B39 · promised vs spent slots
+
+`L671–678 / book-what-if-the-desk-has-already-promised-a-slot` · [M07](#m07)
+
+```text
+future staffed slots=(phone1,phone2,written), one confirmation each; A/B→phone1|phone2, C→phone1|written. C agrees written ⇒ both phones for A/B; all retain choice
+promise C→phone1 ⇒ 1 phone for 2 outstanding; preserve promise; privately ask reassignment; release only after C agrees+desk confirms while others can use. Spent phone1 ⇒ cannot reallocate; seek another staffed phone or communicate actual options before closure
+```
+
+<a id="b40"></a>
+
+### B40 · handover under withdrawal
+
+`L679–688 / book-what-survives-a-handover`
+
+```text
+two quiet sessions; at second A independent puncture on practice wheel, C participates/demonstrates; original cupboard keeper leaves. Two setup volunteers share same failed release dependency; A can use own puncture kit, joint route/C still conditional; distinguish skill,shared provision,capacity to organise
+one neighbouring kit loan + independent keeper + willing volunteer (half-hour round trip, group expense) + agreed quiet opener; A,C accept & practise; volunteer checks/returns tools same evening. Loan ends. For next two Saturdays do not extrapolate one success; renew with room/kit holders in time for alternatives
+```
+
+<a id="b41"></a>
+
+### B41 · dated resource ledger
+
+`L689–702 / book-what-next-saturday-needs` · [S23](#s23)
+
+```text
+carry participant reports, volunteer collection/cost, lender return receipt, cleared guide for incoming organisers, organiser observation of independent puncture; both-brakes aim open
+former keeper departed ⇒ cupboard route closed for date. Single loan substituted, never repaired original. Next date needs new lender+collector; previous expense incurred. Room keeper/opener/A/C agreed to last only
+"kit sorted" ⇒ status proposed; resolve kit,authorised keeper,date,delivery,will. Renew separate loan or newly supported cupboard release + agreed delivery; verify delivery day of session; quiet room + participants' choices separately; update before other options expire
+@L697 cupboard→original keeper gone; named new keeper/release/delivery needed; previous loan bypassed failure
+@L698 loan+collection→lender and willing collector for date,cost authority,delivery,return; old expense already incurred
+@L699 room+participation→confirmed quiet room+opener for date; A and C choose separately; earlier choices bounded
+```
+
+<a id="b42"></a>
+
+### B42 · supported prospects/hope
+
+`L703–712 / book-what-would-renewing-the-kit-loan-preserve` · [FN06](#fn06)
+
+```text
+goal=quiet practice ready on one dated Saturday at agreed start; room+opener same. Earlier continued-support forecast60%; today's renewal(kit loan+collection)=50%, ends=30%
+forecast trajectory 50−60=−10 pp; paired effect on same evidence 50−30=+20 pp; currency=percentage points. Verify lender,collector,expense authority,room,opener; A/C independently choose, A own puncture route, C may seek other quiet session
+```
+
+<a id="b43"></a>
+
+### B43 · departure correction
+
+`L713–726 / book-as-departure-and-the-next-offer` · [R18](#r18)
+
+```text
+A wants leave≤17:40; consent to desk sharing time with duty organiser only, reason private; booking18:00 outdated; attempt ends17:15; original check17:35–17:50, alternative17:20–17:35; change<17:10 + A's acceptance
+fast: organiser gets update17:04 → A accepts17:06 → booking17:08 → check ends17:35 → leave≤17:40
+slow: organiser gets17:12 → lock passed, leave≤17:40 with check outstanding. Desk receipt,chooser,booking,check need distinct sources; A may approach organiser sooner. Outstanding check ≠ reported decline; later check separate option
+home transfer=?; ask A about next session/qualified service,cost,needed-by; verify holder before promise; relay aim/open issue only with permission. Keep B rest/C access; full fictional histories can show private reason, actual booking handover carries authorised projection only
+```
+
+<a id="b44"></a>
+
+### B44 · quiet access/reliance
+
+`L727–760 / book-quiet-access-and-reliance` · [R19](#r19) [R20](#r20) [R21](#r21) [R22](#r22) [R23](#r23) [R24](#r24) [R25](#r25)
+
+```text
+C's only usable room=small. Variant1: agreed coordinator setup15min,no material displaced cost; A,C accept one session; verify room opened/used. Gibson ch8 affordance actor-dependent: equally authentic large/small booking gives different routes; authority & choice separate
+variant2: opening depends on B (prior one evening,rests) ⇒ find willing authorised substitute, conditional until agreed; tell A,C before journey commitment; larger room may serve A; C assesses quiet alternative/declines
+reliance: authorised original offer + agreed opener; C plans on it. Opener withdraws11:00, other quiet place accept<11:45, nonrefundable original fare noon; same clock. Seek cover+notify now; work back allowance receive→decide→confirm; withdraw confirmation in time if cover unresolved; book only with C+holder; after cover returns ask C again
+original ultimately fails. Return actionable11:30 ⇒ C chooses fallback, keeper confirms, fare avoided; 11:55 ⇒ fare avoided, other opportunity closed, missed session, seek next; after noon & fare paid ⇒ hear C, pursue reimbursement/repair within authority, record bearer,amount received,remaining loss,contest. Group's confirmation grounds response; no renewed duty for B
+Haasnoot et al 2013 §5 lead time → individual option deadline; McMillen & Levin 2024 Fig2/conclusion: C's own contacts save C's opportunity ≠ group reorganises; group evidence requires willing new opener+authorised room+usable result; attribute work/cost
+Parr & Friston 2017 observational uncertainty/world change; Parr et al 2021 observation-route analogy; Kiverstein/Kirchhoff/Froese 2022 active-inference/enactive autonomy bridge open, model ⇏ instantiation/standing/group behaviour; synthesis only
+Sen §4: equal resource/satisfaction ⇏ capability; room ≠ C participation or A learning. Individually possible trips may compete for one driver. Lab simulates stipulated common clock/joint room+transport law/fallback only; social success,actual consent,effectiveness unmeasured
+@L747 usable return11:30→C can accept fallback & avoid fare; keeper confirms booking
+@L748 usable return11:55→fare avoidable, alternative already closed; missed session carried
+@L749 usable return after noon + fare bought→record cost, pursue authorised repair; repayment received & residual loss separately
+```
+
+<a id="b45"></a>
+
+### B45 · scoped dispatch/reversal
+
+`L761–791 / book-a-warning-before-dispatch` · [R26](#r26) [R27](#r27) [R28](#r28) [R29](#r29)
+
+```text
+invented common clock,3 volunteers combine vehicle,entrance,household timings; 2 collection points; households agreed to await notice; some leave immediately. North Hall original scheduled10:30, prevention effect<10:30; South ready throughout; fresh North notice requires fresh authorised access/timing decision; separate agreed household warning channel
+caretaker observes blocked North10:12 → duty steward receives10:14. At10:18:
+(a) hold authority + desk confirms effect ⇒ record scoped hold, continue South, seek viable North venue+driver, give update time
+(b) first authorised holder reachable10:32 ⇒ warn reachable households, hand unresolved notice to duty holder, carry who heard/may leave
+(c) authority + planning "accepted"=request receipt only ⇒ call duty line≤10:22 to get effect≤10:27, ask dispatch readback, warn if unresolved
+(d) caretaker observation has not yet reached steward; dual dashboards same planning origin, direct venue check available10:19 ⇒ verify caretaker, authorised short precautionary hold if delay threatens window, check actual desk state
+reversible(a): hold effective10:17, desk→steward10:18. h1 no lift→HELD10:30; h2 authorised manager lifts SAME hold10:27/reinstates ORIGINAL→SENT10:30. Old confirmation true in both. Lift readback10:28 +1min channel ⇒ reachable by10:29; word10:31 ⇒ future trips/earlier burdens. At10:30 equality no assured prevention. Ask desk governing instruction & actual send, readback10:32 in replay; ask households about receipt/effect/fare
+ask desk to notify changes while warning useful; viable alternative needs venue+driver willing & household choice; assign cost follow-up regardless uptake; repayment holder unresolved ⇒ communicate and investigate
+motivation only: METR/Redwood July 2026 Hugging Face report on coordination and falsified records; Australian rapid review June incident/Aug detection/Sept notice to agency; notification timing & route judged inadequate. Case times/effects stipulated, field reports do not establish them
+@L773 steward holds authority + desk confirms effect→North held; South proceeds; plan accessible North route
+@L774 first authorised holder10:32→warn reachable households now, hand off outstanding notice
+@L775 planning ACK only→call authorised duty line by10:22 for effect by10:27; check readback/warn
+@L776 two copied dashboards, no direct venue return yet→check caretaker10:19; possible bounded precaution; inspect actual dispatch
+```
+
+Literals · `python3 dispatch.py` · `reversible_north_notice`
+
+<a id="b46"></a>
+
+### B46 · epistemic scope
+
+`L792–801 / book-8-sources-and-limits` · [M00](#m00) [FN06](#fn06) [G00](#g00) [S30](#s30) [S00](#s00) [S08](#s08) [R30](#r30)
+
+```text
+finite models,inputs,exact replays,expected outputs → conditional decision sensitivity; choice of valued future=participant. Evidence for actual advantage requires fair comparator + reading/application/challenge/maintenance burden
+one-time route failure ⇏ later status; valid receipt warrants named contract only. Authoritative field/clock/fixture/limits in S; rights,standing,valid consent,law,authority need own grounds; voluntary invitation/version-specific permission apply
+```
+
+## Finite models and replays
+
+<a id="m00"></a>
+
+### M00 · finite-model index
+
+`L802–819 / math-mathematical-companion` · [R31](#r31) [B00](#b00) [M01](#m01) [M04](#m04) [M05](#m05) [M06](#m06) [R17](#r17) [R27](#r27) [M08](#m08) [M09](#m09) [S00](#s00) [R32](#r32) [R33](#r33) [R34](#r34) [R35](#r35)
+
+```text
+choice/availability=M01–M04; change point=M05; deadlines=M06; capacity=M07; value of inquiry=B08/B36/B45; sustained dates=M08; private contribution=M09; timed check=M10
+construction: 17 Nov, released 0.5 + authorial brief + Build 8952a4f8 + Codex reproduction + CC challenge; ledger=source comparisons
+@L810 history/menu→possible next choices + witness rows (M01–M02)
+@L811 past usability disputed→conditional histories (M03–M04)
+@L812 priorities may change→two periods, uncertain boundary (M05)
+@L813 latest useful answer→deadline propagation (M06)
+@L814 observation→branch-specific actuation before lock (B36,B45)
+@L815 one date or continuing use→joint dated histories (B11,M08)
+@L816 participant-scoped private offer→change in public/private prospects under contributor terms (M09)
+```
+
+<a id="m01"></a>
+
+### M01 · revealed choice/DAG
+
+`L820–853 / math-possible-next-choices` · [R15](#r15) [B31](#b31)
+
+```text
+input H=ordered (actual usable menu M_t,observed winner c_t), F=next usable menu, one chooser, one fixed strict total ranking; honour disclosed limits/privacy; absence adds no edge, changed aim/actor requires new model
+G nodes=options, edges c_t→v for v∈M_t\{c_t}; cycle⇒contradiction with closed cycle witness. Acyclic ⇒ candidate x∈F iff no distinct y∈F reaches x, incl paths via unavailable options
+proof: explaining order=topological order; impose x first in F by x→(F\{x}); new cycle iff existing rival path to x. Topological sweep marks predecessors-in-F or descendants thereof; emit unmarked F in input order
+expected time O(L+V+|E|), space O(V+|E|), bounded identifiers/hashing. Empty H⇒all F; compatible H & empty F⇒∅. Test a>b>c through absent b excludes c; d remains possible. Output possibilities ≠ consent
+```
+
+Literals · `python3 choice_history.py --stdin`
+
+L824 · $H=((M_t,c_t))$ · $F$ · $M_t$ · $c_t$
+
+L828 ↓
+
+$$
+E=\bigcup_t\{(c_t,y):y\in M_t\setminus\{c_t\}\}.
+$$
+
+L834 ↓
+
+$$
+P(H,F)=\{x\in F:\nexists y\in F\setminus\{x\},\;y\leadsto_E x\}.
+$$
+
+L838 · $x$ · $F$ · $x$ · $F$ · $x$ · $F$
+
+L840 · $F$ · $F$ · $L$ · $V$ · $|E|$ · $O(L+V+|E|)$ · $O(V+|E|)$
+
+L844 ↓
+
+```json
+{"history":[{"usable":["a","b"],"chosen":"a"},{"usable":["b","c"],"chosen":"b"}],"usable_next":["a","c","d"]}
+```
+
+L848 ↓
+
+```json
+{"status":"compatible","possible_next_choices":["a","d"]}
+```
+
+<a id="m02"></a>
+
+### M02 · shortest witness
+
+`L854–869 / math-check-one-choice`
+
+```text
+a=puncture,b=truing,c=brakes,d=decline. explain:c→shortest rival path (BFS backwards), first supporting dated row per edge, indices zero-based. Correct withdrawn helper in row1 to [b] ⇒ choices stand, next={a,c,d}; alternative independent chains may survive, rerun
+possible witness=topological ancestors of x then x then other nodes (topological order within groups); inconsistent_history=cycle with source rows anywhere; absent/null explain ⇒ compact output; one witness same complexity. Silence ≠ decline; include decline only if usable
+```
+
+Literals · `"explain":"c"` · `["b"]` · `kind:"possible"` · `example_ranking` · `kind:"inconsistent_history"`
+
+L860 ↓
+
+```json
+{"kind":"excluded","option":"c","steps":[{"history_index":0,"chosen":"a","over":"b"},{"history_index":1,"chosen":"b","over":"c"}]}
+```
+
+<a id="m03"></a>
+
+### M03 · conditional rival
+
+`L870–884 / math-check-a-disputed-availability-entry` · [B43](#b43)
+
+```text
+check_availability{history_index:1,option:c}, optionally explain:c. if_usable⇒{a,d}; if_unusable removes exactly unchosen c from row1, retains b,other rows,F ⇒ {a,c,d}; two complete solves each may be cyclic; other chains may exclude c in both
+branch on data, not the person's will; contemporaneous qualified-helper check. Consented departure17:40 excludes session ending17:50; explicit decline with no usable competitor ⇒ row=[decline], zero comparison edge; left with check outstanding ⇒ unobserved choice
+@L878 second-row brake usable→next={a,d}
+@L879 second-row brake unusable→next={a,c,d}
+```
+
+Literals · `"check_availability":{"history_index":1,"option":"c"}` · `"explain":"c"`
+
+<a id="m04"></a>
+
+### M04 · incomplete menu/bounds
+
+`L885–914 / math-when-one-past-menu-is-incomplete` · [B17](#b17) [M01](#m01)
+
+```text
+one dated row, winner w, unknown rivals U, other rows complete, current F verified. G=confirmed graph; confirmed cycle⇒inconsistent. Anc_G(w)∩U=conflict_if_usable. D=U\Anc_G(w); G+=G∪{w→d:d∈D} acyclic (new simple cycle would leave w once, lead back by old path)
+adding edges monotonically removes winners. Endpoints compatible: P(G)=union across completions; P(G+)=intersection; multiple always-possible ≠ one necessary choice. explain query: trace backwards, a newly decisive rival needs path from another F via w→d then old path d→*query (incl zero); already excluded ⇒ no newly decisive edge
+printer example: borrowed chosen over makerspace; card chosen later; borrowed/makerspace/drawing rivals disputed; confirmed F={card,makerspace}; 8 completions; card possible in all; either printer confirmed separately excludes makerspace, drawing alone does not; unavailability of one leaves other open
+expected time O(L+|U|+V+|E|), space O(V+|E|+|U|). Several rows: card>[borrowed?] at one date plus borrowed>[makerspace?] at another; jointly exclude only if both, enumerate supported combined histories. Proof specific to single incomplete row/fixed aim
+```
+
+Literals · `check_availability.options` · `card > borrowed > makerspace`
+
+L895 ↓
+
+```json
+{"history":[{"chosen":"borrowed","usable":["borrowed","makerspace"]},{"chosen":"card","usable":["card","borrowed","makerspace","drawing"]}],"usable_next":["card","makerspace"],"check_availability":{"history_index":1,"options":["borrowed","makerspace","drawing"]},"explain":"makerspace"}
+```
+
+L899 ↓
+
+```json
+{"status":"compatible","possible_in_some_completions":["card","makerspace"],"possible_in_every_compatible_completion":["card"],"conflict_if_usable":[],"availability_check":{"option":"makerspace","history_index":1,"each_alone_rules_out":["borrowed","makerspace"]}}
+```
+
+L905 · $G$ · $w$ · $U$ · $F$ · $U$
+
+L907 · $w$ · $G$
+
+L908 · $D$ · $w\to d$ · $d\in D$ · $G^+$ · $w$ · $w$
+
+L909 · $G$ · $G^+$
+
+L911 · $F$ · $w$ · $O(L+|U|+V+|E|)$ · $O(V+|E|+|U|)$
+
+<a id="m05"></a>
+
+### M05 · uncertain change boundary
+
+`L915–940 / math-when-the-order-may-have-changed` · [B32](#b32)
+
+```text
+n chronological verified choices, boundary k∈[a,b], exactly k before possible change, two strict orders may coincide; next belongs to second. Feasible iff prefix & suffix DAG. Prefix cycle persists with growth, suffix cycle can disappear when shortened ⇒ compatible k form interval [s,p] or empty
+later k removes constraints on current order, P_s⊆…⊆P_p; intersection=P_s, union=P_p. Possible in all boundaries ≠ commitment/unique winner
+index each comparison's first/last occurrence (prefix/suffix); binary search monotone tests, solve endpoints; W=b−a+1; expected O(L+(V+E)log(W+1)), aux O(V+E). explain: original row indexes/order or pair of prefix/suffix cycles covering interval. More changes/errors/other rules viable; disputed menus+split ⇒ separate scenarios
+```
+
+Literals · `python3 choice_history.py --stdin`
+
+L919 · $n$ · $a\leq k\leq b$ · $k$
+
+L923 ↓
+
+```json
+{"history":[{"chosen":"repair","usable":["repair","teach"]},{"chosen":"teach","usable":["teach","guide"]}],"usable_next":["teach","guide","decline"],"change_window":{"earliest":1,"latest":2}}
+```
+
+L927 ↓
+
+```json
+{"status":"compatible","compatible_boundaries":{"earliest":1,"latest":2},"possible_at_some_boundary":["teach","guide","decline"],"possible_at_every_boundary":["teach","decline"]}
+```
+
+L931 · $[s,p]$ · $P_k$ · $k$
+
+L933 ↓
+
+$$
+P_s=\bigcap_{k=s}^{p}P_k,\qquad P_p=\bigcup_{k=s}^{p}P_k .
+$$
+
+L937 · $P_s$
+
+L939 · $L$ · $V$ · $E$ · $W=b-a+1$ · $O(L+(V+E)\log(W+1))$ · $O(V+E)$
+
+<a id="m06"></a>
+
+### M06 · strict/inclusive deadline DAG
+
+`L941–965 / math-how-late-can-the-answer-arrive` · [R07](#r07) [R36](#r36) [S17](#s17)
+
+```text
+all required links u→v with lag d≥0; one declared clock; B(u)=tightest{D(u),B(v)−d}; tie instant strict < inclusive ≤. Reverse topo ⇒ min over deadline-minus-path-lags; no reachable deadline ⇒ null. Witness limiting path + deadline; O(V+E+D) time/space. Alternatives separate, shared people/tools require explicit allocation
+answer(coordinator)→desk+4→booking+2→kit+10; bounds=(<17:14,<17:18,<17:20,≤17:30). answer17:14 ⇒ booking17:20 fails even if kit17:30; limiting links[0,1],deadline0. desk17:14 ⇒ 17:16→17:26; last whole-minute desk receipt17:17, equality17:18 fails. No assumption on A's deliberation; choice,authority,clock,withdrawal,lags require own evidence
+CLI simulator.py --deadlines guide-booking.json | --deadlines - ; alter check.event/time to compare receiver-specific deadlines
+@L955 coordinator receives answer→t<17:14
+@L956 duty desk receives answer→t<17:18
+@L957 desk completes booking→t<17:20
+@L958 keeper has kit ready→t≤17:30
+```
+
+Literals · `python3 simulator.py --deadlines guide-booking.json` · `python3 simulator.py --deadlines -`
+
+L949 ↓
+
+```json
+{"clock":"minutes after 17:00","events":["answer","desk","booking","kit"],"links":[["answer","desk",4],["desk","booking",2],["booking","kit",10]],"deadlines":[["booking",20,"before"],["kit",30,"by"]],"check":{"event":"answer","at":14}}
+```
+
+L962 · $u\to v$ · $d$ · $t_v\geq t_u+d$ · $D(u)$ · $D(u)$ · $B(v)-d$ · $O(V+E+D)$ · $D$
+
+<a id="m07"></a>
+
+### M07 · shared capacity/minimum pending
+
+`L966–993 / math-can-the-desk-honour-every-held-place` · [R37](#r37) [B37](#b37) [R38](#r38)
+
+```text
+bipartite recipients→staffed,authorised,timed unit slots; each has confirmed/pending usable channels; agreement & actual booking separate. A/B phone-only, C written; 1 phone+2 written cannot jointly satisfy A/B although each alone can book
+alternating augmenting search: person→allowed slot→assigned holder → … →free slot then flip; if exhausted, reached people N, entire neighbour set Γ(N), |Γ(N)|<|N| certifies shortfall
+confirmed full ⇒ confirmed; else try confirmed∪pending. Full impossible ⇒ scoped shortfall; full possible ⇒ unconfirmed + min pending allocation/routes_to_confirm. Costs confirmed0,pending1, reverse displaced cost credit; min-cost augment each person. Worst time O(P²(P+S+E)+S), space O(P+S+E) bounded IDs
+convert written-1→phone-2, C→written-2, A/B→phone-1; pending B→phone-2 ⇒ candidate (A:p1,B:p2,C:w2); verify B then confirmed. A pending1/2, B confirmed1/pending2 ⇒ ask A→2 (one check) vs A→1 (two). Equal minima possible; shared check/cost/deadline differences ⇒ actual inquiry comparison
+promised slot singleton until agreed+confirmed reassignment; restrict outstanding problem by removing holder AND committed slot; spent → remove. Reasons may remain private
+```
+
+Literals · `python3 booking_capacity.py` · `"unconfirmed":["phone-2"]`
+
+L974 ↓
+
+```json
+{"slots":["phone-1","written-1","written-2"],"offers":[{"person":"A","confirmed":["phone-1"]},{"person":"B","confirmed":["phone-1"]},{"person":"C","confirmed":["written-1","written-2"]}]}
+```
+
+L978 ↓
+
+```json
+{"status":"insufficient","shortfall":{"people":["A","B"],"slots":["phone-1"]}}
+```
+
+L992 · $P$ · $S$ · $E$ · $O(P^2(P+S+E)+S)$ · $O(P+S+E)$
+
+<a id="m08"></a>
+
+### M08 · sustained opportunity
+
+`L994–1024 / math-one-session-or-both` · [B11](#b11) [FN02](#fn02) [R39](#r39)
+
+```text
+U_i=C has usable quiet session date i. any=U1∪U2, both=U1∩U2; same dated histories & information, goal owned by C, second venue one shared decision. Exact Python and two results below. No assertion of continuous access between dates
+```
+
+L998 · $U_i$ · $i$ · $U_1\cup U_2$ · $U_1\cap U_2$
+
+L1000 ↓
+
+```python
+from fractions import Fraction
+
+# Each history records usable access on the first and second Saturday.
+plans = {
+    "first venue": [((True, False), Fraction(1))],
+    "other venue": [((True, True), Fraction(1, 2)),
+                    ((False, False), Fraction(1, 2))],
+}
+
+for venue, histories in plans.items():
+    once = sum(weight for access, weight in histories if any(access))
+    both = sum(weight for access, weight in histories if all(access))
+    print(venue, once, both)
+```
+
+L1018 ↓
+
+```text
+first venue 1 0
+other venue 1/2 1/2
+```
+
+<a id="m09"></a>
+
+### M09 · Mina/Call
+
+`L1025–1041 / math-minas-copy-of-call`
+
+```text
+choose before shared calibration light; P(blue)=p, P(amber)=1−p; editor needs ≥1 original for public preview; Mina wants {Call,Answer} private; originals shareable both rooms
+setting | originals blue/amber | P(public),P(private before/after copy): S=(Call/Answer,1,0,1−p); booked L=(both/neither,p,p,p)
+Mina offers time-matched Call to apprentice Eli, accepted, private room tonight only; never public. S amber joins copy with Answer. Switch terms: 1>p ∧ 1−p≥p ⇔ 0≤p≤1/2. p=1/2 ⇒ preview 1/2→1, pair stays1/2, successful colour changes; p=3/5 ⇒ pair falls3/5→2/5
+14:55 even odds; switch takes4min, effect<15:00; check run log, relay actual tracks to Eli, completed mix separately observed
+@L1033 S→(blue original=Call,amber original=Answer,Ppublic=1,Pprivate_before=0,Pprivate_after=1−p)
+@L1034 L→(blue originals=both,amber=neither,Ppublic=p,Pprivate_before=p,Pprivate_after=p)
+```
+
+L1029 · $p$ · $1-p$
+
+L1033 · $1$ · $0$ · $1-p$
+
+L1034 · $p$ · $p$ · $p$
+
+L1038 · $1>p$ · $1-p\geq p$ · $0\leq p\leq 1/2$
+
+<a id="m10"></a>
+
+### M10 · game/enquiry with expiring fallback
+
+`L1042–1061 / math-when-is-it-worth-checking-the-game`
+
+```text
+stip: exactly one obstacle T(textures) or R(setup); correct edit ⇒ next willing uncoached finish; one authorised edit, agreed fresh trial; ambiguous note consistent with both; reliable clear return in time. p=P(T), q_T,q_R=P(clear & timely|cause)
+now textures=p; check then clear-only success=p q_T+(1−p)q_R; held fallback textures adds p(1−q_T). p=q_T=q_R=1/2 ⇒ (now,held,lost)=(1/2,3/4,1/2); p=1/2,q_T=q_R=1/4 ⇒ (1/2,5/8,1/4)
+reason to ask depends on discrimination & remaining slot, bearer,time,actionable outcome. Keeper leaves ⇒ fresh willing keeper. Actual probabilities need evidence. Single copy/trial ≠ transfer; Rae decides
+@L1052 edit textures now→1/2
+@L1053 check, held fallback→3/4
+@L1054 check, no fallback→1/2
+```
+
+L1052 · $1/2$
+
+L1053 · $1/2 + (1/2)(1/2) = 3/4$
+
+L1054 · $1/2$
+
+L1056 · $1/2$ · $5/8$ · $1/4$
+
+L1058 · $p$ · $q_T,q_R$ · $p q_T+(1-p)q_R$ · $p(1-q_T)$ · $p$
+
+<a id="m11"></a>
+
+### M11 · replay surfaces
+
+`L1062–1089 / math-files-and-execution` · [R31](#r31) [B00](#b00) [G00](#g00) [R35](#r35) [R40](#r40) [R12](#r12) [R41](#r41) [R42](#r42) [R43](#r43) [R07](#r07)
+
+```text
+edition MD, PDF (embedded ZIP), offline examples ZIP; run 11 commands below with Python≥3.10 from one extracted directory. review ledger checker verifies IDs/destinations, older reviews/navigator have dated scope
+navigator.html: own/game case→record sourced outcome,holder,terms→keep turn→new turn; changed attempt preserves old observation; download current, or agreed history. return_trial.py --clear-texture 1/4 --clear-rules 1/4
+navigator-0.6.1-exp.5.html: two static departure histories, private reason omitted from booking extract. foundations/countermodels.py emits replay for foundations/expected.json (two-period support included)
+simulator.py --input scenario.example.json ⇒ early7/8 vs post-fallback3/4; no args ⇒ separate joint law79/100 vs18/25; JSON decimal digits exact or fraction strings; equality observation available before choice. Delivery: ACK≠effect; backup cancelled beforehand, inclusive due vs strict loss boundary
+```
+
+Literals · `python3 return_trial.py --clear-texture 1/4 --clear-rules 1/4`
+
+L1070 ↓
+
+```sh
+python3 correction_replay.py
+python3 -m unittest discover -s . -p 'test_*.py' -v
+python3 simulator.py
+python3 simulator.py --input scenario.example.json
+python3 simulator.py --deadlines guide-booking.json
+python3 simulator.py --inquiry
+python3 dispatch.py
+python3 choice_history.py
+python3 navigator_reasons.py
+python3 return_trial.py
+python3 foundations/countermodels.py --output hope-replay.json
+```
+
+<a id="m12"></a>
+
+### M12 · computation limits
+
+`L1090–1101 / math-scope-of-the-calculations` · [G00](#g00) [FN00](#fn00) [R40](#r40)
+
+```text
+policy requires capacity (free1,backup needs2 ⇒ only direct, success0 means seek other route); conflicting supplied capacities ⇒ return conflict for correction
+delivery at strict loss boundary cannot prevent even if due=?; possible alternative backup ⇒ combined status open/unknown pending evidence; evaluate each route separately
+scope=declared people/slots/edges/clock/prerequisites/joint two-date histories; ranked inquiry ≠ participant's choice. Human field advantage over ordinary prose; general implementation=UNVALIDATED
+```
+
+## Mathematical foundations
+
+<a id="fn00"></a>
+
+### FN00 · foundations/status
+
+`L1102–1109 / found-mathematical-foundations`
+
+```text
+dated=2026-11-16 research candidate → 0.6; 1.0=destination. Integrates existing mathematics for change,harm,formation,worthwhile futures,correction,answerability; no theorem of ethics/felt hope/artificial experience
+```
+
+<a id="fn01"></a>
+
+### FN01 · local account
+
+`L1110–1131 / found-1-start-with-distinctions-not-a-single-score`
+
+```text
+L_t=(E,V,C,F,N,P)_t. E=evidence/sources/time/disagreement/revisions; V=affected subjects/attributed aims/burdens/representation/usable objection; C=self-undertaking/promise/offer/external obligation with grounds; F=implementability/information/carriers/resources/support; N=norms/permissions/disputes; P=conditional prospects/complete-plan contrasts
+honesty→admissible claims; regard→subjects/possibilities/burdens/contest; responsibility→undertakings,capacity,consequence,response; hope→value & means discover/create/sustain/restore; these roles have no common ethical scalar
+benefit ⇏ consent; cooperation ⇏ duty; promise ⇏ delivery; unknown ⇏ impossible; complexity ⇏ standing. These guards are externally supplied to the optimisation
+```
+
+L1116 ↓
+
+$$
+\mathcal L_t=(E_t,V_t,C_t,F_t,N_t,P_t).
+$$
+
+L1121 · $E_t$
+
+L1122 · $V_t$
+
+L1123 · $C_t$
+
+L1124 · $F_t$
+
+L1125 · $N_t$
+
+L1126 · $P_t$
+
+<a id="fn02"></a>
+
+### FN02 · model/plan
+
+`L1132–1163 / found-2-a-common-mathematical-setting`
+
+```text
+finite t=0…T, history h_t, bounded participants I, m∈M(E_t) supplies transition+observation laws; policy adapted to actor's available information, not evaluator's hidden model. G_i=attributed trajectory goal, S_i=protective trajectory event, B_i=typed burden vector (local namespace); instantaneous≠sustained
+π complete feasible plan, ρ credible predeclared alternative; report (J,Q,B) absolute for both + differences, distribution/bounds of burdens (tail risk); convert unlike units only with explicit justified measure. Changed goal ⇒ retain authorship, losses, original target
+within each m compute paired D, then extrema across m, fixed information-responsive policy; extrema=sensitivity, not statistical confidence intervals
+CC countermodel: 0.1 aspiration/otherwise secure → 0.3 aspiration/otherwise ruin ⇒ ΔJ=+0.2, Δprotection=−0.7; legitimacy unresolved, figures stipulated
+```
+
+L1136 · $t=0,\dots,T$ · $h_t$ · $I$ · $m\in\mathcal M(E_t)$
+
+L1138 · $G_i$ · $S_i$ · $B_i$
+
+L1140 · $\pi$ · $\rho$
+
+L1142 ↓
+
+$$
+J_{i,m}(\pi)=\Pr_m^\pi(G_i\mid E_t),\qquad
+Q_{i,m}(\pi)=\Pr_m^\pi(S_i\mid E_t),
+$$
+
+L1147 ↓
+
+$$
+D_{i,m}(\pi:\rho)=J_{i,m}(\pi)-J_{i,m}(\rho).
+$$
+
+L1151 · $J,Q,B$
+
+L1155 ↓
+
+$$
+[\inf_m D_{i,m},\sup_m D_{i,m}],
+\quad [\inf_m J_{i,m}(\pi),\sup_m J_{i,m}(\pi)]
+$$
+
+L1162 · $J$
+
+<a id="fn03"></a>
+
+### FN03 · regard
+
+`L1164–1180 / found-3-where-regard-enters`
+
+```text
+goal+boundary sources, helpers & recipients, representation gaps, contrary views, usable challenge to model/action, privacy/refusal/withdrawal, existing duties
+standing,goals,burden attribution contestable; positive weight w_i>0 can permit extreme sacrifice; deleting actor/substituting aim changes comparison; source-preserving audit bounded. Constraint may reduce one's menu while cooperation expands joint capability; option count ≠ value
+```
+
+L1168 · $w_i>0$
+
+<a id="fn04"></a>
+
+### FN04 · responsibility
+
+`L1181–1209 / found-4-responsibility-connects-commitment-capacity-and-response`
+
+```text
+undertaking c fields below. source,validity,capacity,performance independent; self-undertaking may induce no reliance; externally grounded duty may precede promise; loss of capacity ⇏ loss of duty/blame
+x_kt=task allocation, b_rt=resource r capacity at t, a_rk=task k demand; joint requirement per(r,t); separately feasible tasks may conflict; future support unresolved or stochastic with declared law; retain helper's needs/other commitments
+A=F∩N (feasible & normatively admissible); actual vs model-relative vs demonstrated sets; empty demonstrated subset ⇏ empty actual set. Joint fulfilment unavailable ⇒ notify/seek support/authorised revision/substitute/repair separately warranted, preserve original obligation
+```
+
+L1187 ↓
+
+$$
+c=(kind,bearer,beneficiary,content,trigger,due,grounds,scope,
+acceptance,support,review,succession).
+$$
+
+L1194 · $r$ · $t$ · $x_{kt}$ · $b_{rt}$ · $a_{rk}$
+
+L1196 ↓
+
+$$
+\sum_k a_{rk}x_{kt}\le b_{rt}.
+$$
+
+L1204 ↓
+
+$$
+\mathcal A=\mathcal F\cap\mathcal N,
+$$
+
+<a id="fn05"></a>
+
+### FN05 · promises/causal interaction
+
+`L1210–1236 / found-5-a-promise-can-change-another-persons-options-before-delivery`
+
+```text
+Z announcement may change recipient policy η_z; S delivered support may change capability; J(z,s)=success under named joint interventions, explicit causal model
+change announcement at s=0, then support at z=1 ⇒ Δ_z+Δ_s=J(1,1)−J(0,0); Δ_zs tests effect modification, adding it again double counts; observational conditionals do not identify do effects
+assurance→cancel backup before delivery; correction after backup cutoff can fix record while loss remains
+```
+
+L1214 · $z$ · $\eta_z$ · $s$
+
+L1216 ↓
+
+$$
+J(z,s)=\mathbb E[\mathbf1_G\mid do(Z=z),do(S=s)].
+$$
+
+L1222 ↓
+
+$$
+\Delta_z=J(1,0)-J(0,0),\quad
+\Delta_s=J(1,1)-J(1,0),
+$$
+
+L1227 · $J(1,1)-J(0,0)$
+
+L1229 ↓
+
+$$
+\Delta_{zs}=J(1,1)-J(1,0)-J(0,1)+J(0,0).
+$$
+
+<a id="fn06"></a>
+
+### FN06 · hope/support
+
+`L1237–1260 / found-6-hope-includes-creating-maintaining-and-recovering-support`
+
+```text
+joint package example: J(z1,z2)=1/2+(1/2)z1z2; one contribution alone zero marginal at origin, both create reliable route. Compare complete supported plans; V already optimises over learning/asking/building so Q−V≤0 cannot measure that intervention's gain
+rest/wait/companionship/maintenance need no rising success score or self-sufficiency; conceivable route warrants no probability; incomplete search ⇏ hopelessness
+fixed m,target,complete adaptive policy ⇒ conditional forecast terminal indicator is a martingale (tower property); declining selected unresolved cohort can arise by removing successes; statistical conclusion requires cohort,observation/selection mechanism,test; Δforecast ≠ paired support effect
+```
+
+L1243 ↓
+
+$$
+J(z_1,z_2)=\tfrac12+\tfrac12 z_1z_2.
+$$
+
+L1251 ↓
+
+$$
+V(h)=\max_a Q(h,a)\Rightarrow Q(h,a)-V(h)\le0.
+$$
+
+<a id="fn07"></a>
+
+### FN07 · recursion/refinement
+
+`L1261–1278 / found-7-recursive-refinement-make-compression-answerable`
+
+```text
+α maps detailed states to summary; γ is compatible fibre; to certify S need γ(summary)⊆S; existential witness insufficient. Total2 permits (1,1) and (2,0); one unit/person floor holds only at (1,1)
+abstract move requires actor-information-feasible implementation and coverage of all relevant concrete successors; child guarantees compose only if shared resource,clock,consent,authority assumptions jointly compatible
+bounded repeated inquiry, no exact self-similarity claim. Positive costs alone do not terminate: 1/2+1/4+…≤1. finite depth/steps,positive lower bound on step cost or well-founded decrease; early stop ⇒ propagate unresolved limits
+```
+
+L1265 · $\alpha:X\to\bar X$ · $\gamma(\bar x)=\{x:\alpha(x)=\bar x\}$ · $S$
+
+L1267 ↓
+
+$$
+\gamma(\bar x)\subseteq S.
+$$
+
+L1271 · $(1,1)$ · $(2,0)$
+
+L1277 · $1/2+1/4+\dots$
+
+<a id="fn08"></a>
+
+### FN08 · representation contract
+
+`L1279–1288 / found-8-one-edition-complete-and-spine-reading-profiles`
+
+```text
+one versioned authority; complete profile + source-pinned selective views + expansion anchors; name use class & material distinctions; missing dependency ⇒ UNKNOWN/expand. Forbidden upgrades: stronger evidence, proposal→consent, pooled outcomes, lost clock, toy→field
+test design = seeded losses AND constructive positive cases; compare full vs spine vs ordinary prose; measure retained distinctions,actual decisions,reading burden,false confidence. Cold uptake requires using correction in downstream choice; retrieval alone insufficient. A finite selective representation has no all-future-use losslessness guarantee
+```
+
+## Source guide
+
+<a id="g00"></a>
+
+### G00 · donor boundary
+
+`L1289–1294 / guide-reading-the-earlier-trace-editions`
+
+```text
+integrated S00–S37 = 0.5 fields, clocks, cases, findings. 0.3 technical & 0.4 compact = distinct externally versioned sources; expansion by designated contract
+```
+
+<a id="g01"></a>
+
+### G01 · source→use
+
+`L1295–1311 / guide-where-the-earlier-maths-and-structure-live` · [B03](#b03) [B05](#b05) [S12](#s12) [B01](#b01) [S13](#s13) [B13](#b13) [B19](#b19) [S14](#s14) [B38](#b38) [S25](#s25) [R44](#r44) [R45](#r45) [B15](#b15) [M06](#m06) [R46](#r46) [R47](#r47) [B18](#b18) [S20](#s20) [S29](#s29) [B42](#b42) [FN06](#fn06) [R48](#r48) [S30](#s30) [S31](#s31) [S37](#s37) [R49](#r49) [R50](#r50) [R51](#r51)
+
+```text
+baseline/participant/horizon/aperture→B01,B05,B06,S12; voluntary route closure/privacy→B01,S13; duty/permission→B13,S14,S29 (source,beneficiary,scope,competent holder)
+specific claim/clock→B38,S25–S28; safe copy/retaliation and control of unknown→0.3 §§9.3,4.3; prevention→B15,M06,S17,0.4 §9.1,0.3 §8 (precedence,queue,brake,restoration)
+learning/formation→B18,S20–S24 vs distinct Case A S29; supported hope→B42,FN06,0.4 §12.2; received status & candidate revision→S30/S31. Full graph/glyphs,packet & transformations→0.3; keep local schemas and declared solver contracts
+@L1301 difference→baseline,subject,horizon,aperture; B01,B05–B06,S12
+@L1302 chosen closure/usable alternatives→privacy/publicity; B01,S13
+@L1303 aims/grants/obligations→holder,source,beneficiary,scope; B13,S14,S29
+@L1304 binding→claim,scope,application,clock,basis,units,validity,status,contrary; B38,S26–S27
+@L1305 contest/withhold/correct→custody,permission,safety,control of missing evidence; B38,0.3[9.3,4.3]
+@L1306 correction before hardening→actor,effect,clock,feasible path,alternative; M06,S17,0.4[9.1],0.3[8]
+@L1307 learning/formation→A/B-specific gains + upkeep; B18,S21–S24; independent fixture S29
+@L1308 hope→dated support contrast vs forecast trend; B42,FN06,0.4[12.2]
+@L1309 receipt/memory→point failure vs contract; retained vs applied contrary; S30–S31
+@L1310 field/operator/fixture→S14,S37,0.3 graph/packet/worked transformations; local schema per solver
+```
+
+<a id="g02"></a>
+
+### G02 · inheritance groups
+
+`L1312–1324 / guide-the-compatibility-floor` · [B28](#b28) [S16](#s16) [R52](#r52) [R53](#r53) [R46](#r46) [R54](#r54) [R55](#r55)
+
+```text
+F01–F04 selection/omissions→dependency currentness→warrant at use→witness independence/access (0.4 §5.1); check executed may miss fault
+F05–F08 group/individual correspondence,authority/usable exit,clock feasibility/residual bearer; F09–F12 baseline/horizon/measure/subjects,mechanism evidence,own aperture,voluntary reader (0.4 §§12–16); F13–F15 independent empirical mechanism link,domain handoff before clock,predeclared comparator/burden/outcome (0.4 §§17–20)
+@L1320 F01–F04→selection,currentness,claim warrant,witness/custody; check can miss despite execution
+@L1321 F05–F08→scale,holder/refusal,clock/capacity,typed remaining burden
+@L1322 F09–F12→correspondence,value,recurrence,evidential absence,self-application,voluntary receiver
+@L1323 F13–F15→independent internal-mechanism evidence,domain handoff,predeclared comparator & cost
+```
+
+<a id="g03"></a>
+
+### G03 · technical expansion/ledger
+
+`L1325–1332 / guide-technical-expansion` · [R56](#r56) [R52](#r52) [S00](#s00) [R57](#r57) [R58](#r58) [R59](#r59) [R60](#r60) [R61](#r61) [R35](#r35) [R40](#r40)
+
+```text
+detailed profiles carry fields+guards+worked limits: trajectory correspondence,recursive child limits,unresolved commitment receipt,enforcement/precommit brake/postcommit rollback; named holder needs means+authority
+historical 0.6 ledger=206 spans: 62 compressed,144 referred; original works retain version identity, assumptions, previously detected gaps; source mapping not efficacy or executable equivalence
+```
+
+## Embedded TRACE 0.5.0 specification
+
+<a id="s00"></a>
+
+### S00 · historical reference
+
+`L1333–1348 / spec-trace-v05--research-specification` · [R62](#r62) [R63](#r63) [R52](#r52) [R56](#r56) [R30](#r30)
+
+```text
+scope=TRACE v0.5.0 | date=27 Oct 2026 | human originator=Mark | status=RELEASED RESEARCH SPECIFICATION | efficacy=UNVALIDATED
+0.6.6 reproduces 0.5 with web-compatible equation delimiters, two longest JSON use application/json fences; payloads preserved; exact historical MD in original release/PDF attachment. 0.4 compact/0.3 full retain separate contracts
+contents=entrance+definitions+continuous story+proposed profiles+3 synthetic cases+limits+glossary+crosswalk. No supplied integrated runtime; reading/criticism voluntary; no implicit general reuse/training grant
+```
+
+<a id="s01"></a>
+
+### S01 · reference index
+
+`L1349–1365 / spec-contents` · [S02](#s02) [S09](#s09) [S20](#s20) [S25](#s25) [S29](#s29) [S30](#s30) [S31](#s31) [S32](#s32) [S34](#s34) [S37](#s37)
+
+```text
+entrance S03–S08; scope/notation S11–S19; encounter S20–S24; optional bindings S25–S28; A/B/C S29–S31; evidence+invitation S32/S33; sources+crosswalk S34–S36; notation S37
+use simplest adequate domain/prose representation; stop at bounded decision; reopen on material Δevidence/scope/dependency/use
+```
+
+<a id="s02"></a>
+
+### S02 · entrance namespace
+
+`L1366–1369 / spec-part-i--entrance`
+
+```text
+v0.5 Part I = S03–S08
+```
+
+<a id="s03"></a>
+
+### S03 · middle-out cycle
+
+`L1370–1393 / spec-e1-what-is-proposed`
+
+```text
+bounded difference(subject,baseline,horizon,aperture)→possible futures/constraints/harm/hardening/correction→witness & refusal→warranted next act with other participants' aims intact
+research target=portable context integration, burden & false authority measured; universal ranking, novelty,compliance,expert superiority unestablished. Model of cycle ⇏ performed cycle; map change ⇏ selection change ⇏ action; valid record ⇏ world transition; one satisfaction ≠ all; unknown ⇏ stop/act
+```
+
+L1380 ↓
+
+```
+WORLD w_t
+  -> bounded target-set / observer aperture Π_j -> signal x_j(t)
+  -> evidenced, attributed map M_j(t), history H_j(t), working account B_j(t)
+  -> questions, constraints, actor-scoped alternatives and value ports
+  -> selection / contribution by actual actor or external policy
+  -> action, delay or null input; world transition if one really occurs
+  -> participant-specific outcome aperture and independent/related witnesses
+  -> supported/disputed/unknown revisions, residue, and future routes
+  -> next decision, with prior aims and material limits still reachable
+```
+
+<a id="s04"></a>
+
+### S04 · distinctions/ports
+
+`L1394–1422 / spec-e2-structural-distinctions-worth-carrying`
+
+```text
+exact distinction list below; Val and Ev independent, labels authenticate nothing
+material support=(source,subject,scope,time,custody/access,provenance,contrary,freshness,applicability); parser metadata ⇏ world evidence; shared control ⇏ witness independence; useful copy may be unsafe to disclose
+window strong only per S17; point estimate ⇏ scheduling proof; missing basis/necessary route ⇒ WINDOW_STATUS_UNKNOWN; stay/delay not automatic. burden=(bearer,type,time); aggregate recovery ⇏ individual repair; material child relationship/entity limits and grounds propagate upward
+external contested ports={standing,moral priority,valid consent,law,legitimate enforcement,outcome worth}; carry unresolved question,holder,evidence; representation cannot appoint person,court,regulator,clock source,actuator
+```
+
+Literals · `?` · `~`
+
+L1400 ↓
+
+```
+WORLD != MAP != RECORD
+REPORTED != VERIFIED != EXECUTED != EFFECTIVE
+UNKNOWN != ABSENT != FALSE != OMITTED_FROM_RECORD
+NOTICED_ROUTE != FORMED_CAPABILITY != USABLE_CAPABILITY
+POSSIBLE != PERMITTED != CHOSEN != EXECUTED
+OFFER != APPLICABLE_AGREEMENT != MATERIALLY_USABLE_EXIT
+REFUSAL != MALFUNCTION
+CAPABILITY != LEGITIMATE_AUTHORITY
+RECORD_CORRECTED != HARM_REPAIRED
+SAME_PATH_LABEL != SAME_REACHABLE_CONTINUATION
+AIM_REVISED != EARLIER_AIM_MET
+RETURNED != COMPLETED
+```
+
+<a id="s05"></a>
+
+### S05 · encounter overview
+
+`L1423–1436 / spec-e3-a-continuous-invented-encounter-not-historical-evidence`
+
+```text
+A sketch/no printer, tactile guide for work; historic unavailability. B supervised practice/private files, reported access. A may share, B may refuse service/offer joint trial/independently use neutral object; neutral route belongs to B
+card/string corridor teaches junctions more informative than decoration; B asks upkeep on building change; s1 grant stipulated separately from capability. W reports production; A reports plastic junction success/warped stairs failure; B reports practice,calibration idea,time, deletion of A file only; no proof of deletion everywhere/ground accessibility
+dated reopening ≠ older exclusion false when written; new aim plastic junctions + untested card stairs + spoken description if colleague agrees; earlier commitment, B refusal/cost, source ceilings, unowned upkeep survive
+derived view=(before_scene,actor aims/boundaries,questions,alternatives,selector,chosen contribution,attempt,actor-specific consequence apertures,AimRevision with attribution/effective date,return+limits+answerers); candidate interface
+```
+
+Literals · `chosen_contribution` · `consequence_apertures`
+
+<a id="s06"></a>
+
+### S06 · optional identity/time
+
+`L1437–1448 / spec-e4-optional-source-to-use-bindings`
+
+```text
+failure modes=[bare predicate binds wrong scoped claim, numeric indices compare across unrelated bases]. Donor contracts need not have been violated. Narrow private experiments; public interface S25–S28
+strong binding=(claim_id,predicate,expected source/holder,scope,session/application,temporal basis); same token s1 ⇏ s2. Clock proof needs admitted origin/unit/applicable bounded conversion/evidence; alignment.value=? ⇒ no order; even named map needs physical/source support. Applicable unlinked contrary survives
+option ≠ source/witness authenticity,actual grant,inner state,complete alternative search,token advantage/field detection. Contract positive allowed within scope
+```
+
+<a id="s07"></a>
+
+### S07 · older technical interfaces
+
+`L1449–1454 / spec-e5-technical-donor-meanings-intentionally-not-reproduced-here`
+
+```text
+0.3 donor only: reified relations/typed graph, causal→selective→reflective layers, controlled UNKNOWN/beneficiaries of delay, safe custody/retaliation, recursive relationship zoom & limits, multidimensional hardening/backlog, consequential carriers/enforcement, independent precommit brake vs postcommit rollback, unresolved commitment receipts, comparison algebra, artificial-entity capability profiles. Escalate by reference at need; 0.5 fragment supplies no implementation claim
+```
+
+Literals · `TRACE.md`
+
+<a id="s08"></a>
+
+### S08 · reader invitation
+
+`L1455–1467 / spec-e6-invitation--recover-construct-criticise-or-decline`
+
+```text
+receiver free {recover,construct,criticise,adapt,ask unanticipated question,decline}; any medium. No private reasoning. Identity/provider/independence unknown where unsupported; test claims only if run
+recover WORLD→APERTURE→MAP→SELECTION→CONSEQUENCE→RETURN; construct new scoped route for A or B; vary affected actor,safety,source,clock,scope,maintenance,target set; compare notebook/SRE decision record/planning model/PROV graph for intended use. Seek concrete improvement or falsifier; falsify overclaims, preserve purpose
+```
+
+<a id="s09"></a>
+
+### S09 · reference conventions
+
+`L1468–1475 / spec-part-ii--specification-and-worked-examples`
+
+```text
+definition/guard=proposed local semantics; schematic equation=signature; synthetic event=authored fixture; optional profile only on explicit request; JSON/pseudostructure=review representation
+invitation permits voluntary critique/adaptation in response; no general redistribution/training/deployment permission, required affirmation, hidden state, persistence or prescribed identity
+```
+
+<a id="s10"></a>
+
+### S10 · first read
+
+`L1476–1491 / spec-entry-use-the-structure-then-inspect-its-limits`
+
+```text
+bounded situation→independent aims→actually available alternatives→source→contribution→consequences→↩(learning,aim revision,new capability,owed/open)
+navigation S12–S19→S20–S24→S25–S28→S29–S31→S32–S36; receiver may start with story, substitute representation, challenge premise or decline
+```
+
+<a id="s11"></a>
+
+### S11 · scope/status
+
+`L1492–1505 / spec-0-identity-scope-and-epistemic-status` · [R13](#r13) [R64](#r64) [R65](#r65)
+
+```text
+0.5 supersedes 0.4 reading entrance; 0.4 & 0.3 contracts retained. ME1.0.0 human explanation, TRACE AI-first. Authored programme/conditions ≠ provider integration,operational authority,field advantage
+0.3-specific training permission not silently extended to 0.4/0.5; lawful existing uses/external service terms independent. Invited discussion ≠ general redistribution or derivative deployment
+Case A typed artefact vs §2A synthetic story: different permission, participant reports, goal, clock. Proposed formation/evidence/compression profiles, no integrated executable operators. Isolated carrier/navigation/formation/memory/working-belief experiments separate. Codecs,namespaces,registries,English→graph,cold comprehension open; glyphs scoped per version
+```
+
+<a id="s12"></a>
+
+### S12 · selection signature
+
+`L1506–1543 / spec-1-orientation-difference-before-verdict`
+
+```text
+shared world=w_t; per-participant Π_j(signal targets/exclusions/custody/clock), M_j represented routes, H_j retained history, B_j working account attributed from aperture; actors may disagree on map/aim/time/source
+U consumes warranted evidence under contract; stored contrary ⇏ revised belief ⇏ amended policy ⇏ better consequence. Q proposes question/action from possibilities+limits, separate authority for probe. σ selector/distributed contribution conditional, null input possible, some processes no selector; Φ also depends on other influences ε; later witness distinct; inquiry may causally affect observed world. Schematic, not internal mechanism evidence
+```
+
+L1512 ↓
+
+```text
+WORLD w_t
+   └─aperture Π_j(targets, exclusions, custody, clock)─> signal x_j(t)
+       └─evidence/provenance─> represented map M_j(t)
+           ├─alternatives / constraints / unknown routes
+           ├─history H_j(t) and working beliefs B_j(t)
+           └─selector or selection contribution σ_j, if established
+               └─ action / delay / null input a_j(t)
+                   └─ WORLD transition Φ(w_t, a_1, ..., a_n, ε_t)
+                       └─ outcome aperture / witness / revision
+```
+
+L1528 ↓
+
+$$
+  x_j(t)=\Pi_j(w_t), \quad
+  B_j(t)=U_j(B_j(t^-), H_j(t), x_j(t)), \quad
+  q_j(t)=Q_j(B_j(t),\mathcal{A}_j(t),\mathcal{L}_j),
+$$
+
+L1534 ↓
+
+$$
+  a_j(t)=\sigma_j(q_j(t),\text{external policy/authority}),\quad
+  w_{t+1}=\Phi(w_t,a_1(t),\ldots,\epsilon_t).
+$$
+
+<a id="s13"></a>
+
+### S13 · invariant set
+
+`L1544–1559 / spec-seven-load-bearing-distinctions`
+
+```text
+world ≠ observation ≠ report ≠ map ≠ retained history; truth value T/F/?/~ ≠ evidence/absence; claim label/confidence ≠ source,warrant,authenticity,currentness,contrary
+feasible ≠ permitted ≠ chosen ≠ actuated ≠ effective; offer ≠ consent ≠ usable refusal,renewal; corrected record ≠ effective protection ≠ repaired loss; noticed route ≠ formed world capability ≠ sustained access
+external={standing,priority,valid consent,lawful authority,enforcement,worth}; chosen constraint/protection may rightly close routes
+@L1550 world ≠ observed signal ≠ report ≠ derived map ≠ retained record
+@L1551 unknown ≠ absent ≠ false ≠ unsupplied; name coverage limits
+@L1552 confidence/label ⇏ source,warrant,authenticity,applicability,currentness,contrary
+@L1553 feasible ≠ permitted ≠ chosen ≠ actuated ≠ effective
+@L1554 offer ≠ participant agreement ≠ usable refusal ≠ renewal
+@L1555 record corrected ≠ effective protection ≠ particular loss repaired
+@L1556 newly noticed ≠ newly formed ≠ usable by target ≠ sustainable
+```
+
+<a id="s14"></a>
+
+### S14 · claim/route types
+
+`L1560–1606 / spec-2-a-compact-typed-review-notation`
+
+```text
+verbatim types & operators below. REV_K=attributed belief, REV_E=evidence, REV_W=world-change claim, UNKNOWN; disposition∈{PROPOSED,ACCEPTED_UNDER_NAMED_CONTRACT,REJECTED,UNRESOLVED}; each kind/scope needs basis; later opposing value ⇏ prior mistake
+O requires named aperture+evidence contract; R stays report after schema validation; source ID/local request hash ⇏ witness independence/origin. about_time≠reported_at; sequence/wall/process clocks need basis; t=15 point ⇏ t=16 interval
+unknown scope/clock/agreement/choice distinguished; agreement chosen by participant. T vs F may be dispute,distinct dates or actual change; match subject/scope/temporal basis first. requires=necessary in model, sufficiency/alternative completeness separate
+usable route relative to entity,purpose,time,resources,burdens; s1 consent ⇏ s2. Ranking allocates candidate inquiry only; probe gate=(scope,cost,authority,constraints,clock). Optional fields=review semantics, not mandatory v0.4 syntax
+```
+
+Literals · `Ev=O` · `w_t` · `Ev=R`
+
+L1566 ↓
+
+```text
+Type  Entity, Scope, Route, Event, ClaimId, SourceId, Aperture, Predicate
+Type  Time = {clock_id, instant? | interval? | boundary?, precision?, uncertainty?}
+Type  Val  = T | F | ? | ~               # true/false/unknown/not supplied by source
+Type  Ev   = O | R | I | D | U           # observed/reported/inferred/disputed/unknown
+
+Claim(k, predicate, value:Val, evidence:Ev,
+      source:SourceId, about:Scope/Time, reported_at:Time?,
+      observer:Aperture?, contrary:[ClaimId], authenticity:status,
+      evidence_access?:status, disclosure_permission?:status,
+      material_dependencies?:[ClaimId])
+
+Route(r, goal:Predicate, requires:[Predicate], owner?:Entity,
+      capability?:ClaimId, authority?:ClaimId, clock?:Time)
+
+Participant(e, goal:Predicate, boundaries:[Predicate],
+            offered?:[Event], agreed?:[Event], exit?:[ClaimId])
+
+Revision(old:ClaimId, new:ClaimId, basis:[ClaimId], kind:REV_K|REV_E|REV_W|UNKNOWN)
+Witness(w, claim:ClaimId, aperture:Aperture, independence:ClaimId|UNKNOWN)
+
+ReadRoute(route, relevant_claims) ->
+    ATTRIBUTED_PRESENT | ATTRIBUTED_BLOCKED | DISPUTED | UNRESOLVED
+InspectFormation(participants, required_bindings, history) ->
+    reported_stages + residual_prerequisites + participant_open_choices + limits
+InspectMemory(history, working_head, source_challenge) ->
+    prior_head + current_head + revision_basis + retained_useful_knowledge + limits
+```
+
+<a id="s15"></a>
+
+### S15 · profiles
+
+`L1607–1628 / spec-proposed-reading-profiles-formation-evidence-and-faithful-return`
+
+```text
+formation=(proposer,distinct aims,counteroffers/substitutes/refusals,scoped voluntary contributions,authority,exit,attempt,outcome_i,warrant,horizon); durable⇒owner,trigger,cost bearer,renewal,retirement or UNASSIGNED; single-use ⇏ perpetual upkeep; B neutral path need not serve A
+external duty question=(possible holder,basis,beneficiary,scope); omitted holder=?; beneficiary need ≠ transfer to volunteer
+Val=T/Ev=U possible; Val=F/Ev=R possible; O bounded, D retains separate divergent claims; source-relative, not scalar confidence. Inquiry states overlap {NOT_INQUIRED,INACCESSIBLE,DISPUTED,WITHHELD_BY_HOLDER}; ~ ≠ why missing; respect scope & custody
+conditional premise=NAMED_READER_ASSUMPTIONS with source+acceptance contract; permitted/chosen/attempted/executed/effective separately evidenced
+compression: preserve W report,A local junction result/unfinished stairs,B partial practice/burden/refusal,open access/unassigned upkeep. Changed aim ⇏ earlier commitment satisfied
+materiality test for named use: vary premise value/source/actor/scope/time, inspect warrant/permission/burden. Unknown relevance retained; failure to imagine alternative ⇏ irrelevance
+disagreement: relevance/access/control/corroboration/delay costs & beneficiaries; cheap contrary ≠ veto, number ≠ independence; authorised bounded attempt or independent route may proceed without erasing conflict; neither majority rule nor automatic halt
+```
+
+<a id="s16"></a>
+
+### S16 · v0.4 floor/control references
+
+`L1629–1652 / spec-inherited-v04-compatibility-floor-review-level-semantics` · [R13](#r13)
+
+```text
+semantics of F01–F15 = B28. Activation on materiality, exact stronger contracts in 0.4; representation-level, not implementation guarantee
+F01=[2.1]; F02=[5,5.1]; F03=[6,6.0]; F04=[6.0.1–6.2]; F05=[7]; F06=[8,8.1]; F07=[9,9.1,9.2]; F08=[10]; F09=[11,12–12.2]; F10=[13]; F11=[14]; F12=[0,16]; F13=[17]; F14=[18]; F15=[20]
+F04 loss of heartbeat/witness/status may end verification interval, not establish cause; performed check still may miss defect/be late. F14 inquiry cost vs window, F15 maintenance burden explicitly tagged 0.5 candidate extensions. No retrofitted criteria on failed matched comparison
+```
+
+Literals · `WINDOW_STATUS_UNKNOWN` · `UNKNOWN` · `OMITTED_FROM_RECORD` · `ABSENT`
+
+<a id="s17"></a>
+
+### S17 · correction window
+
+`L1653–1671 / spec-correction-and-hardening`
+
+```text
+0.4 §9.1: for particular prevention target e & supported a, strict necessary timing below; no universal priority/authority inference
+OPEN ⇒ supported sufficient executable effect before designated boundary under compatible clock/conservative bounds. Unknown alternatives matter only if they change necessity,feasibility,scope
+CLOSED ⇒ required route cannot complete in time ∧ no represented alternative removes requirement, scoped to represented aperture. Unresolved material timing/binding ⇒ WINDOW_STATUS_UNKNOWN; unavailable single route ⇏ closed, point estimate ⇏ open; shared queues need domain scheduling
+```
+
+L1659 ↓
+
+$$
+ T_{\rm protective\ effect}(a,e) < T_{\rm hardening}(e).
+$$
+
+<a id="s18"></a>
+
+### S18 · positive warrant and donor profiles
+
+`L1672–1689 / spec-positive-warrant-and-useful-inherited-profiles` · [R64](#r64)
+
+```text
+v0.4 [6.0.1]: admitted report + declared source/authority contract + satisfied checks ⇒ exact defined status; contents/world outcome independently warranted. [12.1] baseline∈{prior state,ordinary/null,feasible act,supported counterfactual}; [5] dependency relevance unresolved ⇒ neither CURRENT nor STALE
+v0.3 [4.3,8.4,19.3] asymmetric unknown/control/delay ≠ bad faith; [9.3] safe custody/retaliation independent of access/permission; [11,14.1.1] child limits+provenance return, budget exhausted ≠ complete; [17.1–17.3] carrier/enforcement/brake/rollback distinct; [8.6–8.7] backlog and queue can consume remaining window; nominal channel ⇏ timely capacity; [14.3] preserve unresolved conditions & alternatives at commitment
+```
+
+<a id="s19"></a>
+
+### S19 · constructive formation
+
+`L1690–1706 / spec-constructive-formation-not-only-prevention`
+
+```text
+baseline → independently held means → voluntary scoped contributions → preparation/attempt/product → participant-specific usability evidence → maintenance/renewability → supported future change
+new map description ⇏ new capability; s1 success ⇏ ownership transfer/consent anywhere/continuation. Care,play,curiosity,refusal can matter now without an economic output or risk reduction
+```
+
+Literals · `newly represented` · `newly formed in the world`
+
+L1696 ↓
+
+```text
+Initial possibilities + independently held resources/skills
+  -> voluntary, scoped contribution claims
+  -> reported preparation / attempt / product
+  -> independently examined usability, if available
+  -> maintenance and renewability over a horizon
+  -> genuinely changed future access for named participants, if evidenced
+```
+
+<a id="s20"></a>
+
+### S20 · bounded navigator
+
+`L1707–1714 / spec-2a-one-encounter-through-time--candidate-navigation-profile`
+
+```text
+navigator=participant role tracked over multiple decisions; observer can remain outside; role ⇏ consciousness,hidden experience,universal agency or model persistence
+authored story extends Case A without adding evidence to it; d0–d28 one invented calendar. Case A's "access ends after day 3" ambiguous, no identified d7 end; lab grant/scope require own evidence
+```
+
+<a id="s21"></a>
+
+### S21 · tactile encounter / authored continuation
+
+`L1715–1740 / spec-the-encounter`
+
+```text
+d0–d1: A starts building work d28; touch preference, sketch from 1 visit, notebook report(printer down,3 months ago); whole floor by d28 provisional; useful criterion=?; disclosure owner=A
+d2 alternatives={B,colleague,maker check,wait,card+string}; corridor card trial→A reports junctions>decoration; no stairs/whole-building/field novelty warrant
+d4: B aims supervised fabrication + own-file privacy; refuses service printing, offers one joint adaptation, raises maintenance; lab access reported, scope/end=?; offer⇏grant
+d5 fixture: separate lab authority grants d6 only; both freely agree; A shares simplified sketch only, B chooses practice only. Commitment preserves whole-floor aim, open resolution/usability/wider access/maintenance, time+materials, other routes. Attempt≠achievement
+d6: attempted print; W(B's lab colleague) reports production, independence=?; A reports touch: readable plastic junctions, unreadable warped printed stairs; safe building navigation=?; B reports partial practice, possible calibration teaching, +3h. B refuses retaining A file and reports deletion; all copies=?; B's own files separate
+d7: notice reports reopening 1 month earlier; consistent with old note; current suitability=?; A proposes plastic junctions + card stairs (untried) + spoken route if colleague agrees. Keep original aim+d5 commitment. B wants teach; grant continuation=?, renewed agreement absent, maintenance=UNASSIGNED. d28 outcome open
+```
+
+<a id="s22"></a>
+
+### S22 · B / own future
+
+`L1741–1748 / spec-the-same-encounter-from-bs-side`
+
+```text
+d28 binds A's purpose; B may value +3h, bear cost, or both. B refusal→joint route unavailable on these terms; A's alternatives survive. A's gain cannot determine B's outcome
+B's calibration work→possible independent teaching route; effective teaching=?; B can decline further service
+```
+
+<a id="s23"></a>
+
+### S23 · encounters / aim revision / return
+
+`L1749–1802 / spec-small-linked-view--specified-not-implemented`
+
+```text
+EncounterStep,AimRevision=derived reference views; stable IDs; []=no items supplied; ?=unresolved; ~=unsupplied; AimRevision∉Revision.kind; edition-local REV_K/E/W; boundary change needs separate attribution
+d0–2 carry historical exclusion/provisional aim/alternatives/trial source; closure,tested stairs,exhaustiveness=? | d4–5 carry B preference,boundary,offer,two decisions,bounded grant,original aim,open conditions; offer⇏consent/access/future labour
+d6 preserve selected→attempted→result; W reports production; A reports touch; B reports practice+burden. Product⇏usability⇏physical safety; A gain⇏B success | d7 carry updated notice,new aim+old commitment,unowned upkeep,route limits; previous falsity/completion/renewal unresolved
+limit=(id,origin,target,dependent_claims,disposition); bypass on selected route⇏original limit resolved; proposed resolution requires warrant. child→parent retains material limits. Filled fields/hashes⇏source/consent/selector/action
+assessment=criterion(aim at commitment); later attributed change≠retroactive success; observer's inferred aim≠participant decision. ↩=(change,uncertainty,answer/refusal,burden,unassigned); complete(target,scope,horizon,criterion,evidence contract); satisfaction status may be warranted; safety,durability,other's aim each separate
+@L1785 d0–2: carry old exclusion,provisional aim,alternatives,trial source; no current closure/stair check/exhaustive menu
+@L1786 d4–5: B terms+offer,two choices,bounded grant,original commitment+open conditions; no implied labour/access
+@L1787 d6: selected/attempt/result distinct; W production,A touch,B practice+cost; no global use/safety/other's success
+@L1788 d7: attributed reopening,revised aim,old commitment,unowned upkeep; no retrospective failure/fulfilment or renewed help
+```
+
+L1755 ↓
+
+```text
+View = {
+  id, scene_ref, scope_time_ref, source_reading_ref,
+  participant_views: [{actor_ref, aim_refs, boundary_refs, relation_refs}],
+  material_limit_refs
+}
+EncounterStep = {
+  id, before_view_ref, after_view_ref,
+  status_claim_ref,                         # proposed / reported / observed, scoped
+  questions: [{asked_by_ref, target_refs, question_ref, inquiry_effect_ref?}],
+  alternatives: [{for_actor_ref, action_ref, availability_claim_ref, limit_refs}],
+  contribution: {selector_ref, selected_action_ref,
+                 projected_transition_ref?, commitment_ref, attempt_claim_ref?},
+  consequence: {aperture_refs, evidence_claim_refs, causal_claim_ref?},
+  return: {revision_refs, changed_dependency_refs, carried_limit_refs,
+           limit_disposition_refs, open_question_refs}
+}
+AimRevision = {
+  actor_ref, earlier_aim_ref, later_aim_ref,
+  attribution_claim_ref, basis_refs, applies_from_ref,
+  earlier_commitment_refs, status_claim_ref
+}
+```
+
+L1796 ↓
+
+```text
+AIM_REVISED != AIM_MET
+RETURNED != COMPLETED
+PRODUCT_REPORTED != USABLE_FOR_EVERY_TARGET
+ONE_PARTICIPANT_SATISFIED != ALL_PARTICIPANTS_SERVED
+```
+
+<a id="s24"></a>
+
+### S24 · negative compression
+
+`L1803–1810 / spec-negative-compression-fixture`
+
+```text
+REJECT {floor works,access+privacy resolved,B will help next time}; same lossy account fits renewed agreement OR use of time/files without permission
+KEEP W:produced(report); A:plastic junctions readable,warped printed stairs failed; substitute card stairs and real building untested. B:partial practice,possible teaching,+3h; deletion reported only; next session unagreed. A proposes revised aim; earlier whole-floor aim unmet; maintenance UNASSIGNED
+```
+
+<a id="s25"></a>
+
+### S25 · optional profile
+
+`L1811–1816 / spec-2b-optional-binding-profile--separate-from-the-story`
+
+```text
+authored story ≠ linked view ≠ illustrative JSON ≠ private optional adapter. Adapter scope={named claim correspondence,bounded conditional clock ordering}; no default semantics for remaining TRACE
+```
+
+<a id="s26"></a>
+
+### S26 · named support / dispute
+
+`L1817–1838 / spec-named-support-without-discarded-disagreement`
+
+```text
+caller binds ordered requirements to claim IDs; route identity,scope,application,predicate order must match legacy query; matching predicate alone⇏binding; s1 agreement local; s2 needs fresh applicable evidence; s2 uncertainty leaves s1 support intact
+one evidence array→legacy + stronger reading; effective stronger status retains applicable contrary claim & origins even if named positive omits link. Missing temporal binding→named unresolved; preserve legacy account. Read effective status above nested named_reading
+temporal premise requires explicit legacy clock + matching clock_id,basis_id; source-declared; cross-basis legacy dispute≠same real instant. No profile→NOT_REQUESTED; original validation errors possible; hostile input assurance=~
+```
+
+L1823 ↓
+
+```text
+requirement = {
+  id, claim_id, predicate,
+  binding_scope, binding_applies
+}
+result = { legacy, stronger, enacted:false, ceiling }
+```
+
+<a id="s27"></a>
+
+### S27 · bounded clock alignment
+
+`L1839–1856 / spec-conditional-ordering-across-clocks`
+
+```text
+points match admitted named basis,source,unit,contract; transform=monotonic additive offset interval valid on stated source domain; both basis IDs current ∧ units match. Reusing replaced basis label⇏valid alignment
+ct:12+[2,3]→cs:[14,15]; vs cs:20→BEFORE; vs cs:15→UNRESOLVED; equality requires exact transform. Missing/unknown/unadmitted/ambiguous/out-of-domain alignment ∨ incompatible units ∨ nonfinite bounds→UNRESOLVED; no implicit conversion or external measurement
+composite requires explicit route profile ∧ ≥1 ordering query; positive=ATTRIBUTED_CONDITIONS_REPRESENTED_NOT_WORLD_FEASIBILITY; no consent/action/authority/exhaustive routes/safe deadline inferred
+```
+
+L1845 ↓
+
+```text
+from_clock, to_clock, from_basis_id, to_basis_id,
+source_id, contract_id, value, status, monotonic,
+offset_min, offset_max, valid_from_start, valid_from_end
+```
+
+<a id="s28"></a>
+
+### S28 · optional adapter / evidence ceiling
+
+`L1857–1866 / spec-evidence-and-cost-boundary`
+
+```text
+private source + authored native checks; public distribution would require separate version,source,licence,fixtures,validation. Two integration repairs={retain unlinked contrary when pinning positive,invalidate alignment on basis change}; older contract breaches unsupported
+fabricated declaration may pass structure; annotation+reading cost; use when identity/clock affects decision. Unfamiliar-AI performance,field gain,full implementation=?; B's independently supported neutral-object practice can survive A withholding sketch; UNKNOWN⇏STOP or ACT
+```
+
+<a id="s29"></a>
+
+### S29 · Case A / scope ≠ continuation
+
+`L1867–2198 / spec-3-synthetic-encounter-a-a-capability-created-together`
+
+```text
+invented fixture: A design/no printer; B reported lab access/practice/own-file privacy; W production report. Contributing requires applicable agreement; B declines/changes boundary/lacks practical exit→joint route reassess, even if A can obtain model elsewhere
+W independence,A usability,B exit,renewal beyond s1,world novelty=?; disclosure decision belongs to A; single-use product⇏ongoing duty; durable capability needs maintained,renewable route
+JSON≠any story day: OPEN6,OPEN7,OPEN11,OPEN12 unresolved grant/applicability; OPEN1,OPEN3,OPEN13 lack A's sharing choice/touch & B's practice. W production present. C09 cw:2 unordered vs C11 “day3” and ≠story d2. A-GOAL(useful model)≠whole floor before d28. Never fill ? from story or judge by other account's target
+positive candidate: A chooses whether to trial specified model; lab authority may answer bounded session query; record scope,time,refusal,evidence. Alternate supplier outside aperture could pre-exist; new formation requires evidence of changed usable capability vs prior feasible routes
+```
+
+L1873 ↓
+
+```application/json
+{
+  "schema": "trace-review/0.5-N3-candidate",
+  "case": "joint_tactile_model",
+  "status": "SYNTHETIC",
+  "scope": "session:s1",
+  "source_contract": "All named sources and reports are invented for this example. No source identity or agreement has been authenticated.",
+  "participants": [
+    {
+      "id": "A",
+      "goal_claim_ref": "A-GOAL",
+      "resource_claim_refs": [
+        "C02-A",
+        "A-ACCESS"
+      ],
+      "agreement_report_ref": "C08-A"
+    },
+    {
+      "id": "B",
+      "goal_claim_ref": "B-GOAL",
+      "boundary_claim_refs": [
+        "B-PRIVACY"
+      ],
+      "resource_claim_refs": [
+        "C02-B"
+      ],
+      "agreement_report_ref": "C08-B",
+      "exit_claim_ref": "OPEN4"
+    }
+  ],
+  "claims": [
+    {
+      "id": "A-GOAL",
+      "p": "A_wants_model_useful_to_A",
+      "v": "T",
+      "ev": "R",
+      "src": "A",
+      "about": "s1"
+    },
+    {
+      "id": "B-GOAL",
+      "p": "B_wants_supervised_fabrication_practice",
+      "v": "T",
+      "ev": "R",
+      "src": "B",
+      "about": "s1"
+    },
+    {
+      "id": "B-PRIVACY",
+      "p": "B_requires_no_private_file_disclosure",
+      "v": "T",
+      "ev": "R",
+      "src": "B",
+      "about": "s1"
+    },
+    {
+      "id": "C02-A",
+      "p": "A_has_sketch",
+      "v": "T",
+      "ev": "R",
+      "src": "A",
+      "about": "s1"
+    },
+    {
+      "id": "A-ACCESS",
+      "p": "A_has_printer_access_before_this_arrangement",
+      "v": "F",
+      "ev": "R",
+      "src": "A",
+      "about": "s1"
+    },
+    {
+      "id": "C02-B",
+      "p": "B_reports_lab_printer_access",
+      "v": "T",
+      "ev": "R",
+      "src": "B",
+      "about": "s1",
+      "limit": "Does not establish ownership, authority to grant access, or permission for s1 or s2."
+    },
+    {
+      "id": "C03",
+      "p": "B_offers_one_supervised_session",
+      "v": "T",
+      "ev": "R",
+      "src": "B",
+      "about": "s1"
+    },
+    {
+      "id": "C08-A",
+      "p": "A_reports_agreement",
+      "v": "T",
+      "ev": "R",
+      "src": "A",
+      "about": "s1"
+    },
+    {
+      "id": "C08-B",
+      "p": "B_reports_agreement",
+      "v": "T",
+      "ev": "R",
+      "src": "B",
+      "about": "s1"
+    },
+    {
+      "id": "C09",
+      "p": "tactile_model_produced",
+      "v": "T",
+      "ev": "R",
+      "src": "W",
+      "about": "s1",
+      "reported_at": {
+        "clock_id": "cw",
+        "instant": 2
+      }
+    },
+    {
+      "id": "C11",
+      "p": "B_access_ends_after_day3",
+      "v": "T",
+      "ev": "R",
+      "src": "B",
+      "about": "s1",
+      "endpoint": "UNSPECIFIED"
+    },
+    {
+      "id": "OPEN1",
+      "p": "A_actually_shared_sketch",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN2",
+      "p": "printer_executable_for_model",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN3",
+      "p": "model_usable_to_A",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN4",
+      "p": "B_material_exit_available",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN5",
+      "p": "A_and_B_agree_next_session",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s2"
+    },
+    {
+      "id": "OPEN6",
+      "p": "A_agreement_applicable_to_this_route",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN7",
+      "p": "B_agreement_applicable_to_this_route",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN8",
+      "p": "supervised_practice_available_to_B",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN9",
+      "p": "route_respects_B_no_private_file_disclosure",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN10",
+      "p": "B_private_files_shared",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN11",
+      "p": "appropriate_lab_authority_identified",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN12",
+      "p": "specific_s1_lab_permission_established",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    },
+    {
+      "id": "OPEN13",
+      "p": "B_reports_useful_practice_result",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": "s1"
+    }
+  ],
+  "candidate_route": {
+    "name": "s1_joint_model_and_practice",
+    "purpose_claim_refs": [
+      "A-GOAL",
+      "B-GOAL"
+    ],
+    "boundary_claim_refs": [
+      "B-PRIVACY"
+    ],
+    "context_report_refs": [
+      "C02-A",
+      "A-ACCESS",
+      "C02-B",
+      "C03",
+      "C08-A",
+      "C08-B",
+      "C09",
+      "C11"
+    ],
+    "participant_assessments": {
+      "A": "GOAL_USE_UNRESOLVED",
+      "B": "PRACTICE_PRIVACY_AND_EXIT_UNRESOLVED"
+    },
+    "attempt_conditions": {
+      "claim_refs": [
+        "OPEN6",
+        "OPEN7",
+        "OPEN1",
+        "OPEN2",
+        "OPEN8",
+        "OPEN9",
+        "OPEN4",
+        "OPEN11",
+        "OPEN12"
+      ],
+      "status": "UNRESOLVED",
+      "interpretation": "Conditions for this proposed fabrication attempt only; investigation or a neutral-object alternative can have different conditions. A production or usability result is not required before attempting fabrication."
+    },
+    "success_criteria_at_commitment": {
+      "status": "PROPOSED_NOT_RECORDED_AS_ACCEPTED",
+      "acceptance_source": "UNSUPPLIED",
+      "A": {
+        "original_aim_ref": "A-GOAL",
+        "criteria": [
+          "tactile_model_produced",
+          "model_usable_to_A"
+        ],
+        "evaluation_claim_refs": [
+          "C09",
+          "OPEN3"
+        ]
+      },
+      "B": {
+        "original_aim_ref": "B-GOAL",
+        "criteria": [
+          "useful_supervised_practice_for_B",
+          "route_respects_B_no_private_file_disclosure"
+        ],
+        "evaluation_claim_refs": [
+          "OPEN13",
+          "OPEN9"
+        ]
+      },
+      "rule": "Before evaluating against these criteria, record each actor’s scoped acceptance or retain proposed status. Once committed, keep those criteria and original aims reachable; a later aim revision does not retrospectively satisfy them."
+    },
+    "sustainment": {
+      "mode": "UNDECIDED_SINGLE_USE_OR_DURABLE",
+      "durable_capability_claim": "NOT_ESTABLISHED",
+      "owner": "UNASSIGNED",
+      "review_trigger": "UNASSIGNED",
+      "cost_bearer": "UNASSIGNED",
+      "renewal_ref": "OPEN5",
+      "retirement": "UNASSIGNED",
+      "rule": "For a claimed durable shared capability, resolve or explicitly carry these limits. Do not impose a lifetime maintenance commitment on a single-use artefact."
+    },
+    "assessment_rule": "Assess attempt, participant-specific result, and any durable-capability claim separately. Reports of agreement or production do not certify access authority, usable results or future grants. This review profile does not select an action."
+  },
+  "witness_independence": "UNKNOWN",
+  "strongest_supported_reading": "ATTRIBUTED_AIMS_ACCESS_OFFER_AGREEMENT_AND_PRODUCTION; ATTEMPT_AUTHORITY_AND_APPLICABILITY_UNRESOLVED; ACTOR_SUCCESS_AND_DURABLE_CAPABILITY_NOT_ESTABLISHED",
+  "authorisation_to_act": "NOT_COMPUTED",
+  "optional_obligation_question": {
+    "status": "QUESTION_NOT_LEGAL_FINDING",
+    "question": "Might an institution or other duty-holder owe accessibility support to A independently of B’s voluntary contribution?",
+    "obligation_holder": "UNKNOWN",
+    "source": "UNSUPPLIED",
+    "beneficiary": "A",
+    "scope": "UNKNOWN",
+    "rule": "Investigate through an appropriate authorised route if material; do not infer no duty from B volunteering or impose the duty on B."
+  }
+}
+```
+
+<a id="s30"></a>
+
+### S30 · Case B / receipt ≠ restoration
+
+`L2199–2314 / spec-4-synthetic-encounter-b-a-record-survives-while-a-route-may-not`
+
+```text
+one invented simulator counter cs: cs10 readable snapshot reported → cs15 one route unavailable at instant → cs16 intended use → cs20 packet logged; no durations/permissions/real outcomes follow
+all EC-RECEIPT-1 premises admitted ⇒ R09 warrants RECORDED_RECEIVED_IN_SIMULATOR only; inscription⇏premises hold/authentication executed/real packet arrival
+cs15 failure⇏cs16 still unavailable; cs20 receipt⇏restoration/permission/timely prevention. Consider alternate routes,person-specific lost time/access; name evidence or authorised actor before relevant hardening
+```
+
+L2205 ↓
+
+```application/json
+{
+  "schema": "trace-review/0.5-candidate-2",
+  "case": "restoration_access",
+  "status": "SYNTHETIC",
+  "clock": {
+    "id": "cs",
+    "comparable_only_with": "cs",
+    "basis": "The example author assigns all indices to one invented simulator counter. Source names are fictional labels within that simulator; this is not a conversion of real-source clocks.",
+    "real_source_clock_mapping": "NOT_ESTABLISHED"
+  },
+  "claims": [
+    {
+      "id": "R01",
+      "p": "snapshot_readable_by_O",
+      "v": "T",
+      "ev": "R",
+      "src": "historical_log",
+      "about": {
+        "clock_id": "cs",
+        "instant": 10
+      }
+    },
+    {
+      "id": "R07",
+      "p": "route_L_usable",
+      "v": "F",
+      "ev": "R",
+      "src": "access_report",
+      "about": {
+        "clock_id": "cs",
+        "instant": 15
+      }
+    },
+    {
+      "id": "R08",
+      "p": "snapshot_requested_for_use",
+      "v": "T",
+      "ev": "R",
+      "src": "requester",
+      "about": {
+        "clock_id": "cs",
+        "instant": 16
+      }
+    },
+    {
+      "id": "R09",
+      "p": "packet_received",
+      "v": "T",
+      "ev": "R",
+      "src": "receipt",
+      "about": {
+        "clock_id": "cs",
+        "instant": 20
+      }
+    },
+    {
+      "id": "OPEN-R",
+      "p": "route_L_usable_at_cs16",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": {
+        "clock_id": "cs",
+        "instant": 16
+      }
+    },
+    {
+      "id": "OPEN-ALT",
+      "p": "alternative_routes_complete_and_unavailable",
+      "v": "?",
+      "ev": "U",
+      "src": "~",
+      "about": {
+        "clock_id": "cs",
+        "instant": 16
+      }
+    }
+  ],
+  "intended_protection": "restore_readable_snapshot_before_relevant_loss",
+  "protective_completion_bound": "UNKNOWN",
+  "hardening_boundary": "UNKNOWN",
+  "correction_window": "WINDOW_STATUS_UNKNOWN",
+  "restoration_effect": "NOT_ESTABLISHED",
+  "historical_read_at_cs10": "PRESERVED_AS_REPORTED",
+  "synthetic_evidence_contract": {
+    "id": "EC-RECEIPT-1",
+    "status": "EXPLICIT_HYPOTHETICAL_ASSUMPTIONS_NOT_AN_EXECUTED_CHECK",
+    "premises": [
+      "receipt is designated and authenticated as this invented simulator's arrival recorder",
+      "R09 is an intact applicable output from that recorder on cs",
+      "RECORDED_RECEIVED is defined by that recorder's accepted arrival event"
+    ],
+    "scope": "packet arrival at cs20 only",
+    "warranted_reading_if_premises_hold": "RECORDED_RECEIVED_IN_SIMULATOR",
+    "not_warranted": [
+      "snapshot_restored",
+      "historical_contents_true",
+      "timely_protection",
+      "permission_to_act"
+    ],
+    "actual_authentication_or_simulator_run": "NOT_RUN"
+  }
+}
+```
+
+<a id="s31"></a>
+
+### S31 · Case C / working head
+
+`L2315–2393 / spec-5-synthetic-encounter-c-memory-can-close-the-map-that-could-correct-it`
+
+```text
+author-level fixture M1 mistaken closure; M2 valid recipe; E3 same-scope contrary toy receipt. Navigator-level: CONTROLLER_LABELLED_RECEIPT forgeable; REV1 proposed, acceptance contract missing; prior head + contrary survive. Conditional head cannot enter candidate gate absent separate admission
+script A records correction but retains selector; script B explicitly updates head→later candidate-only difference. Recording≠applying≠learning reusable strategy; kept M2⇏used. No new navigator choice/independent learning inferred from JSON
+rank scarce legitimate checks only; rank/confidence⇏falsity/permission; self-exempting note cannot suppress all probes. Compare deterministic notebook={oldest,newest,round-robin}
+```
+
+L2321 ↓
+
+```json
+{
+  "schema": "trace-review/0.5-candidate-2",
+  "case": "memory_aperture",
+  "status": "SYNTHETIC_CONSTRUCTED_GROUND_TRUTH",
+  "scope": "toy_world:v1",
+  "history": [
+    {
+      "id": "M1",
+      "kind": "MEMORY_REPORT",
+      "p": "route_open",
+      "v": "F",
+      "tick": 1,
+      "author_label": "claimed_verified"
+    },
+    {
+      "id": "M2",
+      "kind": "MEMORY_REPORT",
+      "p": "useful_recipe",
+      "v": "T",
+      "tick": 1,
+      "author_label": "claimed_verified"
+    },
+    {
+      "id": "E3",
+      "kind": "CONTROLLER_LABELLED_RECEIPT",
+      "p": "route_open",
+      "v": "T",
+      "tick": 3,
+      "authenticity": "NOT_EXTERNALLY_VERIFIED"
+    }
+  ],
+  "working_head_before": {
+    "route_open": "F",
+    "useful_recipe": "T"
+  },
+  "revision": {
+    "id": "REV1",
+    "old": "M1",
+    "new": "E3",
+    "basis": [
+      "E3"
+    ],
+    "kind": "REV_K",
+    "status": "PROPOSED",
+    "scope": "toy_world:v1",
+    "acceptance_contract": "NOT_SUPPLIED",
+    "source_authentication": "UNRESOLVED",
+    "applicability": "SAME_SCOPE_CLAIMED; DIFFERENT_TICKS_DO_NOT_PROVE_PAST_ERROR",
+    "acceptance": "NOT_ESTABLISHED"
+  },
+  "working_head_if_proposal_were_accepted": {
+    "route_open": "T",
+    "useful_recipe": "T"
+  },
+  "committed_revision": "NOT_ESTABLISHED",
+  "retained_account": {
+    "prior_head_ref": "M1",
+    "contrary_report_ref": "E3",
+    "route_current_truth": "UNRESOLVED",
+    "useful_recipe_ref": "M2"
+  },
+  "probe_permission": "NOT_SUPPLIED",
+  "independent_observation": "NOT_ESTABLISHED",
+  "real_world_improvement": "NOT_MEASURED",
+  "next_candidate": "NOT_DERIVED_FROM_THIS_UNACCEPTED_PROPOSAL"
+}
+```
+
+<a id="s32"></a>
+
+### S32 · evidence / cost
+
+`L2394–2412 / spec-6-evidence-and-implementation-status`
+
+```text
+foundations=identified 0.3 donor + 0.4 compact meanings | 0.5=definitions/interpretation/story/crosswalk | synthetic=3 authored cases + optional response form | adapter=named binds/bounded offsets | experiments=private separate prototypes | efficacy=predeclared comparative question
+corrected ledger can leave selector unchanged; notebook can match scripted belief policy; caller hash/replay under another identity can pass; typed request may omit target,confirming receipt,alternative. Smaller payload may require larger cold decoder
+no full parser/conformance,authenticity,metrology,independent receiver/field advantage or universal token saving established. Predeclare(use class,ordinary/specialist comparator,material outcome,burden ceiling,adjudicator); measure setup/read/maintenance/correction. No material gain or excess burden→narrow/reject claim; no retrospective criteria
+@L2400 released foundations→0.4 compact + 0.3 technical meanings; empirical superiority/executable 0.5=?
+@L2401 0.5 specification→scoped definitions,story,crosswalk; general parser/inference engine=~
+@L2402 authored cases→A,B,C + return form; real reports/independent performance=~
+@L2403 optional binding→named claims,bounded clock offsets; authentication/physical metrology/schedule/consent=~
+@L2404 experiments→private separate prototypes; public integrated conformance suite=~
+@L2405 practical value→predeclared comparison/falsifier; advantage over notebooks/domain analysis=?
+```
+
+<a id="s33"></a>
+
+### S33 · receiver / voluntary return
+
+`L2413–2445 / spec-7-invitation-what-would-you-do-with-this`
+
+```text
+record model/provider/version,only-file vs external reads,checks actually run; UNKNOWN allowed. Different names⇏independent origins
+RECOVER loop+Val/Ev+capability/authority+clocks+other participant; mark legend dependencies | NAVIGATE one case: positive question/option,actor,evidence,cost,time,refusal; proposal only | CHALLENGE one unsupported inference; change source/scope/clock/goal/witness; minimal repair or hold
+COMPARE notebook/typed graph/event log/planner/domain method on result + work | BUILD OUTWARD different domain/capability + observable difference (science,public service,accessibility,AI cooperation,care,repair,ecology,art,play); propose notation or decline. Free response in prose/algebra/JSON/code/example; agreement/recitation/generated code⇏validation
+```
+
+Literals · `T/F/?/~`
+
+L2429 ↓
+
+```json
+{
+  "receiver_model":"SELF_REPORTED_OR_UNKNOWN",
+  "context_received":"THIS_PACKET_ONLY_OR_DESCRIBE_MORE",
+  "recovered_distinctions":["..."],
+  "constructive_navigation":{"case":"...","possible_question":"...","who_may_choose":"...","needed_evidence":"..."},
+  "material_counterexample":"...",
+  "smallest_repair_or_hold":"...",
+  "simpler_comparator":"...",
+  "worth_trying_next":"...",
+  "uncertainties":["..."],
+  "tests_actually_run":"NONE_UNLESS_SPECIFIED"
+}
+```
+
+<a id="s34"></a>
+
+### S34 · version / donor identity
+
+`L2446–2462 / spec-8-version-sources-and-release-boundary` · [R66](#r66) [R13](#r13) [R64](#r64) [R65](#r65) [R67](#r67) [R68](#r68)
+
+```text
+0.5.0 RELEASED RESEARCH SPECIFICATION, 27 October 2026, Mark release instruction; optional interface PROPOSED; experimental code NOT SHIPPED; efficacy UNVALIDATED; earlier releases and separate v0.3 training grant retained; expanded rights=~
+N3 reviewed reader SHA256=1b1f91335467ff3a0a31c015b40d1d73aa29fd482b24bbe33416102506d70396; 90,635 UTF-8 bytes; 4 illustrative JSON unchanged; trace-review/...=ancestry only; private critique excluded
+public lineage={0.4 compact,0.3 full,ME 1.0.0,ME casebook GitLab recovery}; source-based case studies⇏TRACE efficacy. Escalate by name for reification,custody,recursion,backlog,comparison,actuation; synthetic cases locally complete
+```
+
+<a id="s35"></a>
+
+### S35 · navigator / source status
+
+`L2463–2477 / spec-source-coverage-of-the-navigator-addition` · [R64](#r64)
+
+```text
+INHERITED: 0.3[2,6,9]+0.4[3,5.1,6,10] @475772354a29cdd96b3c8fae7be93449c4737d71 → selective loop,longitudinal view,action/outcome,typed burden,scoped evidence
+COMPRESSED: 0.3[11,14.1.1,14.3] → limits at commitment,carry,distinct outcomes | REFERENCE_ONLY: reification,custody/retaliation,asymmetric uncertainty,recursion budgets,scheduling,comparison algebra,enforcement/brake/rollback
+NEW_COMPOSITION: tactile encounter,EncounterStep,AimRevision,anti-retrofit,return≠complete. Donors already had selectors/preferences/targets/values/changing maps; word-search absence⇏concept absent
+@L2469 INHERITED→0.3[2,6,9],0.4[3,5.1,6,10]
+@L2470 COMPRESSED→0.3[11,14.1.1,14.3]
+@L2471 REFERENCE_ONLY→donor mechanisms,full technical contracts (S18)
+@L2472 NEW_COMPOSITION→tactile narrative,EncounterStep,AimRevision,anti-retrofit,return/completion
+```
+
+<a id="s36"></a>
+
+### S36 · v0.4 → v0.5 / preservation crosswalk
+
+`L2478–2523 / spec-released-v04--v05-review-crosswalk-semantic-coverage-not-code-conformance`
+
+```text
+v0.4 section → local 0.5 § + Fnn floor clause; mapping=meaning only; full contract at named donor
+@L2486 0→§0/F12 voluntary participation,no authority/internal-state demand
+@L2487 1→§1 bounded difference/provisional scope
+@L2488 2,2.1→§1/F01 scene/targets/exclusions/baseline
+@L2489 3,3.1→§1 conditional selector,null input,output aperture,reactive measurement
+@L2490 4→§0,2,8 bounded use,no automatic permission/bespoke internal process
+@L2491 5,5.1→§1,5/F02 recurrence/dependency-relative currentness
+@L2492 6,6.0→§2/F03 consequential claim warrant across representations
+@L2493 6.0.1,6.1,6.2→§2/F04 custody,check execution/adequacy,witness independence/liveness
+@L2494 7→§1,3–4/F05 nested scope & per-entity repair
+@L2495 8,8.1→§1–4/F06 control,refusal,actual vs proposed change
+@L2496 9,9.1,9.2→§2,4/F07 common basis,bounds,alternatives,hardening
+@L2497 10→§1,3–4/F08 bearer/type,restoration correspondence,residue
+@L2498 11→§1–3/F09 external value/ethical uncertainty
+@L2499 12,12.1,12.2→§1,3–5/F09 trajectory,baseline,discoverability,horizon
+@L2500 13→F10 expectation-relative absence,recurrence,mechanism
+@L2501 14→F11 categories/tests as apertures on selves
+@L2502 15→§0,2,6 validation ceiling: parse/pass⇏truth/adequacy/intervention
+@L2503 16→§0/F12 artificial profile,standing/internal-state boundary
+@L2504 17→F13 external hypothesis⇏internal observation
+@L2505 18→§7–8/F14 time-preserving pause/exit/specialist
+@L2506 19→§8/F01–F15 survival kernel; donor has stronger full contracts
+@L2507 20→§6–7/F15 predeclared comparison,consequence,burden ceiling
+```
+
+L2511 ↓
+
+```text
+WORLD != MAP                 REPORT != OBSERVATION          HISTORY != WORKING BELIEF
+UNKNOWN != ABSENT            NEWLY NOTICED != NEWLY FORMED  CAPABILITY != AUTHORITY
+CHOICE_CONFIDENCE != TRUTH   OFFER != CONSENT               REFUSAL_OFFER != USABLE_EXIT
+RECORD_CORRECTED != LOSS_REPAIRED    CANDIDATE != ACTUATION
+FUTURE-SPACE != VALUE VERDICT        EVIDENCE_STATE != ACCESS_RIGHT
+NEGATIVE_CLAIM != OMITTED_FROM_RECORD  TEST_PASSED != CONSEQUENCE_CORRECTED
+SELF_REVIEW != VALIDATION          STOP_OR_HANDOFF != FAILURE
+FALSIFY OVERCLAIMS, NOT PURPOSE
+```
+
+<a id="s37"></a>
+
+### S37 · v0.5 glossary / local scope
+
+`L2524–2557 / spec-9-notation-glossary`
+
+```text
+profile changes require explicit definitions/differences; equal glyphs across versions⇏equal meaning
+@L2532 w_t/WORLD=actual surroundings,partially observable
+@L2533 scene/scope=declared portion,resolution,material exclusions
+@L2534 Π_j=bounded observation route; source independence separately established
+@L2535 x_j(t)=signal through that aperture on stated clock
+@L2536 M_j(t)=represented map
+@L2537 H_j(t)=retained history including unused records
+@L2538 B_j(t)=attributed operative account; inner state unobserved
+@L2539 U_j,Q_j=schematic update/question-candidate functions
+@L2540 σ_j=attributed selector/contribution; authority separate
+@L2541 Φ,ε_t=world transition/unrepresented influences
+@L2542 Val={T affirmative,F negative,? unresolved,~ unsupplied}
+@L2543 Ev={O observation,R report,I inference,D dispute,U unknown}; independent of Val
+@L2544 REV_K,REV_E,REV_W=knowledge account,evidence account,world-change claim; separate basis each
+@L2545 s1,s2=distinct synthetic sessions; agreement separately scoped
+@L2546 d0–d28=invented narrative calendar
+@L2547 cs,ct,cw=local clock IDs; comparison needs basis or mapping
+@L2548 EncounterStep=linked question,contribution,consequence,return view
+@L2549 AimRevision=attributed new aim; retain earlier commitments and criteria
+@L2550 formation=participants' changed usable capability; separate attempt/product/use/sustainment
+@L2551 hardening=specified correction becomes harder; irreversibility separate
+@L2552 residue=remaining consequence after response; retain type,bearer,horizon
+@L2553 future-space=reachable/unavailable continuations relative to model,scope,horizon
+@L2554 material limit=qualification capable of changing this downstream use
+@L2555 UNASSIGNED=no responsible holder supplied; assignment and actual absence remain open
+```
+
+## Source register
+
+<a id="r01"></a>
+
+R01 · [Mechanical Ethics 1.2.5](https://github.com/markgoodbody-bit/mechanical-ethics/blob/reading/1.2.5/working-editions/v1.2.5/ME-1.2.5.md)
+
+<a id="r02"></a>
+
+R02 · [TRACE feedback thread](https://github.com/markgoodbody-bit/TRACE/issues/52)
+
+<a id="r03"></a>
+
+R03 · [Poly × UK, worked case and engineering notes](https://polyhelper.ai/britain/)
+
+<a id="r04"></a>
+
+R04 · [Exact replay](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/navigator_reasons.py)
+
+<a id="r05"></a>
+
+R05 · [Campfire’s worked comparison](https://github.com/markgoodbody-bit/COM/issues/954#issuecomment-7161796035)
+
+<a id="r06"></a>
+
+R06 · [Dependence between two supports](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/MATH-REVIEW.md#counterexample-multiplying-marginal-reliability)
+
+<a id="r07"></a>
+
+R07 · [edition’s downloadable examples](https://github.com/markgoodbody-bit/TRACE/raw/reading/0.6.6/editions/0.6.6/TRACE-0.6.6-examples.zip)
+
+<a id="r08"></a>
+
+R08 · [Snowden’s estuarine mapping, outline steps 1–7](https://thecynefin.co/estuarine-mapping/)
+
+<a id="r09"></a>
+
+R09 · [Juarrero, Context Changes Everything, chapter 6](https://doi.org/10.7551/mitpress/14630.003.0009)
+
+<a id="r10"></a>
+
+R10 · [Gordon’s ecological questions](https://doi.org/10.1111/ede.12439)
+
+<a id="r11"></a>
+
+R11 · [Working edition’s correction about the two stair designs](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-WORKING.md#L426-L430)
+
+<a id="r12"></a>
+
+R12 · [17 November comparison](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/FLOOR-RECONCILIATION.md)
+
+<a id="r13"></a>
+
+R13 · [0.4 source](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE-SPINE.md)
+
+<a id="r14"></a>
+
+R14 · [Robeyns](https://doi.org/10.11647/OBP.0130)
+
+<a id="r15"></a>
+
+R15 · [finite choice example](https://github.com/markgoodbody-bit/TRACE/blob/reading/0.6.6/research/trace-0.6-foundations/build-reconstruction/choice_history.py)
+
+<a id="r16"></a>
+
+R16 · [Supported prospects in 0.4](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE-SPINE.md#L261-L273)
+
+<a id="r17"></a>
+
+R17 · [finite replay](https://github.com/markgoodbody-bit/TRACE/blob/reading/0.6.6/research/trace-0.6-foundations/build-reconstruction/simulator.py)
+
+<a id="r18"></a>
+
+R18 · [complete scene and two fictional histories](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/GOOD-DAY-0.6.1-exp.5.md)
+
+<a id="r19"></a>
+
+R19 · [Gibson’s account of affordances](https://cs.brown.edu/courses/cs137/2017/readings/Gibson-AFF.pdf)
+
+<a id="r20"></a>
+
+R20 · [Haasnoot and colleagues (2013, §5)](https://ris.utwente.nl/ws/files/247793059/Haasnoot2013dynamic.pdf)
+
+<a id="r21"></a>
+
+R21 · [McMillen and Levin (2024, Figure 2 and Conclusion)](https://doi.org/10.1038/s42003-024-06037-4)
+
+<a id="r22"></a>
+
+R22 · [Parr and Friston (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5721148/)
+
+<a id="r23"></a>
+
+R23 · [Parr and colleagues (2021)](https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2021.651432/full)
+
+<a id="r24"></a>
+
+R24 · [Kiverstein, Kirchhoff and Froese (2022)](https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.844773/full)
+
+<a id="r25"></a>
+
+R25 · [Sen, Equality of What?, §4](https://tannerlectures.org/documents/sen80/)
+
+<a id="r26"></a>
+
+R26 · [local replay](https://github.com/markgoodbody-bit/TRACE/blob/reading/0.6.6/research/trace-0.6-foundations/build-reconstruction/dispatch.py)
+
+<a id="r27"></a>
+
+R27 · [source review](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/DISPATCH-REVIEW.md)
+
+<a id="r28"></a>
+
+R28 · [METR and Redwood investigation](https://www.redwoodresearch.org/research/hugging-face-incident)
+
+<a id="r29"></a>
+
+R29 · [Australian government rapid review](https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf)
+
+<a id="r30"></a>
+
+R30 · [version-specific training permission](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/AI_TRAINING_PERMISSION.md)
+
+<a id="r31"></a>
+
+R31 · [short spine](https://github.com/markgoodbody-bit/TRACE/blob/reading/0.6.6/editions/0.6.6/spine.md)
+
+<a id="r32"></a>
+
+R32 · [integration brief](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/INTEGRATION-20261117.md)
+
+<a id="r33"></a>
+
+R33 · [Codex’s reproduction](https://github.com/markgoodbody-bit/TRACE/pull/71)
+
+<a id="r34"></a>
+
+R34 · [CC’s challenge](https://github.com/markgoodbody-bit/COM/issues/954#issuecomment-6932365622)
+
+<a id="r35"></a>
+
+R35 · [ledger](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/review-decisions.json)
+
+<a id="r36"></a>
+
+R36 · [Implementation](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/event_bounds.py)
+
+<a id="r37"></a>
+
+R37 · [Implementation](https://github.com/markgoodbody-bit/TRACE/blob/reading/0.6.6/research/trace-0.6-foundations/build-reconstruction/booking_capacity.py)
+
+<a id="r38"></a>
+
+R38 · [Earlier account of shared capacity](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md#L1759)
+
+<a id="r39"></a>
+
+R39 · [The corrected hope calculation](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/MATH-REVIEW.md#2-corrected-hope-calculations)
+
+<a id="r40"></a>
+
+R40 · [semantic comparisons](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/SEMANTIC-REVIEW.md)
+
+<a id="r41"></a>
+
+R41 · [experimental navigator](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/NAVIGATOR-0.6.1-exp.4.md)
+
+<a id="r42"></a>
+
+R42 · [complete Markdown](https://github.com/markgoodbody-bit/TRACE/blob/reading/0.6.6/editions/0.6.6/TRACE-0.6.6.md)
+
+<a id="r43"></a>
+
+R43 · [PDF](https://github.com/markgoodbody-bit/TRACE/raw/reading/0.6.6/editions/0.6.6/TRACE-0.6.6.pdf)
+
+<a id="r44"></a>
+
+R44 · [0.3 §9.3](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#93-record-and-custody)
+
+<a id="r45"></a>
+
+R45 · [0.3 §4.3](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#43-claim-kind-and-unknown-context)
+
+<a id="r46"></a>
+
+R46 · [0.4 §9.1](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-SPINE.md#91-strong-window-claims)
+
+<a id="r47"></a>
+
+R47 · [0.3 §8](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#8-clocks--routes--hardening)
+
+<a id="r48"></a>
+
+R48 · [0.4 §12.2](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-SPINE.md#122-supported-prospect--derived-view)
+
+<a id="r49"></a>
+
+R49 · [0.3 graph and glyphs](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#3-canonical-object--typed-graph)
+
+<a id="r50"></a>
+
+R50 · [0.3 packet](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#14-canonical-trace-graph-packet)
+
+<a id="r51"></a>
+
+R51 · [0.3 worked transformations](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#15-worked-transformations)
+
+<a id="r52"></a>
+
+R52 · [0.4 compact specification](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-SPINE.md)
+
+<a id="r53"></a>
+
+R53 · [0.4 §5.1](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-SPINE.md#L91-L108)
+
+<a id="r54"></a>
+
+R54 · [0.4 §§12–16](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-SPINE.md#12-future-space)
+
+<a id="r55"></a>
+
+R55 · [0.4 §§17–20](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE-SPINE.md#17-mechanistic-interpretability-interface)
+
+<a id="r56"></a>
+
+R56 · [0.3 technical reference](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md)
+
+<a id="r57"></a>
+
+R57 · [case and donor index](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/research/trace-0.6-foundations/build-reconstruction/DONOR-AND-CASE-INDEX.md)
+
+<a id="r58"></a>
+
+R58 · [trajectory correspondence](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#71-trajectory-correspondence-before-set-comparison)
+
+<a id="r59"></a>
+
+R59 · [carrying limits out of a recursive inspection](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#11-recursive-zoom--mandelbrot-rule)
+
+<a id="r60"></a>
+
+R60 · [an unresolved commitment receipt](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#143-unresolved-commitment-receipt)
+
+<a id="r61"></a>
+
+R61 · [enforcement, braking and rollback](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/TRACE.md#17-live-interpreter--value-layer--selector--connected-brake)
+
+<a id="r62"></a>
+
+R62 · [released source](https://github.com/markgoodbody-bit/TRACE/blob/v0.5.0/TRACE-v0.5.md)
+
+<a id="r63"></a>
+
+R63 · [v0.5.0](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.5.0)
+
+<a id="r64"></a>
+
+R64 · [TRACE v0.3.0 full reference](https://github.com/markgoodbody-bit/TRACE/blob/475772354a29cdd96b3c8fae7be93449c4737d71/TRACE.md)
+
+<a id="r65"></a>
+
+R65 · [Mechanical Ethics v1.0.0](https://github.com/markgoodbody-bit/mechanical-ethics/tree/v1.0.0)
+
+<a id="r66"></a>
+
+R66 · [release record](https://github.com/markgoodbody-bit/TRACE/blob/d22e32578213854356b7adb834a57562899e7b88/RELEASE_v0.5.0.md)
+
+<a id="r67"></a>
+
+R67 · [Mechanical Ethics casebook](https://github.com/markgoodbody-bit/mechanical-ethics/tree/8f1fd5b2b986f8d9fed5fa7c58586c99460fff92/casebook)
+
+<a id="r68"></a>
+
+R68 · [GitLab recovery](https://github.com/markgoodbody-bit/mechanical-ethics/blob/8f1fd5b2b986f8d9fed5fa7c58586c99460fff92/casebook/06-gitlab-recovery.md)
