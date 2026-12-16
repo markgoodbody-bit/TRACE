@@ -11,6 +11,11 @@ PARENTS = {
     "working": "40cafabe0bf6667fd384d6b7459228843ed0233f2bbf32167935598a4b180b5d",
     "short": "9c396e75c097434213365756ca8006078258b7cad43263b15d2c846718aff82c",
 }
+PINNED_R007 = {
+    "AI-SPINE": "5640aa96f16346866f9ec32370ace431b8e36660e6ab91ac56668dd16df9ebf1",
+    "working": "3be8b627303d91144d937d33abb12df7022626424a875ec66438936118d784cb",
+    "short": "379547c330998306f06ae5963d5e6441d845f9e852e02093afdbdd253cb1c2e5"
+}
 OPEN = "**Could our rule make its prediction come true?**"
 CASE = '<a id="forecast-and-choice"></a>'
 MATH = '<a id="forecast-replay"></a>'
@@ -97,6 +102,10 @@ def verify_revision(short=None):
         require(added.splitlines().count("$$") == 2*count and "$" not in added.splitlines(),
                 "Check display maths delimiters")
         require("57.63%" in added and "99%" in added, "Check the two distinct prediction targets")
+
+    for kind, text in zip(("AI-SPINE", "working", "short"), versions):
+        require(sha256(text.encode("utf-8")).hexdigest() == PINNED_R007[kind],
+                f"Changed r007 {kind}. Supply its exact historical bytes.")
 
 
 if __name__ == "__main__":

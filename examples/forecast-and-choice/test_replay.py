@@ -107,5 +107,32 @@ class Memory(unittest.TestCase):
                 from_history(*args)
 
 
+class ReviewChecks(unittest.TestCase):
+    def test_boolean_required_only_for_booking(self):
+        for flag in ('False', 'unknown', 1, [], None):
+            with self.assertRaises(ValueError):
+                clerk("book if free", can_book=flag)
+            self.assertEqual(clerk("stop invitations", can_book=flag), "stop invitations")
+
+    def test_receipts_around_and_after_the_deadline(self):
+        for minute in range(121):
+            expected = "send private offer" if minute <= 53 else "seek extension or later offer"
+            self.assertEqual(clerk("send terms", receipt=minute), expected)
+
+    def test_extreme_horizons(self):
+        self.assertAlmostEqual(from_history(1e-309,0,10**309), .8160602794142788, places=14)
+        self.assertEqual(from_history(1-F(1,10**20),0,1),1.)
+        self.assertAlmostEqual(from_history(F(1,10**500),0,10**500), .8160602794142788)
+        self.assertEqual(from_history(.5,0,10**500), 1.)
+        self.assertEqual(from_history(.5,F(1,2)-F(1,10**80),10**300), .5)
+
+    def test_distinct_prediction_targets(self):
+        import os, subprocess
+        out = subprocess.check_output([sys.executable, "-B", str(Path(__file__).with_name("replay.py"))],
+                                      encoding="utf8", env={**os.environ, "PYTHONIOENCODING":"utf8"})
+        self.assertEqual(out.splitlines()[-2:], [
+            "Always predict no booking: 99.00%", "Predict the present answer: 57.63%"])
+
+
 if __name__ == "__main__":
     unittest.main()

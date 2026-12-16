@@ -26,6 +26,9 @@ def verify_register():
     index = (ROOT / "VERSIONS.md").read_text(encoding="utf-8")
     registered = {}
     editions = {}
+    for row in index.splitlines():
+        if re.match(r"^\s*\|?\s*\[TRACE-[^\]]+-AI-SPINE-r\d+\.md\]", row):
+            require(ROW.fullmatch(row), "Malformed row in the revision register")
     for filename, path, digest in ROW.findall(index):
         match = NAME.fullmatch(filename)
         require(match and path == f"editions/{match[1]}/{filename}", f"Invalid spine path: {path}")
@@ -67,6 +70,8 @@ def verify_history(registered):
             commit = line.split()[1]
         elif line:
             first.setdefault(line, commit)
+    missing = set(registered) - set(first)
+    require(not missing, f"Registered revision missing from committed history: {sorted(missing)}")
     for path, commit in first.items():
         require(path in registered, f"Previously published revision removed: {path}")
         original = git("show", f"{commit}:{path}")
@@ -87,4 +92,10 @@ if __name__ == "__main__":
         else:
             from verify_r007 import verify_revision
         verify_revision()
+    if "editions/0.6.8/TRACE-0.6.8-AI-SPINE-r008.md" in revisions:
+        if __package__:
+            from .verify_r008 import verify_revision as verify_r008
+        else:
+            from verify_r008 import verify_revision as verify_r008
+        verify_r008()
     print(f"Verified {len(revisions)} AI spine revisions.")

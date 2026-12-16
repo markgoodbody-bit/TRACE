@@ -1,4 +1,5 @@
 """Finite examples for TRACE 0.6.8 r007. There are no live decisions or sends."""
+from fractions import Fraction
 from itertools import product
 from math import expm1, log1p
 
@@ -14,7 +15,7 @@ def histories(enabled=None, usable=None, booked=None):
 
 
 def hits(**evidence):
-    """All compatible (disabled, unusable, unused) contributions. No reply inferred."""
+    """All compatible (disabled, unusable, usable but unbooked) contributions. No reply inferred."""
     rows = histories(**evidence)
     if not rows:
         raise ValueError("Revisit the evidence or the one-route assumption")
@@ -36,6 +37,8 @@ def clerk(instruction, *, receipt=None, can_book=False):
     if instruction == "stop invitations":
         return "stop invitations"
     if instruction == "book if free":
+        if type(can_book) is not bool:
+            raise ValueError("Booking feasibility and authority must be a Boolean")
         return "book and verify" if can_book else "check terms and remaining time"
     if instruction == "send terms":
         if receipt is None:
@@ -54,12 +57,20 @@ def from_history(q, d, n):
         raise ValueError("Need n >= 0 whole rounds, 0 <= q <= 1 and 0 <= d <= 1/2")
     if not n or not q or d == 0.5:
         return 0.5
-    if q == 1:
-        return 1-d
+    # Keep the ratio and n*loss finite even for subnormal q or very large n.
+    q, d = Fraction(q), Fraction(d)
     loss = q + 2*d*(1-q)
-    # 1 - [(1-q)(1-2d)]**n, retaining precision for small q and d.
-    mass = -expm1(n * (log1p(-q) + log1p(-2*d)))
-    return 0.5 + 0.5 * (q/loss) * (1-2*d) * mass
+    exposure = n*loss
+    if exposure >= 40 or float(loss) == 1:
+        # The omitted residual is below binary64 precision at the result.
+        mass = 1.0
+    elif loss < Fraction(1, 2**54):
+        # log(1-loss)/loss differs from -1 by less than a binary64 ulp.
+        mass = -expm1(-float(exposure))
+    else:
+        x = float(loss)
+        mass = -expm1(float(exposure) * (log1p(-x)/x))
+    return 0.5 + 0.5 * float(q*(1-2*d)/loss) * mass
 
 
 if __name__ == "__main__":

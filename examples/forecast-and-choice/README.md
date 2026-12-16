@@ -1,6 +1,6 @@
 # Could the desk have made its prediction come true?
 
-A club invites only previous bookers. Its prediction that C will make no booking can be right every week, even when C wants a first turn. Look at the list the sender actually uses. Removing a false refusal from the notes can leave the exclusion in place.
+A club invites exactly the people who completed a booking in the previous round. Its prediction that C will make no booking can be right every week, even when C wants a first turn. Look at the list the sender actually uses. Removing a false refusal from the notes can leave the exclusion in place.
 
 [Start at the desk](../../editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#forecast-and-choice) · [Split the score](../../editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md#forecast-replay) · [Derive the memory example](../../editions/0.6.8/TRACE-0.6.8-working-r007.md#memory-and-choice)
 
@@ -50,3 +50,7 @@ The second calculation is a different model. The tests sum the exact probability
 For related research, [Perdomo et al. (2020)](https://proceedings.mlr.press/v119/perdomo20a.html) study predictions that influence their own outcomes. The workshop and numerical examples here are constructed.
 
 The [register](../../VERSIONS.md#ai-spine-revisions) preserves previous numbered files. The check removes the additions from each new reading, reverses the revision identifiers and compares the recovered bytes with the corresponding parent. To check the separate [AI-first working file](https://github.com/markgoodbody-bit/TRACE/pull/103), pass its matching local copy with `python3 -B checks/verify_r007.py --short /path/to/TRACE.md`. Its [prior text](https://github.com/markgoodbody-bit/TRACE/blob/61eb4630eaaf7b1d960052af0b122ea425dc6139/working/ai-first/TRACE.md) has a separate hash. These checks establish textual continuity for this change. A new reader can still miss an important distinction.
+
+## What a missing booking leaves open
+
+Even a timely yes can go unprocessed. Check the reply and the handover before asking again. Complete a still-authorised request in time and verify it. If the desk missed it, own the miss and seek a repair within permission. A later withdrawal can change what is due. Separate an answer sent, received and acted on. Check the actual outgoing copy. The example accepts only a Boolean booking flag. The probability calculation returns a floating-point expectation under the independent model.
