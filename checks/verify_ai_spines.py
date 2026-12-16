@@ -98,4 +98,10 @@ if __name__ == "__main__":
         else:
             from verify_r008 import verify_revision as verify_r008
         verify_r008()
+    if "editions/0.6.8/TRACE-0.6.8-AI-SPINE-r009.md" in revisions:
+        if __package__:
+            from .verify_r009 import verify_revision as verify_r009
+        else:
+            from verify_r009 import verify_revision as verify_r009
+        verify_r009()
     print(f"Verified {len(revisions)} AI spine revisions.")
