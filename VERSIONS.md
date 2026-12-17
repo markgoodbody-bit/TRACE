@@ -4,7 +4,9 @@
 
 For a live task, open the [0.6.8 short spine](editions/0.6.8/spine.md#start-with-the-next-decision). Start with the decision someone faces and the evidence that could change it. The short spine links to chapters in the dated edition.
 
-Start with the [r010 standalone core](editions/0.6.8/TRACE-0.6.8-core-r010.md). Can you [act on one surviving letter](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md#received-choice), [keep a minute together](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md#shadow-scene) or [tell what a later pass settles](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md#later-pass)? [Changes, checks and limits](editions/0.6.8/r010-notes.md) · [Run the examples](examples/what_arrives.py)
+Start with the [r011 standalone core](editions/0.6.8/TRACE-0.6.8-core-r011.md). Can [two desks keep one promise](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r011.md#one-call) using only the information each gets in time? [What changed and how to check it](editions/0.6.8/r011-notes.md) · [Run the example](examples/one_call.py)
+
+Compare the [r010 standalone core](editions/0.6.8/TRACE-0.6.8-core-r010.md). Can you [act on one surviving letter](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md#received-choice), [keep a minute together](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md#shadow-scene) or [tell what a later pass settles](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md#later-pass)? [Changes, checks and limits](editions/0.6.8/r010-notes.md) · [Run the examples](examples/what_arrives.py)
 
 Compare the [r009 standalone core](editions/0.6.8/TRACE-0.6.8-core-r009.md). In the [full r009 Spine](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r009.md#message-in-time), a rehearsal depends on which message can still arrive in time. [Changes and limits](editions/0.6.8/r009-notes.md) · [Run the example](examples/message_in_time.py)
 
@@ -36,7 +38,7 @@ The dated manuscript, original PDF and source coordinates remain available below
 
 | Version | Status | Reading surface |
 |---|---|---|
-| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r010 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md), [r009](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r009.md), [r008](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r008.md), [r007](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [short spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
+| 0.6.8 | Reader edition, 13 December 2026 | [Full AI spine r011 (structural Markdown)](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r011.md), [r010](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md), [r009](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r009.md), [r008](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r008.md), [r007](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r007.md), [PDF](editions/0.6.8/TRACE-0.6.8.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.8/TRACE-0.6.8.md), [short spine with chapter links](editions/0.6.8/spine.md), [examples](editions/0.6.8/TRACE-0.6.8-examples.zip) |
 | 0.6.7 | Reader edition, 29 November 2026 | [Full AI spine r001 (structural Markdown)](editions/0.6.7/TRACE-0.6.7-AI-SPINE-r001.md), [PDF](editions/0.6.7/TRACE-0.6.7.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.7/TRACE-0.6.7.md), [spine with chapter links](editions/0.6.7/spine.md), [examples](editions/0.6.7/TRACE-0.6.7-examples.zip) |
 | 0.6.6 | Reader edition, 29 November 2026 | [Full AI spine r004 (structural Markdown)](editions/0.6.6/TRACE-0.6.6-AI-SPINE-r004.md), [PDF](editions/0.6.6/TRACE-0.6.6.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.6/TRACE-0.6.6.md), [spine with chapter links](editions/0.6.6/spine.md), [examples](editions/0.6.6/TRACE-0.6.6-examples.zip) |
 | 0.6.5 | Reader edition, 28 November 2026 | [PDF](editions/0.6.5/TRACE-0.6.5.pdf), [single-file manuscript, maths and complete 0.5 reference](editions/0.6.5/TRACE-0.6.5.md), [short spine](editions/0.6.5/spine.md), [examples](editions/0.6.5/TRACE-0.6.5-examples.zip) |
@@ -72,6 +74,7 @@ In a review or handover, cite the full filename and a commit-pinned link or its 
 | [TRACE-0.6.8-AI-SPINE-r008.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r008.md) | Offers a voluntary, standalone core, separates a timely reply from fulfilment and tests what an offer actually conveys. | `6d06c29dee8aed176b912d49e544f8418b3af3fc861c21cfe44529df78e30e06` |
 | [TRACE-0.6.8-AI-SPINE-r009.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r009.md) | Tests how little a sender must convey for an authorised plan to work in time. Keeps each player’s decision separate. | `f75239b62ade1a786b8cfe1d94e98845f30f25589dae652d87746feaa4a52442` |
 | [TRACE-0.6.8-AI-SPINE-r010.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r010.md) | Tests what a damaged message still lets someone do, pairs the effects of an earlier exclusion and times a shared handover. | `d04a86a22fc10d2db5a2fc955c3103692b6a3fc689e8b2e95b77c7e4ee518013` |
+| [TRACE-0.6.8-AI-SPINE-r011.md](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r011.md) | Tests when two people can keep one promise on separate evidence. Gives a plan or a chain of incompatible decisions. | `83296bb24080332864f8042d2c06027dd46e067be52b495d6fb12b2084daffdc` |
 
 Run `python3 checks/verify_ai_spines.py --history` in a full repository checkout to verify the register against the files and their first commits.
 
