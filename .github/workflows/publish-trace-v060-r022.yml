@@ -1,0 +1,70 @@
+name: Publish TRACE v0.6.0 from verified r022
+
+on:
+  push:
+    branches: ["release/trace-v060-r022-2a56fdb9"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trace-release-v060
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'markgoodbody-bit/TRACE'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      TARGET: 2a56fdb96aacc23df89c6097eccc506827c8f092
+      ASSET: TRACE-v0.6.0-r022.zip
+      DIGEST: 2c40a96cc79937431de1bf4079db65fdabc38e4227932340eb886d2842ace28a
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify the exact main commit, release text and asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "$TARGET"
+          test "$(git rev-parse "$TARGET^{tree}")" = "83fa8634cceea7a0412b35a20e743555efe5ca20"
+          test "$(git diff --name-only "$TARGET" HEAD | sort)" = "$(printf '%s\n' '.github/workflows/publish-trace-v060-r022.yml' distribution/RELEASE_BODY.md "distribution/$ASSET" | sort)"
+          echo "$DIGEST  distribution/$ASSET" | sha256sum -c -
+          echo 'eba77db3eadda081f6c2a3be3a7e21a21ff6fe5a9e228f5a0ddaeb3991a06cd8  distribution/RELEASE_BODY.md' | sha256sum -c -
+          echo '3f55e1d58052f61d51d366f7d5b58df0e68dcef95e8add19ac63f0fcceb8f5fc  SHA256SUMS-v0.6.0.txt' | sha256sum -c -
+          sha256sum -c SHA256SUMS-v0.6.0.txt
+          python3 -IB checks/verify_v050.py
+          python3 -IB checks/verify_v060.py --staged
+          python3 -IB examples/arrival_v060.py
+          python3 -IB examples/check_order_v060.py
+          temp=$(mktemp -d)
+          unzip -q "distribution/$ASSET" -d "$temp"
+          cmp SHA256SUMS-v0.6.0.txt "$temp/SHA256SUMS-v0.6.0.txt"
+          (cd "$temp" && sha256sum -c SHA256SUMS-v0.6.0.txt && python3 -IB checks/verify_v060.py --candidate-only)
+      - name: Publish the signed-off revision once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY"
+          check_revision() {
+            test "$(gh api "$api/branches/main" --jq .commit.sha)" = "$TARGET"
+            test "$(gh api "$api/git/matching-refs/tags/v0.6.0" --jq '[.[]|select(.ref=="refs/tags/v0.6.0")]|length')" = 0
+          }
+          check_revision
+          test "$(gh api "$api/releases?per_page=100" --jq '[.[]|select(.tag_name=="v0.6.0")]|length')" = 0
+          id=$(gh api "$api/releases" -X POST -f tag_name=v0.6.0 -f target_commitish="$TARGET" -f name='TRACE v0.6.0' -F body=@distribution/RELEASE_BODY.md -F draft=true -F prerelease=false --jq .id)
+          test -n "$id"
+          gh release upload v0.6.0 "distribution/$ASSET" --repo "$GITHUB_REPOSITORY"
+          asset_id=$(gh api "$api/releases/$id" --jq '.assets[] | select(.name=="TRACE-v0.6.0-r022.zip" and .state=="uploaded" and .size==262640) | .id')
+          test -n "$asset_id"
+          gh api "$api/releases/assets/$asset_id" -H 'Accept: application/octet-stream' > "$RUNNER_TEMP/$ASSET"
+          cmp "distribution/$ASSET" "$RUNNER_TEMP/$ASSET"
+          check_revision
+          gh api "$api/releases/$id" -X PATCH -F draft=false -f make_latest=true --jq .html_url
+          test "$(gh api "$api/commits/v0.6.0" --jq .sha)" = "$TARGET"
+          test "$(gh api "$api/releases/latest" --jq .tag_name)" = v0.6.0
