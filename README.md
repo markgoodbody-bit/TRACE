@@ -6,15 +6,18 @@ TRACE is a voluntary structural language for examining and developing possible f
 
 | What you need | Where to start |
 | --- | --- |
-| One working Markdown file for an AI reader | [Open the AI-first draft](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) · [Plain Markdown](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) · [Draft PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103) |
-| The current reading edition, **TRACE 0.6.8** | [Full manuscript and mathematics](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF, 96 pages](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Offline examples](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-examples.zip) |
-| The numbered AI spine for that reading edition | [0.6.8 AI spine r006](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) · [Spine revision register](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/VERSIONS.md#ai-spine-revisions) |
-| What can the person still choose? | [Working manuscript with the r006 extension](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-working-r006.md#keeping-the-choice) · [Runnable choice examples](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/examples/keeping-the-choice/README.md) |
+| A short opening for an AI | [Core r020](editions/0.6.8/TRACE-0.6.8-core-r020.md) · [AI Spine r020](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r020.md) |
+| A decision and its worked consequences | [Start with the cards](editions/0.6.8/TRACE-0.6.8-AI-SPINE-r020.md#sealed-cards) · [Working manuscript r020](editions/0.6.8/TRACE-0.6.8-working-r020.md) |
+| A shorter reading in one file | [AI-first working text](working/ai-first/TRACE.md) |
+| Examples to run or challenge | [Working guide and checks](R020.md) · [File identities](SHA256SUMS-r020.txt) |
+| The dated reading edition, **TRACE 0.6.8** | [Full manuscript and mathematics](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF, 96 pages](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Offline examples](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-examples.zip) |
+| Earlier working copies | [0.6.8 AI spine r006](https://raw.githubusercontent.com/markgoodbody-bit/TRACE/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md) · [Spine revision register](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/VERSIONS.md#ai-spine-revisions) |
+| Earlier choice example | [Working manuscript with the r006 extension](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-working-r006.md#keeping-the-choice) · [Runnable choice examples](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/examples/keeping-the-choice/README.md) |
 | A worked example | [Which route carried the call?](examples/call-routing/README.md) · [Runnable Python](examples/call-routing/call_group_paths.py) · [Companion ME case](https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/casebook/09-which-route-carried-the-call.md) |
 
 What did the reader, learner or engineer actually get to do? A useful return can be a correction, a simpler method or something that became possible. One example in your own words is enough. [Share an observation from using TRACE](https://github.com/markgoodbody-bit/TRACE/issues/52)
 
-The [version and source map](VERSIONS.md) gives the earlier editions. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) follows the manuscript as it changes.
+The [version and source map](VERSIONS.md) gives the earlier editions. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) records earlier manuscript work. The working revision above carries the later cases. Its original page references use the dated reading edition.
 
 <a id="trace-v050--current-released-research-specification"></a>
 
