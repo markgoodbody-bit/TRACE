@@ -1,5 +1,9 @@
 # Change log
 
+## 0.6.0 · Research specification
+
+Follows a joint plan from the first offer through the last handover, delivery and possible correction. Adds the mathematical companion, foundations and examples drawn from the r020 working series. The specification includes the portable opening, the studio offer and the evidence and transfer checks. The verifier checks the finish time against the terms offered. Adds [Core and AI Spine r022](RELEASE_v0.6.0.md), the two offline decision examples and a source check. The previous specifications and version-specific training permission keep their exact bytes. See the [release record](RELEASE_v0.6.0.md) and [source identities](checks/trace06-v0.6.0.json).
+
 ## Post-release documentation — 27 October 2026
 
 Makes the current v0.5.0 reader the first README link and adds a historical-file guide. Clarifies the role of root-level older specifications and release records, and labels rc1 as development provenance. This changes main-branch navigation only: the v0.5.0 tag, released specification, historical source bytes and training permission remain unchanged.

@@ -1,0 +1,71 @@
+{
+  "edition": "0.6.0",
+  "file": "TRACE-v0.6.md",
+  "bytes": 402926,
+  "sha256": "8a9134aed6add06c1bc687bb4da089986dff3f13b698233498ff061e245b0bad",
+  "basis": {
+    "repository": "markgoodbody-bit/TRACE",
+    "main": "4926b618ecd7a648bdf01cece5a843e625864b31",
+    "dated_edition": "bcb34a7fb6309d0c615f232064767ae4c4d7932c",
+    "working": "569eaaf07e4ca768c66daabe980f2cb9c3dbfa88",
+    "working_files": {
+      "editions/0.6.8/TRACE-0.6.8-working-r020.md": "880a3761adbe9b2f74b97945ddf80f8b173edbaa11b2da44f8307cd88bf540ad",
+      "editions/0.6.8/TRACE-0.6.8-AI-SPINE-r020.md": "5d2671dfa620177982f05fe4781d4dd93edae10e6ddca132043c62a630d58b4e",
+      "editions/0.6.8/TRACE-0.6.8-core-r020.md": "3a1a60979d317eb6be1011ad8caf92d0cc7212d77fa99f870cf428222568bca9",
+      "working/ai-first/TRACE.md": "3e90cb00a4a18a5f4368dc67eb23e7b43431265c119875a4e032d2cadd29ea20"
+    },
+    "working_manifest_sha256": "42a74ba9b96713d2f6443c5dfa0cd5b631f4e17f1d80ac976975f9e32e33f6d1"
+  },
+  "preserve": {
+    "TRACE-v0.5.md": "83d96d5e44b269418a7a772ec2ec79151f8bcb1420ac0b99f90276b289b596a5",
+    "TRACE-SPINE.md": "add22409dcc25d09b26559c7d824ddae047262ac5918a509c2a4234bdc27ce6d",
+    "TRACE.md": "b9431ecc07e711c4abd1e70d4159acfd1cb8cecb8bdbd22086e8073b10c01d34",
+    "AI_TRAINING_PERMISSION.md": "d4be8ebfecfc5bc2d9b62a92a42df7aa3d78b9a83f3ac0c070c86c05be5371fb"
+  },
+  "historical_section_sha256": "6c34e5e00492e5e61c4a9df416e35ab108565c82c87c7149cd701e890c2364e0",
+  "embedded_json_sha256": [
+    "f5c2d056fb2db353bd659228db03a08ca7d6f151c8d931283203c8dbbe193f14",
+    "e782f937a9d0fab3de07713d121f35be78736508c1d317ed4aeaa756b0d43826",
+    "b370378ae07e8e85998e8144d643cebad8e21959d395d336138492f9119b1477",
+    "ab470d7e07d39e70e4e4268b3357d3301b89746fbcb043b317044de216688193"
+  ],
+  "counts": {
+    "anchors": 149,
+    "internal_links": 258,
+    "json_blocks": 14
+  },
+  "examples": {
+    "examples/arrival_v060.py": "aeb898c8721061bc08402dca6ef647f775e2e3d856eaca5ee56994c83719b9db",
+    "examples/check_order_v060.py": "0d9bf3018c6657f540f64270aa52c18d2f58e31ae1f82f6e74e7709c5df595f2"
+  },
+  "release_note_sha256": "c6d0fc0bfd8362a2a194992db1113fe633e38c82ce64593d03150804dbe3ade1",
+  "staged_navigation": {
+    "README.md": "4d12a4957242c1799c432c786e7a0f2acd056fd9024bbcf1121c804cd626a9b4",
+    "VERSIONS.md": "e906b1df29f55b79853405da840179f916a1f9f1a6ea27f94eee9d28acd5587d",
+    "HISTORY.md": "b940596023f30e10f19c47b82afe1b44275170f36533f2335ee316f630dd5b17",
+    "CHANGELOG.md": "29db9d2763308c4471f42443059d231f1f9e2e629248b273293c4757574e6920"
+  },
+  "companions": {
+    "revision": "r022",
+    "for": "0.6.0",
+    "core": "TRACE-Core-r022.md",
+    "spine": "TRACE-Spine-r022.md",
+    "files": {
+      "TRACE-Core-r022.md": {
+        "bytes": 4051,
+        "sha256": "618aea1d8f024683abaa9e62fac5960c1332ff420f470b7e011ee030bd5e3a57"
+      },
+      "TRACE-Spine-r022.md": {
+        "bytes": 275326,
+        "sha256": "064ad8f64b415674835cfa3734b840a2182e617c7bb9c4eaf256577c11d98a9a"
+      }
+    },
+    "transport_bytes_crlf_bom": 4089,
+    "spine_anchors": 217,
+    "spine_internal_links": 351,
+    "core_links": 21,
+    "section_ranges": 149,
+    "source_lines": 3345,
+    "row_and_math_refs": 272
+  }
+}
