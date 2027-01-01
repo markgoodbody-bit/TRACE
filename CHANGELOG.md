@@ -1,5 +1,9 @@
 # Change log
 
+## 0.7.55 · Research specification
+
+[Release record](RELEASE_v0.7.55.md) · [Changes through r055](TRACE-0.7.55/Revision-history-0.7.55.md) · [Checksums](SHA256SUMS-v0.7.55.txt). Paired with Mechanical Ethics 1.3.21. Practical efficacy remains unvalidated.
+
 ## 0.6.0 · Research specification
 
 Follows a joint plan from the first offer through the last handover, delivery and possible correction. Adds the mathematical companion, foundations and examples drawn from the r020 working series. The specification includes the portable opening, the studio offer and the evidence and transfer checks. The verifier checks the finish time against the terms offered. Adds [Core and AI Spine r022](RELEASE_v0.6.0.md), the two offline decision examples and a source check. The previous specifications and version-specific training permission keep their exact bytes. See the [release record](RELEASE_v0.6.0.md) and [source identities](checks/trace06-v0.6.0.json).

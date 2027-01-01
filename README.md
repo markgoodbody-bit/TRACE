@@ -6,7 +6,10 @@ TRACE is a voluntary structural language for examining and developing possible f
 
 | What you need | Where to start |
 | --- | --- |
-| Start with the released specification | [TRACE v0.6.0](TRACE-v0.6.md) · [What changed](RELEASE_v0.6.0.md) |
+| TRACE v0.7.55 | [Core r055](TRACE-0.7.55/Core-0.7.55.md) · [Spine r055](TRACE-0.7.55/Spine-0.7.55.md) · [Full specification](TRACE-0.7.55/TRACE-0.7.55.md) |
+| Check this edition | [Guide](TRACE-0.7.55/Guide-0.7.55.md) · [Evidence and limits](TRACE-0.7.55/Evidence-0.7.55.md) · [Release record](RELEASE_v0.7.55.md) |
+| Companion book | [Mechanical Ethics v1.3.21](https://github.com/markgoodbody-bit/mechanical-ethics/blob/v1.3.21/working-editions/v1.3.21/ME-1.3.21.pdf) |
+| Previous specification | [TRACE v0.6.0](TRACE-v0.6.md) · [What changed](RELEASE_v0.6.0.md) |
 | An AI’s short opening for v0.6.0 | [Core r022](TRACE-Core-r022.md) · [AI Spine r022](TRACE-Spine-r022.md) · [Choose a question](TRACE-Spine-r022.md#changes-in-06) |
 | What could we make together? | [Try a first duet](TRACE-Spine-r022.md#first-duet) · [Compare two ways to play](TRACE-v0.6.md#new-possibilities) · [Keep a turn open](TRACE-v0.6.md#a-bench-today) |
 | What if a correction changes the next decision? | [Read what arrived](TRACE-v0.6.md#checked-inputs) · [Test two checks in either order](TRACE-v0.6.md#check-order) · [Verify this set](SHA256SUMS-v0.6.0.txt) |
@@ -24,11 +27,17 @@ What did the reader, learner or engineer actually get to do? A useful return can
 The [version and source map](VERSIONS.md) gives the earlier editions. [Reading edition PR 102](https://github.com/markgoodbody-bit/TRACE/pull/102) records earlier manuscript work. The r022 companions use the v0.6.0 source lines. The previous r020 companions refer to the dated 0.6.8 reading edition.
 
 <a id="explore-the-current-specification"></a>
-<a id="trace-v060--released-research-specification"></a>
+
 
 ## Published specification
 
-**Current release: [Read the complete TRACE v0.6.0 specification](TRACE-v0.6.md).**
+**Current release: [TRACE v0.7.55 r055](TRACE-0.7.55/TRACE-0.7.55.md).** Practical efficacy remains **UNVALIDATED**. [Checksums](SHA256SUMS-v0.7.55.txt)
+
+<a id="trace-v060--released-research-specification"></a>
+
+### Previous specification
+
+[Read the complete TRACE v0.6.0 specification](TRACE-v0.6.md).
 
 **v0.6.0 / RELEASED RESEARCH SPECIFICATION / efficacy UNVALIDATED**
 
@@ -62,7 +71,7 @@ This is a research specification, not a shipped full-language decoder, demonstra
 
 `SCHEMA_VALID != CLAIM_TRUE` · `PUBLIC_VISIBILITY != REUSE_PERMISSION`
 
-Parsing does not authenticate evidence, confer permission or perform an action. The unchanged [AI training permission](AI_TRAINING_PERMISSION.md) covers only the owner-controlled released v0.3 material it names; it does not automatically cover v0.4, v0.5 or v0.6. No additional training or general reuse rights are granted here.
+Parsing does not authenticate evidence, confer permission or perform an action. The unchanged [AI training permission](AI_TRAINING_PERMISSION.md) covers only the owner-controlled released v0.3 material it names; it does not automatically cover v0.4, v0.5, v0.6 or v0.7.55. No additional training or general reuse rights are granted here.
 
 <a id="ongoing-editorial-work"></a>
 
