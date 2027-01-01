@@ -1,0 +1,90 @@
+{
+  "edition": "0.7.55",
+  "revision": "r055",
+  "status": "published edition",
+  "file": "TRACE-0.7.55.md",
+  "bytes": 624911,
+  "sha256": "5ee4515d244b2fc2851f21af5c88a8d620f60fcee64be7999e64b7c323cac996",
+  "companion_book": {
+    "file": "ME-1.3.21.pdf",
+    "bytes": 1791398,
+    "sha256": "de4a22ddbb07795b3f314e573fbf703d8d1d61052ecf097f60830e01eb2b55be"
+  },
+  "companions": {
+    "Core-0.7.55.md": {
+      "bytes": 4073,
+      "sha256": "685046a1850065405c9c5972985342aa4c8a1f9f181ac2357a1df51fdaf693ff"
+    },
+    "Evidence-0.7.55.md": {
+      "bytes": 81001,
+      "sha256": "dfbdc793ee597e5bc95092b08bccec926556741859093dcec0855338298299c8"
+    },
+    "Guide-0.7.55.md": {
+      "bytes": 25646,
+      "sha256": "a33154a10ded93d4cec3bbe0c67792e41d66820a09a3cb605b8a9b1b587415ba"
+    },
+    "Revision-history-0.7.55.md": {
+      "bytes": 12216,
+      "sha256": "292d5c6bcb2fca711a4802f95e25b9704975a571364fe7c276aa97fc15b1df8b"
+    },
+    "Spine-0.7.55.md": {
+      "bytes": 425649,
+      "sha256": "d6e26da0f3eade07e6aabc82851759267ebbb7a19bb94b80bc0c42ccdd767e08"
+    }
+  },
+  "basis": {
+    "repository": "markgoodbody-bit/TRACE",
+    "main": "2a56fdb96aacc23df89c6097eccc506827c8f092",
+    "dated_edition": "bcb34a7fb6309d0c615f232064767ae4c4d7932c",
+    "working": "569eaaf07e4ca768c66daabe980f2cb9c3dbfa88",
+    "working_files": {
+      "editions/0.6.8/TRACE-0.6.8-working-r020.md": "880a3761adbe9b2f74b97945ddf80f8b173edbaa11b2da44f8307cd88bf540ad",
+      "editions/0.6.8/TRACE-0.6.8-AI-SPINE-r020.md": "5d2671dfa620177982f05fe4781d4dd93edae10e6ddca132043c62a630d58b4e",
+      "editions/0.6.8/TRACE-0.6.8-core-r020.md": "3a1a60979d317eb6be1011ad8caf92d0cc7212d77fa99f870cf428222568bca9",
+      "working/ai-first/TRACE.md": "3e90cb00a4a18a5f4368dc67eb23e7b43431265c119875a4e032d2cadd29ea20"
+    },
+    "working_manifest_sha256": "42a74ba9b96713d2f6443c5dfa0cd5b631f4e17f1d80ac976975f9e32e33f6d1",
+    "published_r022": {
+      "TRACE-v0.6.md": "8a9134aed6add06c1bc687bb4da089986dff3f13b698233498ff061e245b0bad",
+      "TRACE-Core-r022.md": "618aea1d8f024683abaa9e62fac5960c1332ff420f470b7e011ee030bd5e3a57",
+      "TRACE-Spine-r022.md": "064ad8f64b415674835cfa3734b840a2182e617c7bb9c4eaf256577c11d98a9a"
+    }
+  },
+  "revision_sequence": [
+    "r022",
+    "r023",
+    "r024",
+    "r025",
+    "r026",
+    "r027",
+    "r028",
+    "r029",
+    "r030",
+    "r031",
+    "r032",
+    "r033",
+    "r034",
+    "r035",
+    "r036",
+    "r037",
+    "r038",
+    "r039",
+    "r040",
+    "r041",
+    "r042",
+    "r043",
+    "r044",
+    "r045",
+    "r046",
+    "r047",
+    "r048",
+    "r049",
+    "r050",
+    "r051",
+    "r052",
+    "r053",
+    "r054",
+    "r055"
+  ],
+  "note": "The historical r027 reference came from r029. The earlier source references are inherited. This inventory describes the release files and confers no rights or authority."
+}
